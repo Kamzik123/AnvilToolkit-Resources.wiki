@@ -82,7 +82,7 @@ Look, if you read the file well you will find that there is a (Diffuse) file and
 (Normal) is for details.<br />
 There is another file but you will not face it too much, it's (Mask).<br />
 (Mask) is for merging 2 textures.<br />
-Focus, most important file you need is (Diffuse) you need it in order to do anything, also (Normal) but if you wish to the things up, you need the (Diffuse).<br />
+Focus, most important file you need is (Diffuse) you need it in order to do anything, also (Normal) but if you wish to make successful mod, you need the (Diffuse).<br />
 I picked up the file, here.<br /><br />
 **213-cr_u_ezio_head_FlorentineNoScars_DiffuseMap**<br />
 **214-cr_u_ezio_head_FlorentineNoScars_NormalMap**<br /><br />
