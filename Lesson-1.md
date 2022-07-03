@@ -9,7 +9,7 @@ Here we will discuss how to deal with the game and how to modify it to add speci
 - **The game files will be discussed in** **(4 lessons)**<br />
 We will discuss the necessary things that will help you to do your own modification.<br />
 -Adding models<br />
--Edit game texts<br />
+-Editing any text in the game text<br />
 -Modifying the game UI<br />
 - **We will focus on (Ezio Trilogy)**<br />
 (Ezio Trilogy) is a game that you can edit easily without facing weird problems, learning it will make you learn the other.
@@ -44,7 +44,7 @@ Let's view the most important files in (AC2).<br /><br /><br />
 As you can see.<br />
 Now, let's explain them.<br />
 ### In (DataPC.forge) 
-- you will find (Ezio or Altair and desmond files) (The main characters that you play)
+- You will find (Ezio or Altair and desmond files) (The main characters that you play)
 - All the texts of the game<br />
 ### In (DataPC_Abstergo.forge)
 - You will find there all the modern characters that the game contain<br />
@@ -57,7 +57,7 @@ Now, let's explain them.<br />
 - There you will find any character in (Firenze) and the world of this city<br />
 
 (DataPC_LGS505_Forli_Citadel.forge) (DataPC_LGS08_Monteregionni.forge) (DataPC_Hideout.forge)<br />
-not too much in them...<br />
+not too much in them.<br />
 But it will grab your attention.<br />
 There is no real difference between the files of (AC2) and (ACB) or (AC2) and (ACR).<br />
 It is the issue of knowing the names of the cities. If you understand well what I have presented to you here and know the names of the cities, you will know without thinking what the file contains.<br />
