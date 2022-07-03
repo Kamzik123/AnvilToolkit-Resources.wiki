@@ -1,0 +1,105 @@
+# Introduction
+(Assassin's Creed) is one of the best adventure games ever and it is the most important title for (Ubisoft).<br />
+Over a period of time not less than a decade, we lived with the stories of her great characters.
+
+Here we will discuss how to deal with the game and how to modify it to add special touches to the series using (AnvilToolkit).
+
+## Notes
+- **This tutorial is targeting beginners**
+- **The game files will be discussed in** **(4 lessons)**<br />
+We will discuss the necessary things that will help you to do your own modification.<br />
+-Adding models<br />
+-Edit game texts<br />
+-Modifying the game UI<br />
+- **We will focus on (Ezio Trilogy)**<br />
+(Ezio Trilogy) is a game that you can edit easily without facing weird problems, learning it will make you learn the other.
+### Things You Will Need
+- **PC**<br />
+- **AnvilToolkit**<br />
+- **HxD** (hex editor)
+- **Adobe Photoshop & Paint.NET**
+
+# Lesson 1
+In this lesson we will discuss 3 Things (Skip the part you know).
+- **AnvilToolkit**  
+- **The Game Files**
+- **(Texturemap) Files**
+
+## AnvilToolkit
+We will use this tool in our journey to explore and edit every (File) in the game.<br />
+The tool is simple to use.<br />
+First, if you wish to start your work you will need to add the right path for this game that you want to edit.<br />
+Click the icon for the game you want to edit and you will see this message.<br /><br /><br />
+![Image 1](https://user-images.githubusercontent.com/108436273/176653767-103196c2-5a80-4b93-9e42-2ebbdb8dfd4d.png)
+
+Click (Yes) and then add the path.<br />
+Maybe you will face more than one icon when you add the path, just click on one of them.
+
+After doing that you will see the files of the game and with this coming, we have finished the current part, so let's move on to the next part.<br />
+## The Game Files
+We will view here (AC2) files and we will explain the most important files.<br />
+First if you played the game well you will pick up the files with no problem.<br />
+Let's view the most important files in (AC2).<br /><br /><br />
+![Image 2 v2](https://user-images.githubusercontent.com/108436273/176698666-b1d66b0e-5465-47f2-a062-2340eae6c3e5.png)<br />
+As you can see.<br />
+Now, let's explain them.<br />
+### In (DataPC.forge) 
+- you will find (Ezio or Altair and desmond files) (The main characters that you play)
+- All the texts of the game<br />
+### In (DataPC_Abstergo.forge)
+- You will find there all the modern characters that the game contain<br />
+### In (DataPC_Altair_Memory.forge)
+- From the file name, you will find there most things about (Altair) or that memory environment (Altair dream sequence)<br />
+### In (DataPC_extra.forge)
+- There you will find most of the (UI)
+- Fonts of the game<br />
+### In (DataPC_Firenze.forge)
+- There you will find any character in (Firenze) and the world of this city<br />
+
+(DataPC_LGS505_Forli_Citadel.forge) (DataPC_LGS08_Monteregionni.forge) (DataPC_Hideout.forge)<br />
+not too much in them...<br />
+But it will grab your attention.<br />
+There is no real difference between the files of (AC2) and (ACB) or (AC2) and (ACR).<br />
+It is the issue of knowing the names of the cities. If you understand well what I have presented to you here and know the names of the cities, you will know without thinking what the file contains.<br />
+After (Forge files) comes (Data files) then the files that you want to edit.
+And put in your mind you will always find the texts in (DataPC.forge).<br />
+**Next part?**
+## (Texturemap) Files
+We are now going to do something real.<br />
+
+Today we are going to make (Ezio) go back in time to his younger days In (ACB).<br />
+You learn this, then you can make a little and nice mod.<br />
+Open (DataPC.forge), as we said there you can find (The main characters that you play) in (Ezio Trilogy).<br />
+You will find in it (Data files), remember it's (Forge files) then (Data files) then the files that you want to edit.<br /><br /><br />
+![image 3](https://user-images.githubusercontent.com/108436273/176688583-5843a424-f7d0-439d-9f88-b5e3223ffc77.png)<br />
+
+(91_-Ezio_Florentin.data) that is the file we want, it contains (Ezio's young head).<br />
+When you Open it you see so much files, I know, just search for (head).<br />
+You need (texturemap) files.<br />
+Now let us explain what are (texturemap) files.<br />
+Look, if you read the file well you will find that there is a (Diffuse) file and a (Normal) file.<br />
+(Diffuse) used to Define the colors of the texture.<br />
+(Normal) is for details.<br />
+There is another file but you will not face it too much, it's (Mask).<br />
+(Mask) is for merging 2 textures.<br />
+Focus, most important file you need is (Diffuse) you need it in order to do anything, also (Normal) but if you wish to make a successful mod, you need the (Diffuse).<br />
+I picked up the file, here.<br /><br />
+**213-cr_u_ezio_head_FlorentineNoScars_DiffuseMap**<br />
+**214-cr_u_ezio_head_FlorentineNoScars_NormalMap**<br /><br />
+Save them as a (DDS) file.<br />
+Now we have (Ezio's young face), let's go to the old one.<br />
+You know what to do now, so here is a test for you, I give you the name and go there.<br />
+(86-Ezio_Rome.data) there is nothing different, do the same thing.<br />
+after you find (Ezio's old face).<br />
+Here is the name...<br /><br />
+**445-CR_U_ezio_Head_Old_DiffuseMap**<br />
+**446-CR_U_ezio_Head_Old_NormalMap**<br /><br />
+Replace them, just click on that replace icon and replace them.<br />
+Now let us repack, after you end the work, get back to the previous page, get back again, you see (86-_Ezio_Rome.data)?<br />
+Repack it.<br />
+Get back twice and repack (DataPC.forge).<br />
+
+Here is your mod. <br /><br />
+![Image 4](https://user-images.githubusercontent.com/108436273/176695796-c3732e47-e5f4-4d20-87b8-e7a7927f6c14.png)<br /><br />
+best wishes<br />
+Aetiüs
