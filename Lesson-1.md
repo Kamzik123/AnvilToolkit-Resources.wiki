@@ -75,14 +75,14 @@ You will find in it (Data files), remember it's (Forge files) then (Data files) 
 
 (91_-Ezio_Florentin.data) that is the file we want, it contains (Ezio's young head).<br />
 When you Open it you see so much files, I know, just search for (head).<br />
-You need (texturemap) files.<br />
-Now let us explain what are (texturemap) files.<br />
+You need (Texturemap) files.<br />
+Now let us explain what are (Texturemap) files.<br />
 Look, if you read the file well you will find that there is a (Diffuse) file and a (Normal) file.<br />
 (Diffuse) used to Define the colors of the texture.<br />
 (Normal) is for details.<br />
 There is another file but you will not face it too much, it's (Mask).<br />
 (Mask) is for merging 2 textures.<br />
-Focus, most important file you need is (Diffuse) you need it in order to do anything, also (Normal) but if you wish to make a successful mod, you need the (Diffuse).<br />
+Focus, most important file you need is (Diffuse) you need it in order to do anything, also (Normal) but if you wish to make a successful mod, you need the (Diffuse) file.<br />
 I picked up the file, here.<br /><br />
 **213-cr_u_ezio_head_FlorentineNoScars_DiffuseMap**<br />
 **214-cr_u_ezio_head_FlorentineNoScars_NormalMap**<br /><br />
