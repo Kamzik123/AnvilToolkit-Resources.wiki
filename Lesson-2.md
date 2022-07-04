@@ -28,8 +28,8 @@ I know that you do not understand the purpose of these actions, I will explain i
 Now get back to (**DataPC.forge**) and open (**89_-__CC_U_EzioAuditore_Ottoman.data**), there you can find <br />(**Outfit 1: Ezio_Ottoman**).<br />
 Delete every file but (**0_-__CC_U_EzioAuditore_Ottoman.EntityBuilder**) then you paste there all the files that you copied.<br />
 Open (**0_-__CC_U_EzioAuditore_Ottoman.EntityBuilder**) in (**HxD**).<br />
-Now let's explain our actions.<br />
-You deleted the files for (**Outfit 1: Ezio_Ottoman**) and copied (**Outfit 2: Janissary**) files, why?<br />
+Now, let's explain our actions.<br />
+You deleted the files for (**Outfit 1: Ezio_Ottoman**) and you copied (**Outfit 2: Janissary**) files, why?<br />
 You copied them so the game can read them and you deleted (**Outfit 1: Ezio_Ottoman**) files because there is no need for them.<br />
 Aber, there is an extra step to make the game read files.<br />
 To make it read the files, follow me.<br /><br />
