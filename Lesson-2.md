@@ -10,8 +10,22 @@ In this lesson we will discuss 4 Things.
 Today we are going to learn how to create a complete modification, using (Ezio Trilogy).<br />
 What I want from you is absolute focus, let's start.<br />
 First, we will use (ACR) as our first example to serve our explanation.<br />
-(Outfit 1: Armor of Brutus) is the outfit that we will sacrifice today, (Outfit 2: Janissary) is the outfit that we will play today.<br /><br />
+(**Outfit 1: Ezio_Ottoman**) is the outfit that we will sacrifice today, (**Outfit 2: Janissary**) is the outfit that we will play today.<br /><br />
+(**Outfit 2: Janissary**):
 
-![Image 1](https://user-images.githubusercontent.com/108436273/177110683-84a21c3b-d559-469e-a895-83878ea2719c.png)
+![Image 1](https://user-images.githubusercontent.com/108436273/177136911-28f60cc3-6c14-4797-bca0-3a299edb9bd8.png)<br /><br />
+Open (**DataPC.forge**), remember in (Lesson 1) I said to you that you can find there all the main characters that you play.<br />
+Open (**92_-__CC_U_Ezio_Janissary.data**), there you can find (**Outfit 2: Janissary**).<br />
 
+Now I want you to download (**HxD**), here
+[HxD.zip](https://github.com/Kamzik123/AnvilToolkit-Resources/files/9038089/HxD.zip)<br />
+After you download it, open it and then put in it that file (You will find it in **92_-__CC_U_Ezio_Janissary.data**).<br /><br />
+**0_-__CC_U_Ezio_Janissary.EntityBuilder**<br /><br />
+Just drag it and put it in (**HxD**) and leave it like that for now.<br />
+Now get back to (**92_-__CC_U_Ezio_Janissary.data**), I want from you now to copy every file but (**0_-__CC_U_Ezio_Janissary.EntityBuilder**).<br />
+
+I know that you do not understand the purpose of these actions, I will explain in the end now focus.<br />
+-Now get back to (**DataPC.forge**) and open (**89_-__CC_U_EzioAuditore_Ottoman.data**), there you can find (**Outfit 1: Ezio_Ottoman**).<br />
+Delete every file but (**0_-__CC_U_EzioAuditore_Ottoman.EntityBuilder**) then you paste there all the files that you copied.
+Open (**0_-__CC_U_EzioAuditore_Ottoman.EntityBuilder**) in (**HxD**).
 
