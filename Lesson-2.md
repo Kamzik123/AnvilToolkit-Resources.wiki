@@ -22,10 +22,10 @@ Now I want you to download (**HxD**), here
 After you download it, open it and then put in it that file (You will find it in **92_-__CC_U_Ezio_Janissary.data**).<br /><br />
 **0_-__CC_U_Ezio_Janissary.EntityBuilder**<br /><br />
 Just drag it and put it in (**HxD**) and leave it like that for now.<br />
-Now get back to (**92_-__CC_U_Ezio_Janissary.data**), I want from you now to copy every file but (**0_-__CC_U_Ezio_Janissary.EntityBuilder**).<br />
+Now get back to (**92_-__CC_U_Ezio_Janissary.data**), I want from you now to copy every file but <br />(**0_-__CC_U_Ezio_Janissary.EntityBuilder**).<br />
 
 I know that you do not understand the purpose of these actions, I will explain in the end now focus.<br />
--Now get back to (**DataPC.forge**) and open (**89_-__CC_U_EzioAuditore_Ottoman.data**), there you can find (**Outfit 1: Ezio_Ottoman**).<br />
+Now get back to (**DataPC.forge**) and open (**89_-__CC_U_EzioAuditore_Ottoman.data**), there you can find <br />(**Outfit 1: Ezio_Ottoman**).<br />
 Delete every file but (**0_-__CC_U_EzioAuditore_Ottoman.EntityBuilder**) then you paste there all the files that you copied.<br />
 Open (**0_-__CC_U_EzioAuditore_Ottoman.EntityBuilder**) in (**HxD**).
 
