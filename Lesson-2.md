@@ -19,7 +19,7 @@ Open (**92_-__CC_U_Ezio_Janissary.data**), there you can find (**Outfit 2: Janis
 
 Now I want you to download (**HxD**), here
 [HxD.zip](https://github.com/Kamzik123/AnvilToolkit-Resources/files/9038089/HxD.zip)<br />
-After you download it, open it and then put in it that file (You will find it in **92_-__CC_U_Ezio_Janissary.data**).<br /><br />
+After you download it, open it and then put in it this file (You will find it in **92_-__CC_U_Ezio_Janissary.data**):<br /><br />
 **0_-__CC_U_Ezio_Janissary.EntityBuilder**<br /><br />
 Just drag it and put it in (**HxD**) and leave it like that for now.<br />
 Now get back to (**92_-__CC_U_Ezio_Janissary.data**), I want from you now to copy every file but <br />(**0_-__CC_U_Ezio_Janissary.EntityBuilder**).<br />
