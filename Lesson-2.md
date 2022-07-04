@@ -12,4 +12,6 @@ What I want from you is absolute focus, let's start.<br />
 First, we will use (ACR) as our first example to serve our explanation.<br />
 (Outfit 1: Armor of Brutus) is the outfit that we will sacrifice today, (Outfit 2: Janissary) is the outfit that we will play today.<br /><br />
 
+![Image 1](https://user-images.githubusercontent.com/108436273/177110000-b72d5d81-0537-4e04-aa45-4b7fa40fb08b.png)
+
 
