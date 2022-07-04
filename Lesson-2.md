@@ -1,0 +1,1 @@
+In this lesson we will discuss 4 Things.
