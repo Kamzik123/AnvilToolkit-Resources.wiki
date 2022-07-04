@@ -43,21 +43,52 @@ Repack your files then open the game.<br />
 Here is your mod, long live (Ottoman Empire).<br /><br />
 ![Image 3](https://user-images.githubusercontent.com/108436273/177146228-0dd36f22-9344-443d-ad62-2754f37dcc94.png)<br /><br />
 This is the outfit that (Ezio) will wear in one of the story missions, and you made him wear it in the whole game.<br />
-Let's give you another example using (ACB)<br />
-(**Outfit 1: Ezio_Florentin**) is the outfit that we will sacrifice today, (**Outfit 2: Giovanni's Suit With Ezio's Old Head**) is the outfit that we will play today.<br /><br />
+Let's give you another example using (ACB)<br /><br /><br />
+(**Outfit 1: Ezio_Florentin**) is the outfit that we will sacrifice, (**Outfit 2: Giovanni's Suit With Ezio's Old Head**) is the outfit that we will play .<br /><br />
 Open (**96_-__Ezio_ACR_ChristinaMissions_AC2Visual_CMB03.data**), Remember (Christina Missions)?<br />
 There you will find (**Giovanni's Suit**) with armor.<br />
 Do the same thing as I told you in the previous tutorial.<br />
 Open (**102_-_CU_EzioFlorentin_Uplay_OverrideBuilder.data**), there you can find (**Outfit 1: Ezio_Florentin**).<br />
 Do the same thing and after that open your game.<br />
-Don't forget to activate the outfit.<br />
+Don't forget to activate the outfit as you did your changes in (Ezio Florentin).<br />
 Now let's add (Ezio's Head).<br />
-Open (**86_-__Ezio_Rome.data**) and just search for (**Head**).<br />
+Open (**86_-__Ezio_Rome.data**) and just search for (**Head**).<br /><br />
 (**445_-_CR_U_ezio_Head_Old_DiffuseMap.TextureMap**)<br />
-(**446_-_CR_U_ezio_Head_Old_NormalMap.TextureMap**)<br />
-Replace with the (Young Head files) and that's it, (You can find it also in CMB03 file).<br />
-If you want to change the cape, you can find the files in (**92_-__Ezio_ACR_ChristinaMissions_AC2Visual_CMB02.data**).<br />
+(**446_-_CR_U_ezio_Head_Old_NormalMap.TextureMap**)<br /><br />
+Replace with the (**Young Head files**) and that's it, (You can find it also in CMB03 file).<br />
+If you want to change the cape, you can find the files in (**92_-__Ezio_ACR_ChristinaMissions_AC2Visual_CMB02.data**).<br /><br />
 Just search for (**Cape**) and get the (**Texturemap**) files, it's (_The Medici Cape you want to edit_).<br />
 Here is your mod.<br /><br />
 ![Image 4](https://user-images.githubusercontent.com/108436273/177176396-af3d34c6-c7b6-42fa-b3ec-329a3d801fc3.png)<br /><br />
+Next part, freund?<br />
+## Editing Any Text In The Game
+Ok, we are going to edit that text over there to (**Giovanni's Robes**).<br /><br />
+![Image 5](https://user-images.githubusercontent.com/108436273/177189756-7bb5e24a-8e91-4d72-bd2d-ae3dc4e086c7.png)<br /><br />
+I said to you before, you will find any text in (DataPC.forge).<br />
+Now, open it.<br />
+My game is in (German) so I will open (**50_-_LocalizationPackage_German.data**).<br />
+For you, if your game in (English) then open (**41_-_LocalizationPackage_English.data**).<br />
+After you extract the file just search for the outfit's name and edit it to (**Giovanni's Robes**).<br />
+Remember you will need to import (0_-_LocalizationPackage_English.LocalizationPackage) after you edit it.<br />
+Let us go to the next part.<br />
+## Modifying The Game UI
+We want now to edit (Picture Num 1) to (Picture Num 2).<br /><br />
+![Image 6](https://user-images.githubusercontent.com/108436273/177193690-491bd04c-2eb5-47b3-af55-96beea176c09.png)
+![Image 7](https://user-images.githubusercontent.com/108436273/177194884-3509b96a-a37b-4961-917a-73e4557ec3ac.png)<br />
+
+If you remember, I said to you that you will find most of the (UI) in (**DataPC_extra.forge**).<br />
+Open it and search for (**1888_-_ACB_Inventory_Outfits_YoungFlorentinEzio_MapDesc.data**).<br />
+Write this in search<br />
+(**1888_-_ACB_Inventory_Outfits_YoungFlorentinEzio_MapDesc.data**).<br />
+Here the picture you need [Image 7.zip](https://github.com/Kamzik123/AnvilToolkit-Resources/files/9041188/Image.7.zip)<br />
+Do your editing then repack everything.<br /><br />
+Now here is your full mod.<br /><br />
+![Image 8](https://user-images.githubusercontent.com/108436273/177197923-4262034f-3151-44c6-a06f-0f19a7e64df3.png)
+![Image 9](https://user-images.githubusercontent.com/108436273/177197936-5cdb7ef1-c0f7-4842-a7a9-a734dadefca1.png)<br /><br />
+
+I'll count on you to do better pictures.<br />
+best wishes<br />
+Aetiüs
+
+
 
