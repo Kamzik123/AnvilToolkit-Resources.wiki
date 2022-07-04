@@ -9,7 +9,7 @@ Here we will discuss how to deal with the game and how to modify it to add speci
 - **The game files will be discussed in** **(4 lessons)**<br />
 We will discuss the necessary things that will help you to do your own modification.<br />
 -Adding models<br />
--Editing any text in the game text<br />
+-Editing any text in the game<br />
 -Modifying the game UI<br />
 - **We will focus on (Ezio Trilogy)**<br />
 (Ezio Trilogy) is a game that you can edit easily without facing weird problems, learning it will make you learn the other.
