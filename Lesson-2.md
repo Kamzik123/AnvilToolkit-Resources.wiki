@@ -52,14 +52,22 @@ Here is your mod, long live (Ottoman Empire).<br /><br />
 This is the outfit that (Ezio) will wear in one of the story missions, and you made him wear it in the whole game.<br />
 Let's give you another example using (ACB).<br /><br /><br />
 (**Outfit 1: Ezio_Florentin**) is the outfit that we will sacrifice, (**Outfit 2: Giovanni's Suit With Ezio's Old Head**) is the outfit that we will play.<br /><br />
+Open (**DataPC.forge**).<br />
 Open (**96_-__Ezio_ACR_ChristinaMissions_AC2Visual_CMB03.data**), Remember (Christina Missions)?<br />
-There you will find (**Giovanni's Suit**) with armor.<br />
+There you will find (**Giovanni's Suit**) with armor.<br /><br />
+![Image 5RE](https://user-images.githubusercontent.com/108436273/177302170-007124ca-9ceb-4cd6-814c-8ff059783e25.png)<br /><br />
+
 Do the same thing as I told you in the previous tutorial.<br />
-Open (**102_-_CU_EzioFlorentin_Uplay_OverrideBuilder.data**), there you can find (**Outfit 1: Ezio_Florentin**).<br />
+Open (**102_-_CU_EzioFlorentin_Uplay_OverrideBuilder.data**), there you can find (**Outfit 1: Ezio_Florentin**).<br /><br />
+![Image 6RE](https://user-images.githubusercontent.com/108436273/177302219-e5df8d45-35eb-4dbb-a70d-3ecd7002b1b2.png)<br /><br />
+
 Do the same thing and after that, open your game.<br />
 Don't forget to activate the outfit as you did your changes in (Ezio Florentin).<br />
 Now let's add (Ezio's Head).<br />
 Open (**86_-__Ezio_Rome.data**) and just search for (**Head**).<br /><br />
+![Image 7RE](https://user-images.githubusercontent.com/108436273/177302594-2bf57e42-90a1-4694-8eae-287e52fc973a.png)<br /><br />
+
+
 (**445_-_CR_U_ezio_Head_Old_DiffuseMap.TextureMap**)<br />
 (**446_-_CR_U_ezio_Head_Old_NormalMap.TextureMap**)<br /><br />
 Replace them with (**Ezio's Young Head**) files and that's it, (_You can find it also in CMB03 file_).<br />
@@ -74,9 +82,13 @@ Ok, we are going to edit that text over there to (**Giovanni's Robes**).<br /><b
 I said to you before, you will find any text in (DataPC.forge).<br />
 Now, open it.<br />
 My game is in (German) so I will open (**50_-_LocalizationPackage_German.data**).<br />
-For you, if your game in (English) then open (**41_-_LocalizationPackage_English.data**).<br />
+For you, if your game in (English) then open (**41_-_LocalizationPackage_English.data**).<br /><br />
+![Image 8RE](https://user-images.githubusercontent.com/108436273/177303010-f276b2ef-d571-492a-a259-852082155d38.png)<br /><br />
+
 After you extract the file just search for the outfit's name and edit it to (**Giovanni's Robes**).<br />
-Remember you will need to import (**0_-_LocalizationPackage_English.LocalizationPackage**) after you edit it.<br />
+Remember you will need to import (**0_-_LocalizationPackage_English.LocalizationPackage**) after you edit it.<br /><br />
+![Image 9RE](https://user-images.githubusercontent.com/108436273/177303454-4ab54541-b7b8-4d2b-ba39-6228bd05fd75.png)<br /><br />
+
 Let us go to the next part.<br />
 ## Modifying The Game UI
 We want now to edit (**Picture Num 1**) to (**Picture Num 2**).<br /><br />
