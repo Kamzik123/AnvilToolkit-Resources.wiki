@@ -82,10 +82,10 @@ Open (**DataPC_extra_chr.forge**) and search for the word (Arno), it's (AC: Rogu
 ![Image 1RE2](https://user-images.githubusercontent.com/108436273/177310359-6801c8bf-faa8-474c-a0b1-b5d2d592d7c8.png)<br /><br />
 ![Image 2RE2](https://user-images.githubusercontent.com/108436273/177310386-0059b67a-0dc7-4b9f-9393-ab23d15c4e96.png)<br /><br />
 Do the same thing, there is no difference here.<br />
-After that, come back and search for the word (altair).<br />
+After that, come back and search for the word (altair).<br /><br />
 ![Image 3RE2](https://user-images.githubusercontent.com/108436273/177310592-4c1c2359-a2af-4afa-ab88-76a767078f98.png)<br /><br />
 And as you did previously with (ACB) and (ACR), do the same here.<br />
-You can see there what do you need to copy, no difference.<br /><br />
+You can see there what do, no difference.<br /><br />
 ![Image 4RE2](https://user-images.githubusercontent.com/108436273/177310974-8d39743b-96c2-4653-bf13-2efd31af2756.png)<br /><br />
 After completion, repack the files and open your game.<br />
 Remember, you did your editing in (**Altair's Robes**).<br />
