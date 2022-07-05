@@ -47,7 +47,7 @@ When you paste what you selected, you paste it after the first (6 Bytes) in (**0
 Now you told the game to read the files, Simple trick that doesn't need anything.<br />
 You are dealing with something unreasonable, something that only reads but does not understand, so give it what it reads and it will respond.<br /><br />
 Repack your files and open the game.<br />
-Here is your mod, long live (Ottoman Empire).<br /><br />
+Here is your mod, long live (The Ottoman Empire).<br /><br />
 ![Image 3](https://user-images.githubusercontent.com/108436273/177146228-0dd36f22-9344-443d-ad62-2754f37dcc94.png)<br /><br />
 This is the outfit that (Ezio) will wear in one of the story missions, and you made him wear it in the whole game.<br />
 Let's give you another example using (ACB).<br /><br /><br />
