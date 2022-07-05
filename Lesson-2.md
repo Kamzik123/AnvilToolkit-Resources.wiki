@@ -13,19 +13,26 @@ First, we will use (ACR) as our first example to serve our explanation.<br />
 (**Outfit 1: Ezio_Ottoman**) is the outfit that we will sacrifice today, (**Outfit 2: Janissary**) is the outfit that we will play today.<br /><br />
 (**Outfit 2: Janissary**):
 
+
 ![Image 1](https://user-images.githubusercontent.com/108436273/177136911-28f60cc3-6c14-4797-bca0-3a299edb9bd8.png)<br /><br />
 Open (**DataPC.forge**), remember in (Lesson 1) I said to you that you can find there all the main characters that you play.<br />
-Open (**92_-__CC_U_Ezio_Janissary.data**), there you can find (**Outfit 2: Janissary**).<br />
+Open (**92_-__CC_U_Ezio_Janissary.data**), there you can find (**Outfit 2: Janissary**).<br /><br />
+![Image 1RE](https://user-images.githubusercontent.com/108436273/177264263-3a1d7c2b-a4ec-4231-877e-4b5537bfc1f3.png)<br /><br />
 
 Now I want you to download (**HxD**), here
 [HxD.zip](https://github.com/Kamzik123/AnvilToolkit-Resources/files/9038089/HxD.zip)<br />
 After you download it, open it and then put in it this file (You will find it in **92_-__CC_U_Ezio_Janissary.data**):<br /><br />
 **0_-__CC_U_Ezio_Janissary.EntityBuilder**<br /><br />
+![Image 2RE](https://user-images.githubusercontent.com/108436273/177264967-51424816-1da2-4cda-bf60-34c7248949d4.png)<br /><br />
+
 Just drag it and put it in (**HxD**) and leave it like that for now.<br />
-Now get back to (**92_-__CC_U_Ezio_Janissary.data**), I want from you now to copy every file but <br />(**0_-__CC_U_Ezio_Janissary.EntityBuilder**).<br />
+Now get back to (**92_-__CC_U_Ezio_Janissary.data**), I want from you now to copy every file but <br />(**0_-__CC_U_Ezio_Janissary.EntityBuilder**).<br /><br />
+![Image 3RE](https://user-images.githubusercontent.com/108436273/177265253-727c1919-d768-476b-b895-88b7b178a762.png)<br /><br />
+
 
 I know that you do not understand the purpose of these actions, I will explain in the end now focus.<br />
-Now get back to (**DataPC.forge**) and open (**89_-__CC_U_EzioAuditore_Ottoman.data**), there you can find <br />(**Outfit 1: Ezio_Ottoman**).<br />
+Now get back to (**DataPC.forge**) and open (**89_-__CC_U_EzioAuditore_Ottoman.data**), there you can find <br />(**Outfit 1: Ezio_Ottoman**).<br /><br />
+![Image 4RE](https://user-images.githubusercontent.com/108436273/177265382-7d7af507-ab5a-48f1-ad0d-ef1b092f3e24.png)<br /><br />
 Delete every file but (**0_-__CC_U_EzioAuditore_Ottoman.EntityBuilder**) then you paste there all the files that you copied.<br />
 Open (**0_-__CC_U_EzioAuditore_Ottoman.EntityBuilder**) in (**HxD**).<br />
 Now, let's explain our actions.<br />
