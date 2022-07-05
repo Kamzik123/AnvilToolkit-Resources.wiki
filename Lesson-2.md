@@ -75,6 +75,24 @@ If you want to change the cape, you can find the files in (**92_-__Ezio_ACR_Chri
 Just search for (**Cape**) and get the (**Texturemap**) files, it's (_The Medici Cape you want to edit_).<br />
 Here is your mod.<br /><br />
 ![Image 4](https://user-images.githubusercontent.com/108436273/177176396-af3d34c6-c7b6-42fa-b3ec-329a3d801fc3.png)<br /><br />
+Let's give you another example using (AC: Rogue).<br />
+You can't play with (Arno's Outfit) in (PC), it's (exclusive for consoles).<br />
+So?<br /> (**Outfit 1: Altair's Robes**) is the outfit that we will sacrifice, (**Outfit 2: Arno's Outfit**) is the outfit that we will play.<br /><br />
+Open (**DataPC_extra_chr.forge**) and search for the word (Arno), it's (AC: Rogue) not (Ezio Trilogy) and that's why the files are different.<br /><br />
+![Image 1RE2](https://user-images.githubusercontent.com/108436273/177310359-6801c8bf-faa8-474c-a0b1-b5d2d592d7c8.png)<br /><br />
+![Image 2RE2](https://user-images.githubusercontent.com/108436273/177310386-0059b67a-0dc7-4b9f-9393-ab23d15c4e96.png)<br /><br />
+Do the same thing, there is no difference here.<br />
+After that, come back and search for the word (altair).<br />
+![Image 3RE2](https://user-images.githubusercontent.com/108436273/177310592-4c1c2359-a2af-4afa-ab88-76a767078f98.png)<br /><br />
+And as you did previously with (ACB) and (ACR), do the same here.<br />
+You can see there what do you need to copy, no difference.<br /><br />
+![Image 4RE2](https://user-images.githubusercontent.com/108436273/177310974-8d39743b-96c2-4653-bf13-2efd31af2756.png)<br /><br />
+After completion, repack the files and open your game.<br />
+Remember, you did your editing in (**Altair's Robes**).<br />
+Don't forget to wear it in the game.<br />
+Here is your mod.<br /><br />
+![Image 5RE2](https://user-images.githubusercontent.com/108436273/177311503-caf517bc-1d3c-49e3-a910-f2385dd216a1.png)<br /><br />
+
 Next part, freund?<br />
 ## Editing Any Text In The Game
 Ok, we are going to edit that text over there to (**Giovanni's Robes**).<br /><br />
