@@ -43,7 +43,7 @@ To make it read the files, follow me.<br /><br />
 ![Image 2](https://user-images.githubusercontent.com/108436273/177145345-2b3c6e7e-67bb-47b4-945b-bb4708eeb401.png)<br /><br />
 What are you seeing here is (**0_-__CC_U_Ezio_Janissary.EntityBuilder**), I want you to copy what I am selecting in the picture.<br />
 Select everything after the first (6 Bytes), then copy what you selected into (**0_-__CC_U_EzioAuditore_Ottoman.EntityBuilder**).<br />
-When you paste what you selected you paste it after the first (6 Bytes) in (**0_-__CC_U_EzioAuditore_Ottoman.EntityBuilder**).<br />
+When you paste what you selected, you paste it after the first (6 Bytes) in (**0_-__CC_U_EzioAuditore_Ottoman.EntityBuilder**).<br />
 Now you told the game to read the files, Simple trick that doesn't need anything.<br />
 You are dealing with something unreasonable, something that only reads but does not understand, so give it what it reads and it will respond.<br /><br />
 Repack your files then open the game.<br />
