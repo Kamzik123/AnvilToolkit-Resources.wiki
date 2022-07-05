@@ -7,7 +7,7 @@ In this lesson we will discuss 4 Things.
 **-We will use (Ezio Trilogy) in this lesson and (AC: Rogue).**<br /><br />
 
 ## Model Swap
-Today we are going to learn how to create a complete modification, using (Ezio Trilogy).<br />
+Today we are going to learn how to create a complete modification, using (Ezio Trilogy) and (AC: Rogue).<br />
 What I want from you is absolute focus, let's start.<br />
 First, we will use (ACR) as our first example to serve our explanation.<br />
 (**Outfit 1: Ezio_Ottoman**) is the outfit that we will sacrifice today, (**Outfit 2: Janissary**) is the outfit that we will play today.<br /><br />
