@@ -71,7 +71,7 @@ Today we are going to make (Ezio) go back in time to his younger days In (ACB).<
 You learn this, then you can make a little and nice mod.<br />
 Open (DataPC.forge), as we said there you can find (The main characters that you play) in (Ezio Trilogy).<br />
 You will find in it (Data files), remember it's (Forge files) then (Data files) then the files that you want to edit.<br /><br /><br />
-![image 3](https://user-images.githubusercontent.com/108436273/176688583-5843a424-f7d0-439d-9f88-b5e3223ffc77.png)<br />
+![Image 3](https://user-images.githubusercontent.com/108436273/177626316-2ec81407-648c-4c06-a585-d1388dcf937f.png)<br />
 
 (91_-Ezio_Florentin.data) that is the file we want, it contains (Ezio's young head).<br />
 When you Open it you see so much files, I know, just search for (head).<br />
