@@ -94,7 +94,7 @@ Search for the word (Head).<br /><br />
 **214-cr_u_ezio_head_FlorentineNoScars_NormalMap**<br /><br />
 Save them as a (DDS) file.<br />
 Now we have (Ezio's young face), let's go to the old one.<br />
-You know what to do now, so here is a test for you, I give you the name and go there.<br />
+You know what to do now, so here is a test for you, I give you the name and you go there.<br />
 (**86_-__Ezio_Rome.data**) there is nothing different, do the same thing.<br />
 after you find (Ezio's old face).<br />
 Here is the name...<br /><br />
