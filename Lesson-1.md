@@ -70,12 +70,12 @@ We are now going to do something real.<br />
 
 Today we are going to make (Ezio) go back in time to his younger days In (ACB).<br />
 You learn this, then you can make a little and nice mod.<br />
-Open (DataPC.forge), as we said there you can find (The main characters that you play) in (Ezio Trilogy).<br />
+Open (**DataPC.forge**), as we said there you can find (The main characters that you play) in (Ezio Trilogy).<br />
 You will find in it (Data files), remember it's (Forge files) then (Data files) then the files that you want to edit.<br /><br /><br />
 <br />
 ![Image 3](https://user-images.githubusercontent.com/108436273/177728923-3ff1f9e4-f1fd-43b6-b141-c5f78b71224a.png)<br /><br />
 
-(91_-Ezio_Florentin.data) that is the file we want, it contains (Ezio's young head).<br />
+(**91_-__Ezio_Florentin.data**) that is the file we want, it contains (Ezio's young head).<br />
 When you Open it you see so much files, I know, just search for (head).<br />
 You need (Texturemap) files.<br />
 Now let us explain what are (Texturemap) files.<br />
@@ -95,17 +95,20 @@ Search for the word (Head).<br /><br />
 Save them as a (DDS) file.<br />
 Now we have (Ezio's young face), let's go to the old one.<br />
 You know what to do now, so here is a test for you, I give you the name and go there.<br />
-(86-Ezio_Rome.data) there is nothing different, do the same thing.<br />
+(**86_-__Ezio_Rome.data**) there is nothing different, do the same thing.<br />
 after you find (Ezio's old face).<br />
 Here is the name...<br /><br />
 **445-CR_U_ezio_Head_Old_DiffuseMap**<br />
 **446-CR_U_ezio_Head_Old_NormalMap**<br /><br />
 Replace them, just click on that replace icon and replace them.<br />
-Now let us repack, after you end the work, get back to the previous page, get back again, you see (86-_Ezio_Rome.data)?<br />
-Repack it.<br />
-Get back twice and repack (DataPC.forge).<br />
+Now let us repack, after you end the work, get back to the previous page, get back again, you see (**86_-__Ezio_Rome.data**)?<br />
+Repack it.<br /><br />
+![Image 5](https://user-images.githubusercontent.com/108436273/177732102-fc662768-7d64-4d93-92ce-156e49572fd5.png)<br /><br />
+
+Get back twice and repack (**DataPC.forge**).<br /><br />
+![Image 6](https://user-images.githubusercontent.com/108436273/177732413-8e937502-a82c-44c6-bfa1-c6a3c5d60177.png)<br /><br />
 
 Here is your mod. <br /><br />
-![Image 5](https://user-images.githubusercontent.com/108436273/176695796-c3732e47-e5f4-4d20-87b8-e7a7927f6c14.png)<br /><br />
+![Image 7](https://user-images.githubusercontent.com/108436273/176695796-c3732e47-e5f4-4d20-87b8-e7a7927f6c14.png)<br /><br />
 best wishes<br />
 Aetiüs
