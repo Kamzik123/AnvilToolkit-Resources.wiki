@@ -68,7 +68,7 @@ Put in your mind that you will always find the texts in (**DataPC.forge**).<br /
 ## (Texturemap) Files
 We are now going to do something real.<br />
 
-Today we are going to make (Ezio) go back in time to his younger days In (ACB).<br />
+Today we are going to make (Ezio) go back in time to his younger days In (**ACB**).<br />
 You learn this, then you can make a little and nice mod.<br />
 Open (**DataPC.forge**), as we said there you can find (The main characters that you play) in (Ezio Trilogy).<br />
 You will find in it (Data files), remember it's (Forge files) then (Data files) then the files that you want to edit.<br /><br /><br />
@@ -76,7 +76,7 @@ You will find in it (Data files), remember it's (Forge files) then (Data files) 
 ![Image 3](https://user-images.githubusercontent.com/108436273/177728923-3ff1f9e4-f1fd-43b6-b141-c5f78b71224a.png)<br /><br />
 
 (**91_-__Ezio_Florentin.data**) that is the file we want, it contains (Ezio's young head).<br />
-When you Open it you see so much files, I know, just search for (head).<br />
+When you Open it you see so much files, I know, just search for (Head).<br />
 You need (Texturemap) files.<br />
 Now let us explain what are (Texturemap) files.<br />
 Look, if you read the file well you will find that there is a (Diffuse) file and a (Normal) file.<br />
