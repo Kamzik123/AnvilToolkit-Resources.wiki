@@ -110,5 +110,30 @@ Get back twice and repack (**DataPC.forge**).<br /><br />
 
 Here is your mod. <br /><br />
 ![Image 7](https://user-images.githubusercontent.com/108436273/176695796-c3732e47-e5f4-4d20-87b8-e7a7927f6c14.png)<br /><br />
+Now what about editing the texture?<br />
+Watch, we will edit (**Drachen Armor**).<br />
+Open (**DataPC.forge**) and then open (**103_-__Ezio_Ultimate_2_HelmschmiedDrachenArmor_EXCpreorder.data**).<br />
+We will edit the cape, search for the word (Cape).<br /><br />
+
+(**35_-_CR_U_Ezio_Ultimate2_Cape_NormalMap.TextureMap**)<br />
+(**34_-_CR_U_Ezio_Ultimate2_Cape_DiffuseMap.TextureMap**)<br /><br />
+![Image 8](https://user-images.githubusercontent.com/108436273/177755926-e13f3e4b-5afb-4097-ae8c-382192aec3eb.png)<br /><br />
+
+Extract them.<br />
+Open them in (**Adobe Photoshop**).<br />
+I am going to change the color of the cape.<br />
+Click on that icon in the picture.<br /><br />
+![Image 9](https://user-images.githubusercontent.com/108436273/177759595-915fc480-657f-4fb9-b5ba-beb63202d8b1.png)<br /><br />
+Select (**Hue/Saturation**).<br /><br />
+![Image 10](https://user-images.githubusercontent.com/108436273/177759801-cc2cce18-a520-45b3-911d-a8f14d6d35e5.png)<br /><br />
+Click on that (Hand Icon) and click on the (Red Cape).<br /><br />
+![Image 11](https://user-images.githubusercontent.com/108436273/177760308-ac7a59d8-d7fa-4384-88fa-793b87cfc4ae.png)<br /><br />
+Use this to change the color.<br /><br />
+![Image 12](https://user-images.githubusercontent.com/108436273/177760560-44647f90-3096-4006-8ac3-a7883ecd5f5e.png)<br /><br />
+After that, save all your work.<br />
+Don't forget to repack.<br />
+Here is your mod.<br /><br />
+
+
 best wishes<br />
 Aetiüs
