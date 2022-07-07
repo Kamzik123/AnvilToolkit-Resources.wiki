@@ -38,9 +38,9 @@ Maybe you will face more than one icon when you add the path, just click on one 
 
 After doing that you will see the files of the game and with this coming, we have finished the current part, so let's move on to the next part.<br />
 ## The Game Files
-We will view here (AC2) files and we will explain the most important files.<br />
+We will view here (**AC2**) files and we will explain the most important files.<br />
 First if you played the game well you will pick up the files with no problem.<br />
-Let's view the most important files in (AC2).<br /><br /><br />
+Let's view the most important files in (**AC2**).<br /><br /><br />
 ![Image 2](https://user-images.githubusercontent.com/108436273/177626316-2ec81407-648c-4c06-a585-d1388dcf937f.png)<br /><br />
 As you can see.<br />
 Now, let's explain them.<br />
@@ -57,13 +57,13 @@ Now, let's explain them.<br />
 ### In (DataPC_Firenze.forge)
 - There you will find any character in (Firenze) and the world of this city<br />
 
-(DataPC_LGS505_Forli_Citadel.forge) (DataPC_LGS08_Monteregionni.forge) (DataPC_Hideout.forge)<br />
+(**DataPC_LGS505_Forli_Citadel.forge**) (**DataPC_LGS08_Monteregionni.forge**) (**DataPC_Hideout.forge**)<br />
 not too much in them.<br />
 But it will grab your attention.<br />
-There is no real difference between the files of (AC2) and (ACB) or (AC2) and (ACR).<br />
+There is no real difference between the files of (**AC2**) and (**ACB**) or (**AC2**) and (**ACR**).<br />
 It is the issue of knowing the names of the cities. If you understand well what I have presented to you here and know the names of the cities, you will know without thinking what the file contains.<br />
 After (Forge files) comes (Data files) then the files that you want to edit.<br />
-Put in your mind that you will always find the texts in (DataPC.forge).<br />
+Put in your mind that you will always find the texts in (**DataPC.forge**).<br />
 **Next part?**
 ## (Texturemap) Files
 We are now going to do something real.<br />
