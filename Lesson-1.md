@@ -41,7 +41,7 @@ After doing that you will see the files of the game and with this coming, we hav
 We will view here (AC2) files and we will explain the most important files.<br />
 First if you played the game well you will pick up the files with no problem.<br />
 Let's view the most important files in (AC2).<br /><br /><br />
-![Image 2](https://user-images.githubusercontent.com/108436273/177626316-2ec81407-648c-4c06-a585-d1388dcf937f.png)<br />
+![Image 2](https://user-images.githubusercontent.com/108436273/177626316-2ec81407-648c-4c06-a585-d1388dcf937f.png)<br /><br />
 As you can see.<br />
 Now, let's explain them.<br />
 ### In (DataPC.forge) 
