@@ -30,7 +30,8 @@ We will use this tool in our journey to explore and edit every (File) in the gam
 The tool is simple to use.<br />
 First, if you wish to start your work you will need to add the right path for this game that you want to edit.<br />
 Click the icon for the game you want to edit and you will see this message.<br /><br /><br />
-![Image 1](https://user-images.githubusercontent.com/108436273/176653767-103196c2-5a80-4b93-9e42-2ebbdb8dfd4d.png)
+![Image 1](https://user-images.githubusercontent.com/108436273/177728088-070e62a8-529e-4429-b5a6-c7c935edc3f3.png)
+
 
 Click (Yes) and then add the path.<br />
 Maybe you will face more than one icon when you add the path, just click on one of them.
@@ -40,7 +41,7 @@ After doing that you will see the files of the game and with this coming, we hav
 We will view here (AC2) files and we will explain the most important files.<br />
 First if you played the game well you will pick up the files with no problem.<br />
 Let's view the most important files in (AC2).<br /><br /><br />
-![Image 3](https://user-images.githubusercontent.com/108436273/177626316-2ec81407-648c-4c06-a585-d1388dcf937f.png)<br />
+![Image 2](https://user-images.githubusercontent.com/108436273/177626316-2ec81407-648c-4c06-a585-d1388dcf937f.png)<br />
 As you can see.<br />
 Now, let's explain them.<br />
 ### In (DataPC.forge) 
@@ -72,6 +73,7 @@ You learn this, then you can make a little and nice mod.<br />
 Open (DataPC.forge), as we said there you can find (The main characters that you play) in (Ezio Trilogy).<br />
 You will find in it (Data files), remember it's (Forge files) then (Data files) then the files that you want to edit.<br /><br /><br />
 <br />
+![Image 3](https://user-images.githubusercontent.com/108436273/177728923-3ff1f9e4-f1fd-43b6-b141-c5f78b71224a.png)<br /><br />
 
 (91_-Ezio_Florentin.data) that is the file we want, it contains (Ezio's young head).<br />
 When you Open it you see so much files, I know, just search for (head).<br />
@@ -83,7 +85,11 @@ Look, if you read the file well you will find that there is a (Diffuse) file and
 There is another file but you will not face it too much, it's (Mask).<br />
 (Mask) is for merging 2 textures.<br />
 Focus, most important file you need is (Diffuse) you need it in order to do anything, also (Normal) but if you wish to make a successful mod, you need the (Diffuse) file.<br />
-I picked up the file, here.<br /><br />
+I picked up the file, here.<br />
+Search for the word (Head).<br /><br />
+![Image 4](https://user-images.githubusercontent.com/108436273/177729622-b8b39be7-fdf1-4e93-844e-2d031c1b99a0.png)<br /><br />
+
+
 **213-cr_u_ezio_head_FlorentineNoScars_DiffuseMap**<br />
 **214-cr_u_ezio_head_FlorentineNoScars_NormalMap**<br /><br />
 Save them as a (DDS) file.<br />
@@ -100,6 +106,6 @@ Repack it.<br />
 Get back twice and repack (DataPC.forge).<br />
 
 Here is your mod. <br /><br />
-![Image 4](https://user-images.githubusercontent.com/108436273/176695796-c3732e47-e5f4-4d20-87b8-e7a7927f6c14.png)<br /><br />
+![Image 5](https://user-images.githubusercontent.com/108436273/176695796-c3732e47-e5f4-4d20-87b8-e7a7927f6c14.png)<br /><br />
 best wishes<br />
 Aetiüs
