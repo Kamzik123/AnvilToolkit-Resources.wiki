@@ -62,8 +62,8 @@ not too much in them.<br />
 But it will grab your attention.<br />
 There is no real difference between the files of (AC2) and (ACB) or (AC2) and (ACR).<br />
 It is the issue of knowing the names of the cities. If you understand well what I have presented to you here and know the names of the cities, you will know without thinking what the file contains.<br />
-After (Forge files) comes (Data files) then the files that you want to edit.
-And put in your mind you will always find the texts in (DataPC.forge).<br />
+After (Forge files) comes (Data files) then the files that you want to edit.<br />
+Put in your mind you will always find the texts in (DataPC.forge).<br />
 **Next part?**
 ## (Texturemap) Files
 We are now going to do something real.<br />
