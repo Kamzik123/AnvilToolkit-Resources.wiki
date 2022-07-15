@@ -1,4 +1,4 @@
-In this lesson we will discuss  Things.
+In this lesson we will discuss 3 Things.
 
 - **Font Editing** 
 - **Editing video files**
