@@ -1,9 +1,8 @@
-In this lesson we will discuss 4 Things.
+In this lesson we will discuss 3 Things.
 
 - **Model Swap** 
 - **Editing Any Text In The Game**
-- **Modifying The Game UI**
-- **Editing The Character's Animation** (_Later_)<br /><br />
+- **Modifying The Game UI**<br /><br />
 **-We will use (Ezio Trilogy) and (AC: Rogue) in this lesson.**<br /><br />
 
 ## Model Swap
