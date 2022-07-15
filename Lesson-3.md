@@ -81,4 +81,8 @@ Here is your mod.<br /><br />
 ![Image 11](https://user-images.githubusercontent.com/108436273/179289179-34f2a98d-289d-4470-b5f1-7835a7324249.png)<br /><br />
 Now you will have no problem editing photos like this.<br />
 As you can see, understanding logic will teach you the rest.<br />
-
+It will be no different from this.<br />
+So far we have finished our first (three lessons).<br />
+The next lesson will be the most difficult and will be full of information.<br /><br /><br />
+Best wishes 
+Aetiüs
