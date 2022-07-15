@@ -25,7 +25,7 @@ These are the files for the (Latin) font:<br /><br />
 **14_-_AC2Aaux_ProLight_Latin_1_MapDesc.data**<br />
 **8_-_AC2Aaux_ProMedium_Latin_1_MapDesc.data**<br />
 **6_-_AC2Aaux_ProBold_Latin_1_MapDesc.data**<br /><br />
-You know when you open them, you will see this.<br /><br />
+when you open them, you will see this.<br /><br />
 ![Image 4](https://user-images.githubusercontent.com/108436273/179257527-491a0fe7-de19-461d-9c96-8292805174a3.png)<br /><br />
 The game font is saved as an image.<br />
 Get your work done and save it as usual.<br />
