@@ -32,4 +32,53 @@ Get your work done and save it as usual.<br />
 Here is your work.<br /><br />
 ![Image 5](https://user-images.githubusercontent.com/108436273/179263016-51bfb44c-7c44-49aa-befd-3d7c69bab9e8.png)<br /><br />
 For adding your own font, it will be covered soon.<br />
+Next part?<br />
 ## Editing video files
+You know that intro from (AC2)?<br />
+[Video.zip](https://github.com/Kamzik123/AnvilToolkit-Resources/files/9122660/Video.zip)<br /><br />
+Do you want to view it like I did?<br />
+Open the main folder then go to (Videos).<br />
+From there you can start doing your work.<br />
+To view them, you need (Rad Game Tools).<br />
+You will find no problem with them, trust me.<br />
+Next part?<br />
+## Modifying The Game UI (In Greater Depth)
+Ok, so here is a thing.<br />
+I can't teach you everything in the (UI).<br />
+I am going to give you the logic and if you learn it, the wind will automatically pull you towards the success.<br />
+Let's start by adjusting the prices of goods in the game.<br />
+### Price Adjustment
+We will use (**AC4**), here is something.<br />
+You will find most of them in (**DataPC.forge**) then (**51_-_Game Bootstrap Settings.data**).<br />
+I will adjust the price of the mortar ammo.<br />
+Search for the word (Mortar).<br />
+You see this file?<br /><br />
+(**2261_-_ACGA_Ammo_Mortar.InventoryItemSettings**)<br /><br />
+![Image 6](https://user-images.githubusercontent.com/108436273/179278985-21e6066d-f884-432e-95c8-b69b437cc255.png)<br /><br />
+Export it and edit the price.<br />
+The price is (50) I am going to make it (1000).<br />
+After all of this, Import that file.<br />
+Don't forget to repack.<br />
+I want you to think well when you throw that ammo, you'll pay a lot for those shots that you're wasting.<br />
+Here is your mod.<br /><br />
+![Image 7](https://user-images.githubusercontent.com/108436273/179281664-6c5ab89d-3823-434c-843f-fb9b46156206.png)<br /><br />
+Other things will not be much different from this example I gave you.<br />
+One more thing to make sure you're good at this, let's change the logo of the game.<br />
+### Edit Game Images
+We will use (ACB).<br />
+See, I am going to change that logo.<br /><br />
+![Image 8](https://user-images.githubusercontent.com/108436273/179286436-2d3e3f8e-d6e4-4a0c-a358-a9896eddeb0a.png)<br /><br />
+Open (DataPC_extra.forge) and search for the word (Logo).<br /><br />
+![Image 9](https://user-images.githubusercontent.com/108436273/179287199-4a5982d9-2fcd-4210-9a71-0b7625e42347.png)<br /><br />
+That file is your target.<br /><br />
+**2635_-_Logo_Assassins.data**<br /><br />
+You see?<br />
+I am going to edit this word.<br /><br />
+![Image 10](https://user-images.githubusercontent.com/108436273/179288025-ab57da81-3b36-4412-83f3-aebbdde767ec.png)<br /><br />
+I will make it blue.<br />
+For you save your work.<br />
+Here is your mod.<br /><br />
+![Image 11](https://user-images.githubusercontent.com/108436273/179289179-34f2a98d-289d-4470-b5f1-7835a7324249.png)<br /><br />
+Now you will have no problem editing photos like this.<br />
+As you can see, understanding logic will teach you the rest.<br />
+
