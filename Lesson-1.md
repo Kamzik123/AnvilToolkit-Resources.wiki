@@ -7,7 +7,7 @@ Here we will discuss how to deal with the game and how to modify it to add speci
 ## Notes
 - **This tutorial is targeting beginners**
 - **The game files will be discussed in** **(4 lessons)**<br />
-We will discuss the necessary things that will help you to do your own modification.<br />
+We will discuss the necessary things that will help you to do your own modification, such as...<br />
 -Adding models<br />
 -Editing any text in the game<br />
 -Modifying the game UI<br />
@@ -20,7 +20,8 @@ We will discuss the necessary things that will help you to do your own modificat
 - **AnvilToolkit**<br />
 - **HxD** (hex editor)
 - **Adobe Photoshop & Paint.NET**
-
+- **Rad Game Tools**
+- **Notepad++**
 # Lesson 1
 In this lesson we will discuss 3 Things (Skip the part you know).
 - **AnvilToolkit**  
@@ -86,7 +87,7 @@ Look, if you read the file well you will find that there is a (Diffuse) file and
 (Normal) is for details.<br />
 There is another file but you will not face it too much, it's (Mask).<br />
 (Mask) is for merging 2 textures.<br />
-Focus, most important file you need is (Diffuse) you need it in order to do anything, also (Normal) but if you wish to make a successful mod, you need the (Diffuse) file.<br />
+Focus, most important file you need is (Diffuse) you need it in order to do anything, also (Normal) file but if you wish to make a successful mod, you need the (Diffuse) file.<br />
 I picked up the file, here.<br />
 Search for the word (Head).<br /><br />
 ![Image 4](https://user-images.githubusercontent.com/108436273/177729622-b8b39be7-fdf1-4e93-844e-2d031c1b99a0.png)<br /><br />
