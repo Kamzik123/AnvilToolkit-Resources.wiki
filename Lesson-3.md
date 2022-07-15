@@ -77,7 +77,7 @@ I am going to edit this word.<br /><br />
 ![Image 10](https://user-images.githubusercontent.com/108436273/179288025-ab57da81-3b36-4412-83f3-aebbdde767ec.png)<br /><br />
 I will make it blue.<br />
 For you, save your work after editing.<br />
-Here is your mod.<br /><br />
+Here is your work.<br /><br />
 ![Image 11](https://user-images.githubusercontent.com/108436273/179289179-34f2a98d-289d-4470-b5f1-7835a7324249.png)<br /><br />
 Now you will have no problem editing photos like this.<br />
 As you can see, understanding the logic will teach you the rest.<br />
