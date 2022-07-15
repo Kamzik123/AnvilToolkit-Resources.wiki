@@ -84,5 +84,5 @@ As you can see, understanding logic will teach you the rest.<br />
 It will be no different from this.<br />
 So far we have finished our first (three lessons).<br />
 The next lesson will be the most difficult and will be full of information.<br /><br /><br />
-Best wishes 
+Best wishes<br />
 Aetiüs
