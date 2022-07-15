@@ -13,5 +13,5 @@ Go back to (**Lesson 2**) and see there how to modify the text.<br />
 let's start.<br /><br />
 
 We will use (**AC2**) to serve our explanation.
-Listen, you'll always get the font in (**DataPC_extra.forge**)
+Listen, you'll always get the font in (**DataPC_extra.forge**).<br /><br />
 ![Image](https://user-images.githubusercontent.com/108436273/179250741-13ad41b3-7f6f-4309-a3b4-901af9ffe15b.png)
