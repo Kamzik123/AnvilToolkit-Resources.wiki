@@ -133,6 +133,7 @@ Use this to change the color.<br /><br />
 After that, save all your work.<br />
 Don't forget to repack.<br />
 Here is your mod.<br /><br />
+![Image 13](https://user-images.githubusercontent.com/108436273/179299655-f9513f94-86c0-4e9e-9d73-665610052bd6.png)<br /><br />
 
 
 Best Wishes<br />
