@@ -135,5 +135,5 @@ Don't forget to repack.<br />
 Here is your mod.<br /><br />
 
 
-best wishes<br />
+Best Wishes<br />
 Aetiüs
