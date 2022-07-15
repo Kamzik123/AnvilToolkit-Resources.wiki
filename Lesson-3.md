@@ -51,7 +51,7 @@ Let's start by adjusting the prices of goods in the game.<br />
 We will use (**AC: Black Flag**), here is something.<br />
 You will find most of them in (**DataPC.forge**) then (**51_-_Game Bootstrap Settings.data**).<br />
 I will adjust the price of the mortar ammo.<br />
-Search for the word (Mortar).<br />
+Search for the word (**Mortar**).<br />
 You see this file?<br /><br />
 (**2261_-_ACGA_Ammo_Mortar.InventoryItemSettings**)<br /><br />
 ![Image 6](https://user-images.githubusercontent.com/108436273/179278985-21e6066d-f884-432e-95c8-b69b437cc255.png)<br /><br />
