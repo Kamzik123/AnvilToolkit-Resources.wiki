@@ -30,6 +30,6 @@ You know when you open them, you will see this.<br /><br />
 The game font is saved as an image.<br />
 Get your work done and save it as usual.<br />
 Here is your work.<br /><br />
-![Image 5](https://user-images.githubusercontent.com/108436273/179261782-3c2a22b5-0442-43aa-92e5-23db80c08ef8.png)<br /><br />
-For adding your own font, it will be covered soon.
-
+![Image 5](https://user-images.githubusercontent.com/108436273/179263016-51bfb44c-7c44-49aa-befd-3d7c69bab9e8.png)<br /><br />
+For adding your own font, it will be covered soon.<br />
+## Editing video files
