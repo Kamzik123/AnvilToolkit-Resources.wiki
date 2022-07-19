@@ -1,7 +1,7 @@
 
 ![ImageStart](https://user-images.githubusercontent.com/108436273/179649269-d08868ab-d8c5-43cd-849b-4cfb6b0b25ba.png)
 ### Author: Aetiüs<br />
-### Lesson 1 - Introduction and Texture editing<br /><br /><br />
+### Lesson 2 - Character swap, localization and UI editing<br /><br /><br />
 
 In this lesson we will discuss 3 Things.
 
