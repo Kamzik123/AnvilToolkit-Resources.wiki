@@ -1,4 +1,5 @@
-![ImageStart](https://user-images.githubusercontent.com/108436273/179649269-d08868ab-d8c5-43cd-849b-4cfb6b0b25ba.png)
+
+![ImageStart](https://user-images.githubusercontent.com/108436273/179650310-b053a41e-d792-446b-b881-bb4ce9d0ad28.png)
 ### Author: Aetiüs<br />
 ### Lesson 3 - <br /><br /><br />
 
