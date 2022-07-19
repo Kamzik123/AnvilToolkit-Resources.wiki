@@ -1,6 +1,6 @@
 ![ImageStart](https://user-images.githubusercontent.com/108436273/179649269-d08868ab-d8c5-43cd-849b-4cfb6b0b25ba.png)
-### Author: Aetiüs<br /><br /><br />
-
+### Author: Aetiüs<br />
+### Lesson 1 - Introduction and Texture editing<br /><br /><br />
 
 # Introduction
 (Assassin's Creed) is one of the best adventure games ever and it is the most important title for (Ubisoft).<br />
