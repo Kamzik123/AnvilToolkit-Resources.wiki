@@ -1,5 +1,5 @@
 
-![ImageStart](https://user-images.githubusercontent.com/108436273/179649269-d08868ab-d8c5-43cd-849b-4cfb6b0b25ba.png)
+![ImageStart](https://user-images.githubusercontent.com/108436273/179650361-a577e0fb-a8b6-4bff-b14d-d339ff0c9a29.png)
 ### Author: Aetiüs<br />
 ### Lesson 2 - Character swap, localization and UI editing<br /><br /><br />
 
