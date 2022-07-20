@@ -14,14 +14,14 @@ When unpacking or repacking files, you should wait for the console to display a 
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_0/Lesson_0_Game_Selector.png?raw=true" max-height="768">
 
 ### 1. Game Entries
-This element contains all of the currently loaded game entries, to open the [Game Explorer](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/#game-explorer), double click on one of the entries.<br/>
+This element contains all of the currently loaded game entries, to open the [Game Explorer](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-0#game-explorer), double click on one of the entries.<br/>
 If you add more than 10 items, you can scroll down to see the rest of the added entries.
 
 ### 2. Game Entry Edit Button
-Clicking this will open the [Game Editor](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/#game-editor) for the selected Game Entry.
+Clicking this will open the [Game Editor](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-0#game-editor) for the selected Game Entry.
 
 ### 3. Add Game Entry Button
-This will add a blank Game Entry and open the [Game Editor](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/#game-editor) for it.
+This will add a blank Game Entry and open the [Game Editor](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-0#game-editor) for it.
 
 ### 4. Settings Button
 As the name suggests, this will open the Settings window.<br/>
@@ -43,16 +43,16 @@ As the name suggests, this opens a window containing the information about the p
 Provides basic presets to fill the rest of the values with default ones.
 
 ### 2. Name
-This is the name of the entry, which will apear under the image in the [Game Selector](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/#game-selector).
+This is the name of the entry, which will apear under the image in the [Game Selector](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-0#game-selector).
 
 ### 3. Path To Game Executable
 This field contains the path to the executable of the game you are planning on editing, to change the path, click on the three dots next to the text box and navigate to the game directory, then double click on the executable file.
 
 ### 4. Path To Entry Icon
-This field contains the path to the icon that will appear on the Game Entry in the [Game Selector](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/#game-selector), to edit the path, click on the three dots next to the text box and navigate to the directory containing the desired image, then double click on the image.
+This field contains the path to the icon that will appear on the Game Entry in the [Game Selector](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-0#game-selector), to edit the path, click on the three dots next to the text box and navigate to the directory containing the desired image, then double click on the image.
 
 ### 5. Icon Preview
-This allows you to visualise the icon as it will appear in the [Game Selector](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/#game-selector).
+This allows you to visualise the icon as it will appear in the [Game Selector](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-0#game-selector).
 
 ## Game Explorer
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_0/Lesson_0_Game_Explorer.png?raw=true" max-height="1024">
@@ -64,7 +64,7 @@ Searches the folder for the specified text, same as Windows Explorer search. To 
 Same folder navigation functionality as Windows Explorer.
 
 ### 3. Home Button
-Reopens the [Game Selector](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/#game-selector) window.
+Reopens the [Game Selector](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-0#game-selector) window.
 
 ### 4. Open Folder
 Opens the game directory in Windows Explorer.
