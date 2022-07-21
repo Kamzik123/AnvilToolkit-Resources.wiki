@@ -1,1 +1,1 @@
-In this lesson we will discuss () Things.
+In this lesson we will discuss _ Things.
