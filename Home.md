@@ -5,3 +5,4 @@
 ### [Lesson 2 - Character swap, localization and UI editing](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-2)
 ### [Lesson 3 - Font Editing, Editing Video Files and Modifying The Game UI](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-3)
 ### [Fixing Assassin's Creed 3 Remastered Normal Maps](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Fixing-Assassin's-Creed-3-Remastered-Normal-Maps)
+### [Fixing Ezio Collection Normal Maps](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Fixing-Ezio-Collection-Normal-Maps)
