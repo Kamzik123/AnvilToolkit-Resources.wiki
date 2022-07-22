@@ -22,7 +22,7 @@
 ### 6. Open a Command line window in that folder
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Ezio_Collection_Normal_Maps/Texconv_1.png?raw=true" width="784">
 
-### 6. Type the command "texconv -reconstructz -sx _Fixed PathToTexture" without quotes into the command line and hit enter
+### 7. Type the command "texconv -reconstructz -sx _Fixed PathToTexture" without quotes into the command line and hit enter
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Ezio_Collection_Normal_Maps/Texconv_2.png?raw=true" width="784">
 
-### 7. Navigate to the folder containing the original texture, you will now have a "Fixed" version in that folder
+### 8. Navigate to the folder containing the original texture, you will now have a "Fixed" version in that folder
