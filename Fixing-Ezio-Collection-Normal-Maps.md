@@ -4,6 +4,10 @@
 ## Fixed Normal Map
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Ezio_Collection_Normal_Maps/Ezio_Collection_NormalMap_Fixed.png?raw=true" width="512" height="512">
 
+## Requirements
+### 1. A program that can edit DDS files and the color channels separately
+An example is Adobe Photoshop with nVidia Texture Tools plugin, which is what I will use.
+
 ## Fixing Process
 ### 1. Open the exported texture in Photoshop and make sure to select "Load Alpha as Channel Instead of Transparency"
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Ezio_Collection_Normal_Maps/Photoshop_1.png?raw=true" width="1256">
