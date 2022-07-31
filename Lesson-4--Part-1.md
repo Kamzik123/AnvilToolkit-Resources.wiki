@@ -13,7 +13,7 @@ We will use (**Ezio Trilogy**) in this lesson.<br /><br />
 
 We are going to use (**AC2**).<br />
 Our goal is to make (Ezio's) movement the same as (Desmond's) movement and to make (Altair) rest a bit.<br />
-you will find the required files that make what we mentioned possible in (DataPC.forge) then (25_-_Game Fix.data).<br />
+you will find the required files that make what we mentioned possible in (**DataPC.forge**) then (**25_-_Game Fix.data**).<br />
 We will start by the movement topic, I want from you to get<br /><br />
 
 **10642_-_ezio_anim_set.AnimSet**<br />
@@ -31,4 +31,15 @@ It won't work, you need the (ID).<br /><br />
 ![Image 3](https://user-images.githubusercontent.com/108436273/182041164-25360dbd-0847-46d1-9135-5f0fe9aad864.png)<br />
 You save what you did and just rename the file.<br /><br />
 Make (Desmond's) file name as (**10642_-_ezio_anim_set.AnimSet**).<br />
-Repack and open your game and you will see the changes.<br />
+Repack and open your game and you will see the changes.<br /><br />
+Now let's make (Altair) rest.<br />
+Again, (**DataPC.forge**) then (**25_-_Game Fix.data**).<br />
+We need<br /><br />
+
+**10638_-_uni_altair_anim_set.AnimSet**<br />
+**10620_-_Merchant_Blacksmith.AnimSet**<br /><br />
+Do the same, no changes.<br />
+Skip 00 and 01 then just copy the next 4 Bytes in **10638_-_uni_altair_anim_set.AnimSet** and paste them in **10620_-_Merchant_Blacksmith.AnimSet**.<br />
+Rename then repack.<br /><br />
+Here is your mod.<br /><br />
+![Image 4](https://user-images.githubusercontent.com/108436273/182041922-d4e9a3ca-e876-4ff5-b607-e8ef18e2dc8a.png)
