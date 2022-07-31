@@ -28,7 +28,7 @@ Put in (**HxD**), **10642_-_ezio_anim_set.AnimSet**<br />
 I want from you to skip 00 and 01 and to copy the next 4 Bytes (ID) from (Ezio's) file and paste it in (Desmond's) file.<br />
 Let's say we renamed (Desmond's) file as (**10642_-_ezio_anim_set.AnimSet**)<br />
 It won't work, you need the (ID).<br /><br />
-![Image 3](https://user-images.githubusercontent.com/108436273/182041164-25360dbd-0847-46d1-9135-5f0fe9aad864.png)<br />
+![Image 3](https://user-images.githubusercontent.com/108436273/182041164-25360dbd-0847-46d1-9135-5f0fe9aad864.png)<br /><br />
 You save what you did and just rename the file.<br /><br />
 Make (Desmond's) file name as (**10642_-_ezio_anim_set.AnimSet**).<br />
 Repack and open your game and you will see the changes.<br /><br />
@@ -39,7 +39,8 @@ We need<br /><br />
 **10638_-_uni_altair_anim_set.AnimSet**<br />
 **10620_-_Merchant_Blacksmith.AnimSet**<br /><br />
 Do the same, no changes.<br />
-Skip 00 and 01 then just copy the next 4 Bytes in **10638_-_uni_altair_anim_set.AnimSet** and paste them in **10620_-_Merchant_Blacksmith.AnimSet**.<br />
+Skip 00 and 01 then just copy the next 4 Bytes in (**10638_-_uni_altair_anim_set.AnimSet**) 
+and paste them in (**10620_-_Merchant_Blacksmith.AnimSet**).<br />
 Rename then repack.<br /><br />
 Here is your mod.<br /><br />
 ![Image 4](https://user-images.githubusercontent.com/108436273/182041922-d4e9a3ca-e876-4ff5-b607-e8ef18e2dc8a.png)
