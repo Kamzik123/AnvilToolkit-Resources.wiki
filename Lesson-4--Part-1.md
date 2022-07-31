@@ -39,7 +39,7 @@ We need<br /><br />
 **10638_-_uni_altair_anim_set.AnimSet**<br />
 **10620_-_Merchant_Blacksmith.AnimSet**<br /><br />
 Do the same, no changes.<br />
-Skip 00 and 01 then just copy the next 4 Bytes in (**10638_-_uni_altair_anim_set.AnimSet**) 
+Skip 00 and 01 then just copy the next 4 Bytes in (**10638_-_uni_altair_anim_set.AnimSet**)<br />
 and paste them in (**10620_-_Merchant_Blacksmith.AnimSet**).<br />
 Rename then repack.<br /><br />
 Here is your mod.<br /><br />
