@@ -5,9 +5,8 @@
 In this lesson we will discuss 2 Things.
 
 - **Changing The Animation of The Characters** 
-- **Mesh Files**
-
--We will use (**Ezio Trilogy**) in this lesson.<br /><br />
+- **Mesh Files**<br /><br />
+**-We will use (**Ezio Trilogy**) in this lesson.**<br /><br />
 
 ## Changing The Animation of The Characters
 
