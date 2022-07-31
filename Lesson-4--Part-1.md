@@ -21,5 +21,14 @@ We will start by the movement topic, I want from you to get<br /><br />
 
 
 ![Image 1](https://user-images.githubusercontent.com/108436273/182040985-935522ca-1fcb-4337-8fa1-5e70045586e9.png)
-![Image 2](https://user-images.githubusercontent.com/108436273/182040987-e420e174-d801-4e11-91a9-56ffbdd77f35.png)
-
+![Image 2](https://user-images.githubusercontent.com/108436273/182040987-e420e174-d801-4e11-91a9-56ffbdd77f35.png)<br /><br />
+Open (HxD).<br />
+Put in (HxD), **10642_-_ezio_anim_set.AnimSet**<br />
+**10641_-_uni_desmond_AC2_anim_set.AnimSet.**<br />
+I want from you to skip 00 and 01 and to copy the next 4 Bytes (ID) from (Ezio's) file and paste it in (Desmond's) file.<br />
+Let's say we renamed (Desmond's) file as (**10642_-_ezio_anim_set.AnimSet**)<br />
+It won't work, you need the (ID).<br />
+![Image 3](https://user-images.githubusercontent.com/108436273/182041164-25360dbd-0847-46d1-9135-5f0fe9aad864.png)<br />
+You save what you did and just rename the file.<br />
+Make (Desmond's) file name as (**10642_-_ezio_anim_set.AnimSet**).<br />
+Repack and open your game and you will see the changes.<br />
