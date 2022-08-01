@@ -26,6 +26,7 @@ We will discuss the necessary things that will help you to do your own modificat
 - **Adobe Photoshop & Paint.NET**
 - **Rad Game Tools**
 - **Notepad++**
+- **Blender**
 # Lesson 1
 In this lesson we will discuss 3 Things (Skip the part you know).
 - **AnvilToolkit**  
