@@ -112,7 +112,7 @@ Get for me the (ID) of the chest that you are currently wearing.<br />
 I am currently wearing (**467_-_CR_U_Ezio_Chest_I_LOD0.Mesh**), I will get the (ID) for it.<br />
 I will search for the (ID) in the (Buildtable) file.<br />
 I will replace all (ID) I see for that chest in (Buildtable) file.<br />
-So after you search, You get me the (ID) for that chest (**467_-_CR_U_Ezio_Chest_I_LOD0.Mesh**)<br />
+So after you search, You get me the (ID) for that chest (**449_-_CR_U_Ezio_Chest_A_LOD0.Mesh**)<br />
 And you replace there.<br />
 Save and repack.<br />
 Here is your mod.<br /><br />
