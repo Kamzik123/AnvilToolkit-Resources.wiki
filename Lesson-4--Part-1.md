@@ -64,3 +64,31 @@ Buildtable files, who reads (Buildtable) files?<br />
 EntityBuilder files.<br />
 
 Now I will teach you more ways to get smart about the game and fool it again.<br />
+Beginning if you want to show (Mesh) files.<br />
+Get your tool, click on the (Mesh) file and the tool, in turn, will create for you a (glb) file.<br />
+Copy that file and put it in (Blender), import the file there.<br />
+Now, let me teach how to delete a (Mesh) file.<br />
+You can delete the (Mesh) file by just deleting it like any normal file.<br />
+But this method does not work in all cases.<br />
+
+So let me teach you a simple way.<br />
+We will remove the mask of (Turkish Assassin Armor).<br />
+You will find the files for this outfit in (DataPC.forge) then
+(95_-__CC_U_EzioAuditoreUltimate_Yussuf.data).<br /><br />
+![Image 6](https://user-images.githubusercontent.com/108436273/182075548-d3699c14-5c1e-4003-bb41-46ec7c884bba.png)<br /><br />
+
+**26_-_CC_U_EzioAuditoreUltimate_Yussuf_Mask**<br />
+**196_-_CC_U_Ezio_ULC_Ultimate_Mask_LOD0**<br /><br />
+
+![Image 7](https://user-images.githubusercontent.com/108436273/182076000-1cabaf4d-d799-447c-bd13-b0b131337a65.png)<br /><br />
+That is the mask, now.<br />
+Open the (Mesh) file in (HxD).<br />
+We want the (ID), so skip with me 00 and 01 and copy the next 4 Bytes.<br /><br />
+![Image 8](https://user-images.githubusercontent.com/108436273/182076276-39761674-a47d-403a-930f-c8e359be2518.png)<br /><br />
+Search for that (ID) in the (Buildtable file).<br /><br />
+![Image 9](https://user-images.githubusercontent.com/108436273/182076396-2bc226c1-583e-43c0-be3b-929034adcf4e.png)<br /><br />
+And, delete it from there.<br />
+Save and repack everything.<br />
+Here is your mod.<br /><br />
+![Image 10](https://user-images.githubusercontent.com/108436273/182077747-8a66a2fc-85ab-4049-bdfa-6cc1c6b53a8d.png)<br /><br />
+
