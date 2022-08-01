@@ -125,7 +125,7 @@ We need two files, no more.<br /><br />
 
 **5906_-_R_Crossbow_LOD0.Mesh**    E3 Crossbow<br />
 **5899_-_R_Crossbow_Ezio_B_LOD0.Mesh**      Currently Crossbow<br />
-All of them in (HxD).<br /><br />
+I want from you to copy those files outside then put them in (HxD).<br /><br />
 You get for me the (ID) from (**5899_-_R_Crossbow_Ezio_B_LOD0.Mesh**).<br />
 You paste it in (**5906_-_R_Crossbow_LOD0.Mesh**).<br />
 You rename and repack.<br /><br />
