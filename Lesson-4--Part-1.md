@@ -48,3 +48,19 @@ Here is your mod.<br /><br />
 
 Next part?<br />
 ## Mesh Files
+![Image 5](https://user-images.githubusercontent.com/108436273/182073367-808a3ea3-9d87-4f8b-9324-0ac4af6e53c6.png)<br /><br />
+That is the Mesh file for (Ezio's Chest).<br />
+From the picture you can know what is the use of them, these files define the shape of what you want to enter, define the borders, and on these limits you set what you want.<br />
+
+
+Now the game will not read these files by itself Do you know who reads them?<br />
+Files named (Buildtable).<br />
+
+Do you know who reads the (Buildtable) files?<br />
+EntityBuilder files.<br />
+one more time<br />
+We have files that define shapes, who reads these files and helps the game to know them?<br />
+Buildtable files, who reads (Buildtable) files?<br />
+EntityBuilder files.<br />
+
+Now I will teach you more ways to get smart about the game and fool it again.<br />
