@@ -117,4 +117,19 @@ And you replace there.<br />
 Save and repack.<br />
 Here is your mod.<br /><br />
 ![Image 13](https://user-images.githubusercontent.com/108436273/182081344-22cb3a96-7a4f-43eb-b13d-8e118870fa99.png)<br /><br />
+One more thing, I will teach how to get that (E3 Crossbow).<br />
+(**DataPC.forge**) then (**29_-_Game Bootstrap Settings.data**).<br />
+We need two files, no more.<br /><br />
+![Image 14](https://user-images.githubusercontent.com/108436273/182082271-79533fbb-c3a7-4b89-8040-c2fcfd802890.png)<br /><br />
+
+
+**5906_-_R_Crossbow_LOD0.Mesh**    E3 Crossbow<br />
+**5899_-_R_Crossbow_Ezio_B_LOD0.Mesh**      Currently Crossbow<br />
+All of them in (HxD) and do that.<br /><br />
+You get for me the (ID) from (**5899_-_R_Crossbow_Ezio_B_LOD0.Mesh**).<br />
+You paste it in (**5906_-_R_Crossbow_LOD0.Mesh**).<br />
+You rename and repack.<br /><br />
+![Image 15](https://user-images.githubusercontent.com/108436273/182082830-4b3cd03e-46d2-4412-b572-da805498def9.png)<br /><br />
+Here is your mod.<br /><br />
+![Image 16](https://user-images.githubusercontent.com/108436273/182083600-c2dcebf5-8b09-4d39-885c-623aa7ddf931.png)<br /><br />
 
