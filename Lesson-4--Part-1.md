@@ -24,7 +24,7 @@ We will start by the movement topic, I want from you to get<br /><br />
 Open (**HxD**).<br />
 Put in (**HxD**), **10642_-_ezio_anim_set.AnimSet**<br />
 **10641_-_uni_desmond_AC2_anim_set.AnimSet.**<br />
-I want from you to skip 00 and 01 and to copy the next 4 Bytes (ID) from (Ezio's) file and paste it in (Desmond's) file.<br />
+Skip 00 and 01 and to copy the next 4 Bytes (ID) from (Ezio's) file and paste it in (Desmond's) file.<br />
 Let's say that we just renamed (Desmond's) file as (**10642_-_ezio_anim_set.AnimSet**)<br />
 It won't work, you need the (ID).<br /><br />
 ![Image 3](https://user-images.githubusercontent.com/108436273/182041164-25360dbd-0847-46d1-9135-5f0fe9aad864.png)<br /><br />
@@ -87,7 +87,7 @@ We want the (ID), so skip with me 00 and 01 and copy the next 4 Bytes.<br /><br 
 ![Image 8](https://user-images.githubusercontent.com/108436273/182076276-39761674-a47d-403a-930f-c8e359be2518.png)<br /><br />
 Search for that (ID) in the (Buildtable file).<br /><br />
 ![Image 9](https://user-images.githubusercontent.com/108436273/182076396-2bc226c1-583e-43c0-be3b-929034adcf4e.png)<br /><br />
-And, delete it from there.<br />
+And, delete it from there by setting the bytes into (00).<br />
 Save and repack everything.<br />
 Here is your mod.<br /><br />
 ![Image 10](https://user-images.githubusercontent.com/108436273/182077747-8a66a2fc-85ab-4049-bdfa-6cc1c6b53a8d.png)<br /><br />
