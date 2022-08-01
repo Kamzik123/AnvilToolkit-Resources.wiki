@@ -46,6 +46,5 @@ Here is your mod.<br /><br />
 
 **Summary**: **You fool the game until you get what you want.**<br />
 
-Next part?
-
+Next part?<br />
 ## Mesh Files
