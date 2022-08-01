@@ -92,3 +92,29 @@ Save and repack everything.<br />
 Here is your mod.<br /><br />
 ![Image 10](https://user-images.githubusercontent.com/108436273/182077747-8a66a2fc-85ab-4049-bdfa-6cc1c6b53a8d.png)<br /><br />
 
+Now that you know how to delete them.<br />
+Let me show you how to use them for your benefit Let me show you how to replace them.<br />
+
+We're going to make Ezio's body look like this<br /><br />
+![Image 11](https://user-images.githubusercontent.com/108436273/182080457-75d05a6c-954a-471f-8811-ae1c2b63e0bf.png)<br /><br />
+Open (DataPC.forge) and (86_-__Ezio_Rome.data).<br />
+Search for the word (Chest).<br /><br />
+![Image 12](https://user-images.githubusercontent.com/108436273/182078834-4609a979-9c03-4824-ab16-ef8b439c729a.png)<br /><br />
+
+
+**467_-_CR_U_Ezio_Chest_I_LOD0.Mesh**<br />
+**449_-_CR_U_Ezio_Chest_A_LOD0.Mesh**<br /><br />
+
+After that search for the word (Shoulder).<br />
+Get for me (**230_-_EzioRome_Body3_Shoulders.BuildTable**) that is the (Buildtable) file.<br />
+Open all them in (HxD), focus.<br />
+Get for me the (ID) of the chest that you are currently wearing.<br />
+I am currently wearing (**467_-_CR_U_Ezio_Chest_I_LOD0.Mesh**), I will get the (ID) for it.<br />
+I will search for the (ID) in the (Buildtable) file.<br />
+I will replace all (ID) I see for that chest in (Buildtable) file.<br />
+So after you search, You get me the (ID) for that chest (**467_-_CR_U_Ezio_Chest_I_LOD0.Mesh**)<br />
+And you replace there.<br />
+Save and repack.<br />
+Here is your mod.<br />
+![Image 13](https://user-images.githubusercontent.com/108436273/182081344-22cb3a96-7a4f-43eb-b13d-8e118870fa99.png)<br />
+
