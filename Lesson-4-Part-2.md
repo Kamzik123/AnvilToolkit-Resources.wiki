@@ -1,6 +1,6 @@
 ![179650361-a577e0fb-a8b6-4bff-b14d-d339ff0c9a29](https://user-images.githubusercontent.com/108436273/182040023-554c8198-e900-4220-b712-895f85eed823.png)
 ### Author: Aetiüs<br />
-### Lesson 4 Part 2 - <br /><br /><br />
+### Lesson 4 Part 2 - Adding Meshes to BuildTables<br /><br /><br />
 
 ## NOTE<br />
 **required version is at least 1.2.4**<br /><br />
@@ -39,7 +39,9 @@ Under the buildcolumns count, that is the start of the buildcolumn and that is<b
 </BuildColumn<br />
 The end of the buildcoulumn.<br />
 So you made +1 to buildcoulmn count to add a new buildcolumn, now how are you going to add new one?<br />
-Just copy from the start of the buildcolumn that I showed you to the end and paste it like new one.<br />
+Just copy from the start of the buildcolumn that I showed you to the end and paste it like new one.<br /><br />
+![image](https://user-images.githubusercontent.com/108436273/188205128-6ce7aab0-74f5-4394-9241-4a7bf196be86.png)<br /><br />
+
 There are a few thing that you need to edit, here Buildcolumn ID, change it, and that line.<br /><br />
 ![image](https://user-images.githubusercontent.com/108436273/188186350-34b18065-4627-4fe8-9fcd-5c19bd1164ca.png)<br /><br />
 You see that (1), change that number to another, I will change it into 49.<br />
@@ -53,6 +55,8 @@ Copy that from the start of                 <DynamicProperty<br />
                     <FileReference<br /><br />
 To                 </DynamicProperty<br />
                 </FileReference<br /><br />
+![image](https://user-images.githubusercontent.com/108436273/188204977-ca1abcfc-f106-4eb0-9d47-edf940ff502f.png)<br /><br />
+
 Now you get back to (Desmond) buildtable and add those into the file like you added the new buildcolumn.<br />
 And yeah "Index" Type change the number of it to the number you wrote in the buildcolumn.<br />
 I changed it to 49 so I will change that number to 49.<br />
