@@ -43,6 +43,8 @@ There are a few thing that you need to edit, here Buildcolumn ID, change it, and
 ![image](https://user-images.githubusercontent.com/108436273/188186350-34b18065-4627-4fe8-9fcd-5c19bd1164ca.png)<br /><br />
 You see that (1), change that number to another, I will change it into 49.<br />
 You finished the first part, you created new buildcolumn, now let us get down to the BUILDROW.<br /><br /><br /><br />
+![image](https://user-images.githubusercontent.com/108436273/188197665-7c3d64ab-d8de-4639-b77b-203f86c9bf82.png)<br /><br />
+
 Let us change that num 6 into num 7 as we are going to add a new buildrow.<br />
 After you do that, remember that you extracted the buildtable file for the (**Legionnaire_Ezio**)?<br />
 Open it and search for the word ''CASQUE''.<br /><br />
