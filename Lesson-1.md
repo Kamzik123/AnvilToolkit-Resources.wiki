@@ -16,7 +16,7 @@ We will discuss the necessary things that will help you to do your own modificat
 -Editing any text in the game<br />
 -Modifying the game UI<br />
 -Modify the animation of the characters<br />
--Game font modification<br />
+-Game font editing<br />
 - **We will focus on (Ezio Trilogy)**<br />
 (Ezio Trilogy) is a game that you can edit easily without facing weird problems, learning it will make you learn the other.
 ### Things You Will Need
