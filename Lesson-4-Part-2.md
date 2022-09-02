@@ -3,7 +3,8 @@
 ### Lesson 4 Part 2 - Adding Meshes to BuildTables<br /><br /><br />
 
 ## NOTE<br />
-**required version is at least 1.2.4**<br /><br />
+**Required version is at least 1.2.4**<br /><br />
+There is a mesh limit for the (Ezio trilogy) games, it can take 15 meshes, after that the character will not load.
 In this lesson we will discuss 1 thing.<br />
 
 - **Adding a Mesh File** <br /><br />
