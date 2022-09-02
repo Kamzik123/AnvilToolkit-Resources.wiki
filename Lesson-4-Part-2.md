@@ -49,7 +49,7 @@ Open it and search for the word ''CASQUE''.<br /><br />
 Copy that from the start of                 <DynamicProperty<br />
                     <FileReference<br /><br />
 To                 </DynamicProperty<br />
-                <DynamicProperty<br /><br />
+                </FileReference<br /><br />
 Now you get back to (Desmond) buildtable and add those into the file like you added the new buildcolumn.<br />
 And yeah "Index" Type change the number of it to the number you wrote in the buildcolumn.<br />
 I changed it to 49 so I will change that number that to 49.<br />
