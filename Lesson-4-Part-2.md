@@ -54,7 +54,7 @@ To                 </DynamicProperty<br />
                 </FileReference<br /><br />
 Now you get back to (Desmond) buildtable and add those into the file like you added the new buildcolumn.<br />
 And yeah "Index" Type change the number of it to the number you wrote in the buildcolumn.<br />
-I changed it to 49 so I will change that number that to 49.<br />
+I changed it to 49 so I will change that number to 49.<br />
 
 Save your changes and copy the (Mesh) files for the helmet and the material and textures and open your game.<br />
 From all of this you can understand that BuildColums are the titles for the buildtable files<br /> and the job for the buildrow is to
