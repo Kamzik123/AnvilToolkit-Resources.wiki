@@ -64,7 +64,7 @@ I changed it to 49 so I will change that number to 49.<br />
 
 Save your changes and copy the (Mesh) files for the helmet and the material and textures and open your game.<br />
 From all of this you can understand that BuildColums are the titles for the buildtable files<br /> and the job for the buildrow is to
-Guide (Buildcolums) on what files they should load.<br />
+Guide (Buildcolums) on what files they should load.<br /><br />
 We are now finished.<br />
 I hope you benefited from this tutorial and previous lessons, Put this knowledge to good use.<br />
 Here is your mod.<br /><br />
