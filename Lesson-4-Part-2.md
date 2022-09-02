@@ -43,7 +43,7 @@ So you made +1 to buildcoulmn count to add a new buildcolumn, now how are you go
 Copy from the start of the buildcolumn that I showed you to the end and paste it.<br /><br />
 ![image](https://user-images.githubusercontent.com/108436273/188205128-6ce7aab0-74f5-4394-9241-4a7bf196be86.png)<br /><br />
 
-There are a few thing that you need to edit, here Buildcolumn ID, change it, and that line.<br /><br />
+There are a few thing that you need to edit, Buildcolumn ID, change it, and that line.<br /><br />
 ![image](https://user-images.githubusercontent.com/108436273/188186350-34b18065-4627-4fe8-9fcd-5c19bd1164ca.png)<br /><br />
 You see that (1), change that number to another, I will change it into 49.<br />
 You finished the first part, you created new buildcolumn, now let us get down to the BUILDROW.<br /><br /><br /><br />
