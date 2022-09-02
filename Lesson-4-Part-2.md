@@ -4,7 +4,7 @@
 
 ## NOTE<br />
 **Required version is at least 1.2.4**<br /><br />
-**There is a mesh limit for the (Ezio trilogy) games**<br /> **it can take 15 meshes, after that the character will not load.**
+**There is a mesh limit for the (Ezio trilogy) games**<br /> **it can take 15 meshes, after that the character will not load.**<br />
 In this lesson we will discuss 1 thing.<br />
 
 - **Adding a Mesh File** <br /><br />
