@@ -46,10 +46,10 @@ You finished the first part, you created new buildcolumn, now let us get down to
 Let us change that num 6 into num 7 as we are going to add a new buildrow.<br />
 After you do that, remember that you extracted the buildtable file for the (**Legionnaire_Ezio**)?<br />
 Open it and search for the word ''CASQUE''.<br /><br />
-Copy that from the start of                 <DynamicProperty><br />
-                    <FileReference><br /><br />
-To                 </DynamicProperty><br />
-                <DynamicProperty><br /><br />
+Copy that from the start of                 <DynamicProperty<br />
+                    <FileReference<br /><br />
+To                 </DynamicProperty<br />
+                <DynamicProperty<br /><br />
 Now you get back to (Desmond) buildtable and add those into the file like you added the new buildcolumn.<br />
 And yeah "Index" Type change the number of it to the number you wrote in the buildcolumn.<br />
 I changed it to 49 so I will change that number that to 49.<br />
