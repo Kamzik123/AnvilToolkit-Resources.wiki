@@ -15,7 +15,7 @@ In this lesson we will discuss 1 thing.<br />
 In (**Lesson 4 Part 1**) we talked about deleting (Mesh) files or swapping them...<br />
 Here we will talk about adding one.
 
-AND YES, with this you can fix that eye problem when you swap any character<br />
+Yes, with this you can fix that eye problem when you swap any character<br />
 or fix (Ezio's) beard in (Turkish Assassin Armor) when we removed his mask.<br /><br />
 
 Weird problems that came with previous lessons, you will know how to solve them here.<br />
