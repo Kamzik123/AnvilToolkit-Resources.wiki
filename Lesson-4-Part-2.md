@@ -26,7 +26,7 @@ Those files and write ''Helmet'' and copy every file you find.<br />
 Now if you didn't update your tool, go and update it.<br />
 Write in the search ''Visual'' and double click on the buildtable file and extract it.<br />
 Let us go to (Desmond) file.<br />
-Extract (**_-_CU_Desmond_HB**).<br />
+Extract (**_-_CU_Desmond_HB**).<br /><br />
 ![image](https://user-images.githubusercontent.com/108436273/188182909-9f049538-6d99-41d7-87f2-230bce0278e2.png)<br /><br />
 You see that line? if you are going to add any mesh file, first thing look for that line at the start.<br />
 "BuildColumns" Count, as you are going to add a new Buildcolumn in order to make what you wish.<br />
