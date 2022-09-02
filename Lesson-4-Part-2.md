@@ -2,9 +2,11 @@
 ### Author: Aetiüs<br />
 ### Lesson 4 Part 2 - <br /><br /><br />
 
-In this lesson we will discuss 1 thing.
+### Warning
+**required version is at least 1.2.4**<br />
+In this lesson we will discuss 1 thing.<br />
 
-- **Adding a Mesh File** <br /><br /><br />
+- **Adding a Mesh File** <br /><br />
 **-We will use (**Ezio Trilogy**) in this lesson.**<br /><br />
 
 ## Adding a Mesh File
@@ -22,8 +24,7 @@ Let us make Desmond wear a helmet.<br /><br />
 Ok, the helmet we need is in (**_-_CR_U_Legionnaire_Ezio.data**).<br /><br />
 
 ![Image 1](https://user-images.githubusercontent.com/108436273/188181871-9f38f391-170b-47e8-8af5-a50cdfbb279f.png)<br /><br />
-Those files and write ''Helmet'' and copy every file you find.<br />
-Now if you didn't update your tool, go and update it.<br />
+We need these files and alos write ''Helmet'' and copy every file you will find.<br />
 Write in the search ''Visual'' and double click on the buildtable file and extract it.<br />
 Let us go to (Desmond) file.<br />
 Extract (**_-_CU_Desmond_HB**).<br /><br />
