@@ -2,7 +2,7 @@
 ### Author: Aetiüs<br />
 ### Lesson 4 Part 2 - <br /><br /><br />
 
-## Warning<br />
+## NOTE<br />
 **required version is at least 1.2.4**<br /><br />
 In this lesson we will discuss 1 thing.<br />
 
