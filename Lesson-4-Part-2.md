@@ -25,7 +25,7 @@ Let us make Desmond wear a _helmet_.<br /><br />
 Ok, the helmet we need is in (**_-_CR_U_Legionnaire_Ezio.data**).<br /><br />
 
 ![Image 1](https://user-images.githubusercontent.com/108436273/188181871-9f38f391-170b-47e8-8af5-a50cdfbb279f.png)<br /><br />
-We need these files and alos write ''Helmet'' and copy every file you will find.<br />
+We need these files and also write ''Helmet'' and copy every file you will find.<br />
 Write in the search ''Visual'' and double click on the buildtable file and extract it.<br />
 Let us go to (Desmond) file.<br />
 Extract (**_-_CU_Desmond_HB**).<br /><br />
