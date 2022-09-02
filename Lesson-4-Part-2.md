@@ -19,7 +19,7 @@ Weird problems that came with previous lessons, you will know how to solve them 
 
 First let us start with (**ACB**).<br />
 Let us make Desmond wear a helmet.<br /><br />
-Ok, the helmet we need is in (_-_CR_U_Legionnaire_Ezio.data).<br /><br />
+Ok, the helmet we need is in (**_-_CR_U_Legionnaire_Ezio.data**).<br /><br />
 
 ![Image 1](https://user-images.githubusercontent.com/108436273/188181871-9f38f391-170b-47e8-8af5-a50cdfbb279f.png)<br /><br />
 Those files and write ''Helmet'' and copy every file you find.<br />
