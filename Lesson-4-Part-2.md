@@ -2,7 +2,7 @@
 ### Author: Aetiüs<br />
 ### Lesson 4 Part 2 - <br /><br /><br />
 
-In this lesson we will discuss '' '' Things.
+In this lesson we will discuss 1 thing.
 
 - **Adding a Mesh File** <br /><br /><br />
 **-We will use (**Ezio Trilogy**) in this lesson.**<br /><br />
