@@ -34,15 +34,15 @@ So you are going to add +1 to that number in the BuildColums Count if you are th
 So now it's 8, you are going to make it 9.
 Now you see that?
         <BuildColumn ID<br /><br />
-Under the buildcolumns count, look that is the start of the buildcolumn and that is         </BuildColumn><br />
+Under the buildcolumns count, that is the start of the buildcolumn and that is<br />
+</BuildColumn<br />
 The end of the buildcoulumn.<br />
 So you made +1 to buildcoulmn count to add a new buildcolumn, now how are you going to add new one?<br />
 Just copy from the start of the buildcolumn that I showed you to the end and paste it like new one.<br />
 There are a few thing that you need to edit, here Buildcolumn ID, change it, and that line.<br /><br />
 ![image](https://user-images.githubusercontent.com/108436273/188186350-34b18065-4627-4fe8-9fcd-5c19bd1164ca.png)<br /><br />
 You see that (1), change that number to another, I will change it into 49.<br />
-You finished the first part, you created new buildcolumn, now let us get down to the BUILDROW.<br /><br />
-![image](https://user-images.githubusercontent.com/108436273/188188280-7a642262-18de-4f5c-9989-b8d0ed2a0da9.png)<br /><br />
+You finished the first part, you created new buildcolumn, now let us get down to the BUILDROW.<br /><br /><br /><br />
 Let us change that num 6 into num 7 as we are going to add a new buildrow.<br />
 After you do that, remember that you extracted the buildtable file for the (**Legionnaire_Ezio**)?<br />
 Open it and search for the word ''CASQUE''.<br /><br />
