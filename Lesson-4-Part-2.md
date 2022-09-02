@@ -2,8 +2,8 @@
 ### Author: Aetiüs<br />
 ### Lesson 4 Part 2 - <br /><br /><br />
 
-### Warning
-**required version is at least 1.2.4**<br />
+## Warning<br />
+**required version is at least 1.2.4**<br /><br />
 In this lesson we will discuss 1 thing.<br />
 
 - **Adding a Mesh File** <br /><br />
