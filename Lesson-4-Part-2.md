@@ -40,7 +40,7 @@ Under the buildcolumns count, that is the start of the buildcolumn and that is<b
 </BuildColumn<br />
 The end of the buildcoulumn.<br />
 So you made +1 to buildcoulmn count to add a new buildcolumn, now how are you going to add new one?<br />
-Just copy from the start of the buildcolumn that I showed you to the end and paste it like new one.<br /><br />
+Copy from the start of the buildcolumn that I showed you to the end and paste it like new one.<br /><br />
 ![image](https://user-images.githubusercontent.com/108436273/188205128-6ce7aab0-74f5-4394-9241-4a7bf196be86.png)<br /><br />
 
 There are a few thing that you need to edit, here Buildcolumn ID, change it, and that line.<br /><br />
