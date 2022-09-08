@@ -117,6 +117,7 @@ Get back twice and repack (**DataPC.forge**).<br /><br />
 ![Image 6](https://user-images.githubusercontent.com/108436273/177732413-8e937502-a82c-44c6-bfa1-c6a3c5d60177.png)<br /><br />
 
 Here is your mod. <br /><br />
+![Untitled](https://user-images.githubusercontent.com/108436273/189012818-2cacdd6c-600a-42b2-970f-d1d8e60cb5fa.png)
 ![Image 7](https://user-images.githubusercontent.com/108436273/176695796-c3732e47-e5f4-4d20-87b8-e7a7927f6c14.png)<br /><br />
 Now what about editing the texture?<br />
 Watch, we will edit (**Drachen Armor**).<br />
