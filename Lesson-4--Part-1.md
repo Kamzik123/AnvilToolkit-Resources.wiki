@@ -128,7 +128,8 @@ We need two files, no more.<br /><br />
 I want from you to copy those files outside then put them in (HxD).<br /><br />
 You get for me the (ID) from (**5899_-_R_Crossbow_Ezio_B_LOD0.Mesh**).<br />
 You paste it in (**5906_-_R_Crossbow_LOD0.Mesh**).<br />
-You rename and repack.<br /><br />
+You rename and repack.<br />
+And game reads from ID, not names so what you need is the ID.<br /><br />
 ![Image 15](https://user-images.githubusercontent.com/108436273/182082830-4b3cd03e-46d2-4412-b572-da805498def9.png)<br /><br />
 Here is your mod.<br /><br />
 ![Image 16](https://user-images.githubusercontent.com/108436273/182083600-c2dcebf5-8b09-4d39-885c-623aa7ddf931.png)<br /><br />
