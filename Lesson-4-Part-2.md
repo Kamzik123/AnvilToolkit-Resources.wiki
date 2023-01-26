@@ -43,7 +43,7 @@ So I want you to focus with me, I want you to open the file and search for the w
 ![image](https://user-images.githubusercontent.com/108436273/214848273-aa5cc2eb-4ab3-48bd-8106-7fd33c14ecc4.png)<br /><br />
 From (<DynamicProperty Index="2")<br />
 Into (</DynamicProperty)<br />
-And save it into another file (Create a txt file and save it in it).<br />
+And save it in another file (Create a txt file and save it in it).<br />
 What you just copied is the ID of the (LODSelector) file, you are going to need it.<br />
 If you focus well you will see that ID starts from (<DynamicProperty) and ends with (</DynamicProperty).<br />
 So you understand where is the start and the end of the ID.<br /><br />
