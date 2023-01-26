@@ -47,9 +47,9 @@ And save it in another file (Create a txt file and save it in it).<br />
 What you just copied is the ID of the (LODSelector) file, you are going to need it.<br />
 If you focus well you will see that ID starts from (<DynamicProperty) and ends with (</DynamicProperty).<br />
 So you understand where is the start and the end of the ID.<br /><br />
-Before we go from (Borgia's) file grab these three files.<br /><br />
+Before we go from (Borgia's) file, grab these three files.<br /><br />
 ![image](https://user-images.githubusercontent.com/108436273/214850341-5d28c5a4-c7b4-4683-8e79-a7c46b7cc23b.png)<br /><br />
-So you can see the textures of the hair and here is some information, the mesh file reads the (Material) file and the (Material) reads the (TextureSet)<br />
+So you can see the textures of the hair and here is some information, the mesh file reads the (Material) file and the (Material) reads the (TextureSet)
 and the (TextureSet) reads the (TextureMap) files.<br /><br />
 Ok, we finished our work with (Borgia's) file.<br /><br /><br />
 Let us go into (Desmond) file that in (**DataPC.forge then _-_CR_U_Desmond_Uplay_OverrideBuilder.data**)<br /><br />
