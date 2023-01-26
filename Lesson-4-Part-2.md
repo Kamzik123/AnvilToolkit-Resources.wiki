@@ -88,7 +88,7 @@ Import the xml file back into the buildtable file.<br /><br />
 Make sure that you put the all the (LODSelector Mesh Material Textureset Texturemap) files and repack your data and forge file.<br />
 Here is your mod.<br /><br />
 ![image](https://user-images.githubusercontent.com/108436273/214858977-cf8fd857-55f8-4649-a2da-4cee425da6a0.png)<br /><br />
-Best wishes
+Best Wishes
 Aetiüs
 
  
