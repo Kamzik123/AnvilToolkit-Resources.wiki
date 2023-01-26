@@ -66,10 +66,9 @@ So how we add a buildcolumn? Simply copy one of the buildcolumns in the file and
 The buildcolumn starts with (BuildColumn ID=) and it ends with (</BuildColumn).<br />
 After you copy it and paste it in the same file, it's just like you wrote a new one you added a new one<br />
 Don't paste it on one of the buildcolums<br />
-That in file but add a new one<br /><br />
+That in file but, add a new one<br /><br />
 First I want you to change the ID of the buildcolumn into another ID that's not in the file, Change last two numbers of the ID into 99 for example<br /><br />
 ![image](https://user-images.githubusercontent.com/108436273/214855051-43392065-a137-437d-815d-639eee62b4ca.png)<br /><br />
-Any number that's not in the file.<br />
 And change the Index number into anything that's not in the file too, I will change it into 49 as an example.<br /><br />
 ![image](https://user-images.githubusercontent.com/108436273/214855516-e2195471-4416-43a7-96e0-695fc8d38253.png)<br /><br />
 Now let us get down into the buildrow texts, And I want you to add 1 into that 6.<br />
@@ -88,7 +87,7 @@ Import the xml file back into the buildtable file.<br /><br />
 Make sure that you put the all the (LODSelector Mesh Material Textureset Texturemap) files and repack your data and forge file.<br />
 Here is your mod.<br /><br />
 ![image](https://user-images.githubusercontent.com/108436273/214858977-cf8fd857-55f8-4649-a2da-4cee425da6a0.png)<br /><br />
-Best Wishes
+Best Wishes<br />
 Aetiüs
 
  
