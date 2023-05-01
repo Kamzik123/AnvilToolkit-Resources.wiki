@@ -1,5 +1,5 @@
 # Introduction
-This page will tell you everything you need to know about the Texture Viewer so you can start creating texture mods as soon as possible.
+This page will tell you everything you need to know about the [Texture Viewer](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Viewer) so you can start creating texture mods as soon as possible.
 
 ### Note: This tutorial has been made for the version 1.2.7 of the toolkit, which has not been released yet.
 
@@ -16,7 +16,7 @@ Allows you to save the TextureMap as either TextureMap formats for other support
 Allows you to select an image which will replace the current TextureMap image data. The process of replacing the image is discussed in more detail [here](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Viewer#replacing-the-image).
 
 ### 4. Tools Button
-This button houses an extra set of tools for editing the Texture Maps. These are discussed in more detail [here](https://google.com).
+This button houses an extra set of tools for editing the Texture Maps. These are discussed in more detail [here](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Viewer#extra-tools).
 
 ### 5. Texture Info
 This part of the viewer shows extra information about the TextureMap file. The most important value is "Pixel Format", this is what you should try to match when editing textures. Note: DXT1 and DXT1A are treated the same by the game.
@@ -35,15 +35,15 @@ These buttons allow you to mirror the texture either vertically or horizontally 
 Double click a TextureMap file in the [Game Explorer](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-0#game-explorer).
 
 ### TextureMap files with CompiledMip files
-Some games store parts of the textures in separate "CompiledMip" files. These are generally found in separate data files in the same forge file as the TextureMap files, without them the texture cannot be exported.  Double click a TextureMap file in the [Game Explorer](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-0#game-explorer) and the Texture Viewer will ask you to load these files if the game requires it.
+Some games store parts of the textures in separate "CompiledMip" files. These are generally found in separate data files in the same forge file as the TextureMap files, without them the texture cannot be exported.  Double click a TextureMap file in the [Game Explorer](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-0#game-explorer) and the [Texture Viewer](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Viewer) will ask you to load these files if the game requires it.
 
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/raw/main/Wiki/Images/Texture_Viewer/Opening_Textures_With_CompiledMip.gif" max-height="512">
 
 ## Replacing the Image
 It is recommended to replace the image with another DDS image file, as that allows you to control the [Pixel Format](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Viewer#5-texture-info), but basically any image format will work.<br>
-There are two ways of replacing the image in the Texture Viewer.<br>
+There are two ways of replacing the image in the [Texture Viewer](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Viewer).<br>
 The first one is by clicking on the [Replace Button](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Viewer#3-replace-button) and selecting a new image file.<br>
-The second one is drag & dropping a new image file onto the Texture Viewer window.
+The second one is drag & dropping a new image file onto the [Texture Viewer](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Viewer) window.
 
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/raw/main/Wiki/Images/Texture_Viewer/Replacing_Image_File.gif" max-height="512">
 
