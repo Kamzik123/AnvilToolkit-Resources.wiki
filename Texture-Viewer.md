@@ -1,7 +1,7 @@
 # Introduction
 This page will tell you everything you need to know about the Texture Viewer so you can start creating texture mods as soon as possible.
 
-## Note: This tutorial has been made for the version 1.2.7 of the toolkit, which has not been released yet.
+### Note: This tutorial has been made for the version 1.2.7 of the toolkit, which has not been released yet.
 
 ## Texture Viewer Window
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Texture_Viewer/Texture_Viewer_Window.png" max-height="512">
@@ -13,7 +13,7 @@ Saves your edits into the TextureMap file and, if the game requires it, into the
 Allows you to save the TextureMap as either TextureMap formats for other supported games or other image formats, such as DDS, JPG, PNG or TGA.
 
 ### 3. Replace Button
-Allows you to select an image which will replace the current TextureMap image data. The process of replacing the image is discussed in more detail [here](https://google.com).
+Allows you to select an image which will replace the current TextureMap image data. The process of replacing the image is discussed in more detail [here](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Viewer#replacing-the-image).
 
 ### 4. Tools Button
 This button houses an extra set of tools for editing the Texture Maps. These are discussed in more detail [here](https://google.com).
@@ -39,10 +39,20 @@ Some games store parts of the textures in separate "CompiledMip" files. These ar
 
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/raw/main/Wiki/Images/Texture_Viewer/Opening_Textures_With_CompiledMip.gif" max-height="512">
 
-### Replacing the Image
+## Replacing the Image
 It is recommended to replace the image with another DDS image file, as that allows you to control the [Pixel Format](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Viewer#5-texture-info), but basically any image format will work.<br>
 There are two ways of replacing the image in the Texture Viewer.<br>
 The first one is by clicking on the [Replace Button](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Viewer#3-replace-button) and selecting a new image file.<br>
 The second one is drag & dropping a new image file onto the Texture Viewer window.
 
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/raw/main/Wiki/Images/Texture_Viewer/Replacing_Image_File.gif" max-height="512">
+
+## Extra Tools
+### Convert an Assassin's Creed III Remastered Normal Map to a Standard Normal Map
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/raw/main/Wiki/Images/Texture_Viewer/AC3R_To_Standard.png" max-height="512">
+
+### Convert an Assassin's Creed II/Brotherhood Normal Map to a Standard Normal Map
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/raw/main/Wiki/Images/Texture_Viewer/AC2ACB_To_Standard.png" max-height="512">
+
+### Convert a Standard Normal Map to an Assassin's Creed II/Brotherhood Normal Map
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/raw/main/Wiki/Images/Texture_Viewer/Standard_To_AC2ACB.png" max-height="512">
