@@ -18,7 +18,6 @@ Allows you to select an image which will replace the current TextureMap image da
 ### 4. Tools Button
 This button houses an extra set of tools for editing the Texture Maps. These are discussed in more detail [here](https://google.com).
 
-
 ### 5. Texture Info
 This part of the viewer shows extra information about the TextureMap file. The most important value is "Pixel Format", this is what you should try to match when editing textures. Note: DXT1 and DXT1A are treated the same by the game.
 
@@ -30,3 +29,14 @@ This is the ID of the TextureMap file which is used to reference it in TextureSe
 
 ### 8. Vertical and Horizontal Flip Buttons
 These buttons allow you to mirror the texture either vertically or horizontally without the need of exporting it and editing it in an external program.
+
+## Opening Textures
+### Simple TextureMap files
+Double click a TextureMap file in the [Game Explorer](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-0#game-explorer).
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/raw/main/Wiki/Images/Texture_Viewer/Opening_Simple_TextureMaps.gif" max-height="512">
+
+### TextureMap files with CompiledMip files
+Some games store parts of the textures in separate "CompiledMip" files. These are generally found in separate data files in the same forge file as the TextureMap files, without them the texture cannot be exported.  Double click a TextureMap file in the [Game Explorer](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-0#game-explorer) and the Texture Viewer will ask you to load these files if the game requires it.
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/raw/main/Wiki/Images/Texture_Viewer/Opening_Textures_With_CompiledMip.gif" max-height="512">
