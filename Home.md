@@ -1,5 +1,6 @@
 ## Welcome to the AnvilToolkit wiki, you can find tutorials and resources here!
 
+### [Editors and Tools](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/AnvilToolkit-Editors)
 ### [Lesson 0 - Basics](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-0)
 ### [Lesson 1 - Introduction and Texture editing](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-1)
 ### [Lesson 2 - Character swap, localization and UI editing](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-2)
