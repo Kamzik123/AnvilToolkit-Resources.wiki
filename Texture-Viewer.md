@@ -1,8 +1,6 @@
 # Introduction
 This page will tell you everything you need to know about the [Texture Viewer](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Viewer) so you can start creating texture mods as soon as possible.
 
-### Note: This tutorial has been made for the version 1.2.7 of the toolkit, which has not been released yet.
-
 ## Texture Viewer Window
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Texture_Viewer/Texture_Viewer_Window.png" max-height="512">
 
