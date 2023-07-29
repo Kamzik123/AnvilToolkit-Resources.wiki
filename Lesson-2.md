@@ -98,7 +98,7 @@ Here is your mod.<br /><br />
 ![Image 5RE2](https://user-images.githubusercontent.com/108436273/177311503-caf517bc-1d3c-49e3-a910-f2385dd216a1.png)<br /><br />
 
 ### Note
-Another thing, you see for newer (Assassin's Creed) games it's from byte 0A.
+Another thing, you see for newer (Assassin's Creed) games the id is from byte 02 to byte 09.
 
 Next part, freund?<br />
 ## Editing Any Text In The Game
