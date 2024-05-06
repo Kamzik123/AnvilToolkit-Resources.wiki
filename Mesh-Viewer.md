@@ -53,13 +53,48 @@ Right click on the desired skeleton and click "Set as main".<br>
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Setting_Main_Skeleton.png" max-height="512">
 
 # Exporting files
-This section will show you how to export Meshes/Skeletons to either glTF or BuildTables.
+This section will show you how to export Meshes/Skeletons to either glTF, BuildTables or XMLs.
 
 ## Exporting to glTF
 You can either export the whole scene as one glTF file or you can export all of the individual meshes as separate glTF files.
 
 ### Exporting the scene from the tree view
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Exporting_Scene_GLB_TreeView.gif" max-height="512">
 
 ### Exporting the scene using the Save As button
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Exporting_Scene_GLB_Save_As.gif" max-height="512">
 
 ### Exporting each Mesh into an individual glTF file
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Exporting_Separate_Meshes_Save_As.gif" max-height="512">
+
+## Exporting to BuildTables
+You can either export the whole scene into a BuildTable set or export Mesh/Skeleton BuildTables individually.<br>
+The scene BuildTable set will consist of three BuildTables, one for Meshes, one for Skeletons and a master BuildTable which loads the other two BuildTables. This way all you need to do is reference the master BuildTable in the EntityBuilder or another BuildTable to load all of the Meshes and Skeletons.<br>
+When exporting the scene or the individual Skeletons BuildTable, you have the option to include only addon Skeletons or all Skeletons. Including only addon Skeletons will skip the "main" skeleton we discussed earlier.<br>
+
+### Exporting the scene to a BuildTable set with all Skeletons
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Exporting_Scene_BuildTable_All_Skeletons.gif" max-height="512">
+
+### Exporting the scene to a BuildTable set with just addon Skeletons
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Exporting_Scene_BuildTable_Addon_Skeletons.gif" max-height="512">
+
+### Exporting the Skeletons BuildTable with all Skeletons
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Exporting_All_Skeletons_BuildTable.gif" max-height="512">
+
+### Exporting the Skeletons BuildTable with just addon Skeletons
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Exporting_Addon_Skeletons_BuildTable.gif" max-height="512">
+
+### Exporting the Meshes BuildTable
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Exporting_Meshes_BuildTable.gif" max-height="512">
+
+## Exporting to XML
+You can also export all of the loaded Skeletons to the XML format for editing.<br>
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Exporting_Individual_Skeletons_XMLs.gif" max-height="512">
+
+# Importing files
+Importing is done by drag and dropping a GLB file onto the Mesh Viewer window.<br>
+If you have any meshes loaded in the Mesh Viewer while you are dropping a GLB file onto it, all Meshes with matching IDs will be replaced, if a Mesh has a unique ID or no Meshes are loaded, the Meshes will be added.
+
+## Importing a GLB file
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Exporting_Individual_Skeletons_XMLs.gif" max-height="512">
