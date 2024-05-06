@@ -28,7 +28,7 @@ Shows the details of the currently selected Mesh/Skeleton and allows you to edit
 # Loading files
 
 ## Loading meshes
-Files can be loaded either by double clicking the files or right clicking and selecting "Open Mesh Viewer".
+Files can be loaded either by double clicking the files or right clicking and selecting "Open mesh viewer".
 
 ### Loading each mesh one by one
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Loading_Meshes_1_by_1.gif" max-height="512">
@@ -98,3 +98,54 @@ If you have any meshes loaded in the Mesh Viewer while you are dropping a GLB fi
 
 ## Importing a GLB file
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Importing_GLB.gif" max-height="512">
+
+# Blender exporting and importing
+
+## Blender import settings
+When importing a GLB file into Blender, it is very important to use these import settings.<br>
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Mesh_Viewer_Blender_Import_Settings.png" max-height="512">
+
+## Creating a GLB file
+It is recommended to use the [AnvilToolkit Blender export preset](https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Blender/AnvilToolkit_Blender_4.0_ImportExport_Preset.zip) when creating GLB files.<br>
+If you have meshes which you would not like to get exported, you must change the export settings to include only the selected files as shown in this gif.<br>
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Blender_Export.gif" max-height="512">
+
+# Blender naming conventions
+
+## Materials
+Since materials are used for defining the separate Mesh Primitives, it is useful to follow this naming convention so all materials get assigned correctly automatically.<br>
+The toolkit ignores everything after the dot in the material names, so, for example, Material_1.001 and Material_1.002 will import with the same ID.<br>
+If a material name is not numeric, the toolkit will automatically convert it to a numeric ID.<br>
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Materials_Naming_Convention.png" max-height="512">
+
+## Vertex colors
+Due to Blender's limitations, Vertex color must follow a set naming convention in order for the toolkit to import them correctly.<br>
+- Color 0: This color can have any name you want
+- Colors 1 - 4: These colors must be named "_COLOR_n", with n representing the index of the color, so for example Color 1 would be "_COLOR_1". It is case sensitive.<br>
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Vertex_Color_Naming_Convention.png" max-height="512">
+
+# Common errors
+
+## Missing camos in GRB or weird shading on some Meshes
+This is usually caused by either not importing the necessary Vertex Colors or each Vertex Color being the wrong color.<br>
+When creating custom Meshes, it is best to try to match the Vertex Colors of the original Meshes as close as possible.<br>
+You must also select the required Vertex Colors in the Mesh Import Settings.<br>
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Mesh_Import_Settings.png" max-height="512">
+
+## Greyed out Tangents
+This is caused by the Mesh not being triangulated before exporting it from Blender. It can be fixed by first triangulating the Mesh, using the "Triangulate" modifier, in Blender and then exporting it.
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Mesh_Viewer_Triangulating_Mesh.gif" max-height="512">
+
+## Exceeding the bone limit
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Mesh_Import_Too_Many_Bones.png" max-height="512">
+
+This is caused by having a Mesh Primitive exceed the game's limit for bones per Primitive. In most games it is 42. This can be fixed by assigning a separate material to some vertices in Blender and reexporting the mesh.<br>
+The Mesh Primitive number tells you which material you have to separate into two or more materials, it is a direct index in the materials list. You can follow the Materials naming convention so all of the separated Mesh Primitives import with the same Material ID.<br>
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Separating_Mesh_Primitives.gif" max-height="512">
