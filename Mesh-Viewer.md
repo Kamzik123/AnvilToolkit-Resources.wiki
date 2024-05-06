@@ -28,20 +28,29 @@ Shows the details of the currently selected Mesh/Skeleton and allows you to edit
 # Loading files
 
 ## Loading meshes
+Files can be loaded either by double clicking the files or right clicking and selecting "Open Mesh Viewer".
 
 ### Loading each mesh one by one
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Loading_Meshes_1_by_1.gif" max-height="512">
 
 ### Loading multiple meshes at once
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Batch_Loading_Meshes.gif" max-height="512">
 
 ## Loading skeletons
 
+### Loading skeleton files
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Loading_Skeletons.gif" max-height="512">
+
 ### Skeleton order
 When loading skeletons, it is important to load the "main" skeleton first. It is easy to see when the skeletons were loaded in the incorrect order, as they will look deformed. In this example the main skeleton is the "Generic_Unique_Male" skeleton.<br>
-Is is possible to set which skeleton is the main one after loading all the skeleton files.
+Is is possible to set which skeleton is the main one after loading all the skeleton files.<br>
 
-### Loading skeleton files
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Mesh_Viewer_Skeleton_Order.jpg" max-height="512">
 
 ### Setting skeleton as the main skeleton
+Right click on the desired skeleton and click "Set as main".<br>
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Setting_Main_Skeleton.png" max-height="512">
 
 # Exporting files
 This section will show you how to export Meshes/Skeletons to either glTF or BuildTables.
