@@ -115,7 +115,7 @@ If you have meshes which you would not like to get exported, you must change the
 # Blender naming conventions
 
 ## Materials
-Since materials are used for defining the separate Mesh Primitives, it is useful to follow this naming convention so all materials get assigned correctly automatically.<br>
+Since materials are used for defining the [separate Mesh Primitives](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Mesh-Viewer#exceeding-the-bone-limit), it is useful to follow this naming convention so all materials get assigned correctly automatically.<br>
 The toolkit ignores everything after the dot in the material names, so, for example, Material_1.001 and Material_1.002 will import with the same ID.<br>
 If a material name is not numeric, the toolkit will automatically convert it to a numeric ID.<br>
 
@@ -146,6 +146,6 @@ This is caused by the Mesh not being triangulated before exporting it from Blend
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Mesh_Import_Too_Many_Bones.png" max-height="512">
 
 This is caused by having a Mesh Primitive exceed the game's limit for bones per Primitive. In most games it is 42. This can be fixed by assigning a separate material to some vertices in Blender and reexporting the mesh.<br>
-The Mesh Primitive number tells you which material you have to separate into two or more materials, it is a direct index in the materials list. You can follow the Materials naming convention so all of the separated Mesh Primitives import with the same Material ID.<br>
+The Mesh Primitive number tells you which material you have to separate into two or more materials, it is a direct index in the materials list. You can follow the [Materials naming convention](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Mesh-Viewer#materials) so all of the separated Mesh Primitives import with the same Material ID.<br>
 
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Separating_Mesh_Primitives.gif" max-height="512">
