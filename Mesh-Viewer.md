@@ -97,4 +97,4 @@ Importing is done by drag and dropping a GLB file onto the Mesh Viewer window.<b
 If you have any meshes loaded in the Mesh Viewer while you are dropping a GLB file onto it, all Meshes with matching IDs will be replaced, if a Mesh has a unique ID or no Meshes are loaded, the Meshes will be added.
 
 ## Importing a GLB file
-<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Exporting_Individual_Skeletons_XMLs.gif" max-height="512">
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Importing_GLB.gif" max-height="512">
