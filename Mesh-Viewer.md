@@ -1,6 +1,10 @@
 # Introduction
 This page will tell you everything you need to know about the [Mesh Viewer](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Mesh-Viewer) so you can start creating custom mesh mods as soon as possible.
 
+## Bone Count Limitations
+All of pre-Assassin's Creed Unity games have a limit of 255 bones for each character, if you exceed the limit on a character, the game will crash.<br>
+All post-Unity games, Ghost Recon Breakpoint included, have a limit of 65535 bones.
+
 ## Mesh Viewer Window
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Mesh_Viewer_Window.png" max-height="512">
 
