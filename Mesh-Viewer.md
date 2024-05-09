@@ -5,6 +5,9 @@ This page will tell you everything you need to know about the [Mesh Viewer](http
 All of pre-Assassin's Creed Unity games have a limit of 255 bones for each character, if you exceed the limit on a character, the game will crash.<br>
 All post-Unity games, Ghost Recon Breakpoint included, have a limit of 65535 bones.
 
+## Blender Versions
+The toolkit has been made with Blender 4.0 and 4.1 in mind, it has not been tested on older Blender versions and probably won't work with older versions.
+
 ## Mesh Viewer Window
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Mesh_Viewer_Window.png" max-height="512">
 
