@@ -149,6 +149,11 @@ This is caused by the Mesh not being triangulated before exporting it from Blend
 
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Mesh_Viewer_Triangulating_Mesh.gif" max-height="512">
 
+## Missing Tangents error
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Mesh_Import_Missing_Tangent.png" max-height="512">
+
+Same thing as [Greyed out Tangents](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Mesh-Viewer#greyed-out-tangents)
+
 ## Exceeding the bone limit
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Mesh_Viewer/Mesh_Import_Too_Many_Bones.png" max-height="512">
 
