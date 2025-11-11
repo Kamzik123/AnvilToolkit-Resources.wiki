@@ -5,16 +5,17 @@
 
 # Introduction
 The Assassin's Creed series is one of Ubisoft's most prominent IPs.<br />
-Over the years there has been numerous entries with different characters, within different settings, during different time periods.<br />
+Over the years there has been numerous entries with different characters, in different settings, during different time periods.<br />
 These games have been using different versions of Ubisoft's in-house game engine known as the "Anvil Engine"<br /><br />
 
 **The various types of files and how to modify them using Anviltoolkit will be covered over 4 lessons**<br /><br />
+
 **Each lesson will go cover the following subjects:**<br />
 - Text and UI modification<br />
 - Texture, material and model modification<br />
 - Character animation swapping and modifying<br />
 - Fonts and video file modification<br />
-- Unique IDs (can be retroactively used for almost all the previous subjects stated here)
+- File IDs and unique IDs (can be retroactively used for almost all the previous subjects stated here)
 
 Note: **The Ezio Trilogy will be used as the main example for modding as it's easier to use for beginners compared to later entries**<br /><br />
 
@@ -87,15 +88,13 @@ After finding the name and editing it **"Giovanni's Robes"** I will now import m
 ![Image 5](https://user-images.githubusercontent.com/108436273/177303454-4ab54541-b7b8-4d2b-ba39-6228bd05fd75.png)<br /><br />
 
 ## Modifying The Game UI
-Now here's an example for editing images inside the game, by swapping the original Florentine Ezio image into a custom one.<br /><br />
+Now here's an example for editing images inside the game, by swapping the original Florentine Ezio image into a custom one [Image 7.zip](https://github.com/Kamzik123/AnvilToolkit-Resources/files/9041188/Image.7.zip)<br /><br />
 ![Image 6](https://user-images.githubusercontent.com/108436273/177193690-491bd04c-2eb5-47b3-af55-96beea176c09.png)
 ![Image 7](https://user-images.githubusercontent.com/108436273/177194884-3509b96a-a37b-4961-917a-73e4557ec3ac.png)<br />
 
-**Reminder:** you will find most of the UI related files inside **DataPC_extra.forge**.<br />
+**Remember**, you will find most of the UI related files inside **DataPC_extra.forge**.<br />
 Open it and search for **1888_-_ACB_Inventory_Outfits_YoungFlorentinEzio_MapDesc.data**.<br />
-for this example I will be using this [Image 7.zip](https://github.com/Kamzik123/AnvilToolkit-Resources/files/9041188/Image.7.zip)<br />
-Do your editing then repack everything.<br /><br />
-Voila! There's your custom UI mod.<br /><br />
+Make your edits, then repack all the relevant files and voila! There's your custom UI mod.<br /><br />
 ![Image 8](https://user-images.githubusercontent.com/108436273/177197923-4262034f-3151-44c6-a06f-0f19a7e64df3.png)<br /><br />
 
 ![Image 9](https://user-images.githubusercontent.com/108436273/177197936-5cdb7ef1-c0f7-4842-a7a9-a734dadefca1.png)<br />
