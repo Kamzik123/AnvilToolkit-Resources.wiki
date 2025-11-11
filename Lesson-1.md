@@ -100,7 +100,6 @@ Voila! There's your custom UI mod.<br /><br />
 ![Image 9](https://user-images.githubusercontent.com/108436273/177197936-5cdb7ef1-c0f7-4842-a7a9-a734dadefca1.png)<br />
 **2nd example in Assassin's Creed: Revelations** <br />
 
-I'll count on you to do better pictures.<br /><br />
+I'll count on you to use/make better pictures. Best of luck!<br /><br />
 
-Best Wishes<br />
 Aetiüs
