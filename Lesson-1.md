@@ -1,7 +1,7 @@
 ![ImageStart](https://user-images.githubusercontent.com/108436273/179650361-a577e0fb-a8b6-4bff-b14d-d339ff0c9a29.png)
 ### Author: Aetiüs<br />
 ### Revised by: BELIAR<br /><br />
-### Lesson 1 - Basics + Text & UI Editing<br /><br />
+### Lesson 1 - Introduction + Text & UI Editing<br /><br />
 
 # Introduction
 The Assassin's Creed series is one of Ubisoft's most prominent IPs.<br />
