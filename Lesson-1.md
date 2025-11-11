@@ -1,148 +1,106 @@
 ![ImageStart](https://user-images.githubusercontent.com/108436273/179650361-a577e0fb-a8b6-4bff-b14d-d339ff0c9a29.png)
 ### Author: Aetiüs<br />
-### Lesson 1 - Introduction and Texture editing<br /><br /><br />
+### Revised by: BELIAR<br /><br />
+### Lesson 1 - Basics + Text & UI Editing<br /><br />
 
 # Introduction
-(Assassin's Creed) is one of the best adventure games ever and it is the most important title for (Ubisoft).<br />
-Over a period of time not less than a decade, we lived with the stories of her great characters.
+The Assassin's Creed series is one of Ubisoft's most prominent IPs.<br />
+Over the years there has been numerous entries with different characters, within different settings, during different time periods.<br />
+These games have been using different versions of Ubisoft's in-house game engine known as the "Anvil Engine"<br /><br />
 
-Here we will discuss how to deal with the game and how to modify it to add special touches to the series using (AnvilToolkit).
+**The various types of files and how to modify them using Anviltoolkit will be covered over 4 lessons**<br /><br />
+**Each lesson will go cover the following subjects:**<br />
+- Editing text, font and UI<br />
+- Texture and material editing<br />
+- Model swapping and editing<br />
+- Modifying/swapping character animations<br /><br />
 
-## Notes
-- **This tutorial is targeting beginners**
-- **The game files will be discussed in** **(4 lessons)**<br />
-We will discuss the necessary things that will help you to do your own modification, such as...<br />
--Adding models<br />
--Editing any text in the game<br />
--Modifying the game UI<br />
--Modify the animation of the characters<br />
--Game font editing<br />
-- **We will focus on (Ezio Trilogy)**<br />
-(Ezio Trilogy) is a game that you can edit easily without facing weird problems, learning it will make you learn the other.
-### Things You Will Need
-- **PC**<br />
+Note: **The Ezio Trilogy will be used as the main example for modding as it's easier to use for beginners compared to later entries**<br /><br />
+
+### Things You Will Need:
+- **A personal computer (PC)**<br />
 - **AnvilToolkit**<br />
-- **HxD** (hex editor)
-- **Adobe Photoshop & Paint.NET**
-- **Rad Game Tools**
-- **Notepad++**
-- **Blender**
-# Lesson 1
-In this lesson we will discuss 3 Things (Skip the part you know).
-- **AnvilToolkit**  
-- **The Game Files**
-- **(Texturemap) Files**
+- **Notepad++**<br />
+- **Image editing apps** (e.g. Adobe Photoshop & Paint.NET)<br />
+- **Blender** (Ideally version 4.0 - 4.1)<br />
+- **Hex editing program** (e.g. HxD)<br />
+- **Rad Game Tools**<br /><br />
+
+# Lesson 1 - Basics + Text & UI Editing
+**This lesson will over 3 Topics**<br />
+Note: you can skip the parts you already know<br />
+- **AnvilToolkit fundamentals**  
+- **Game files**
+- **Editing text, font and UI**<br /><br />
 
 ## AnvilToolkit
-We will use this tool in our journey to explore and edit every (File) in the game.<br />
-The tool is simple to use.<br />
-First, if you wish to start your work you will need to add the right path for this game that you want to edit.<br />
-Click the icon for the game you want to edit and you will see this message.<br /><br /><br />
+The main tool required to edit the files within the supported "Anvil Engine" games.<br />
+First, to start your work you will need to add the right "path" for the game you wish to modify.<br />
+Click or add the icon for the game you want to edit and you will see this message.<br /><br /><br />
 ![Image 1](https://user-images.githubusercontent.com/108436273/177728088-070e62a8-529e-4429-b5a6-c7c935edc3f3.png)
 
 
-Click (Yes) and then add the path.<br />
-Maybe you will face more than one icon when you add the path, just click on one of them.
+Click Yes and then proceed to add the coresponding game's executable (**.exe**) path.<br />
+Example: **D:\Games\Assassin's Creed II\steamapps\common\Assassin's Creed 2\AssassinCreedIIGame.exe**
 
-After doing that you will see the files of the game and with this coming, we have finished the current part, so let's move on to the next part.<br />
-## The Game Files
-We will view here (**AC2**) files and we will explain the most important files.<br />
-First if you played the game well you will pick up the files with no problem.<br />
-Let's view the most important files in (**AC2**).<br /><br /><br />
+Once done correctly you will see the game's files and with that done, we can now begin.<br /><br />
+
+## Game Files
+We will be using **Assassin's Creed 2**'s files for this lesson's example and will explain the most important files.<br />
+note: **The file names tend to resemble things in the game you pick such as locations and characters**, so prior experience does help<br /><br />
+
 ![Image 2](https://user-images.githubusercontent.com/108436273/177626316-2ec81407-648c-4c06-a585-d1388dcf937f.png)<br /><br />
-As you can see.<br />
-Now, let's explain them.<br />
-### In (DataPC.forge) 
-- You will find (Ezio or Altair and desmond files) (The main characters that you play)
-- All the texts of the game<br />
-### In (DataPC_Abstergo.forge)
-- You will find there all the modern characters that the game contain<br />
-### In (DataPC_Altair_Memory.forge)
-- From the file name, you will find there most things about (Altair) or that memory environment (Altair dream sequence)<br />
-### In (DataPC_extra.forge)
-- There you will find most of the (UI)
-- Fonts of the game<br />
-### In (DataPC_Firenze.forge)
-- There you will find any character in (Firenze) and the world of this city<br />
 
-(**DataPC_LGS505_Forli_Citadel.forge**) (**DataPC_LGS08_Monteregionni.forge**) (**DataPC_Hideout.forge**)<br />
-not too much in them.<br />
-But it will grab your attention.<br />
-There is no real difference between the files of (**AC2**) and (**ACB**) or (**AC2**) and (**ACR**).<br />
-It is the issue of knowing the names of the cities. If you understand well what I have presented to you here and know the names of the cities, you will know without thinking what the file contains.<br />
-After (Forge files) comes (Data files) then the files that you want to edit.<br />
-Put in your mind that you will always find the texts in (**DataPC.forge**).<br />
-**Next part?**
-## (Texturemap) Files
-We are now going to do something real.<br />
+## **Basic explanation for the files and what they contain:**<br />
+### DataPC.forge 
+- You will mostly find the main playable character files and their various costumes. (**e.g. Ezio, Altair and Desmond**)
+- All the texts files in the game<br />
+### DataPC_extra.forge
+- Contains most of the game's UI files
+- Fonts used in the game's texts<br />
+### DataPC_Abstergo.forge
+- Contains the relevant "modern day" characters and assets that were used in the Abstergo section of the campaign.<br />
+### DataPC_Altair_Memory.forge
+- Contains the relevant files used in the infamous Altair "dream sequence".<br />
+### DataPC_Firenze.forge
+- Contains assets used in the Firenze map (A.K.A Florence)<br /><br />
 
-Today we are going to make (Ezio) go back in time to his younger days In (**ACB**).<br />
-You learn this, then you can make a little and nice mod.<br />
-Open (**DataPC.forge**), as we said there you can find (The main characters that you play) in (Ezio Trilogy).<br />
-You will find in it (Data files), remember it's (Forge files) then (Data files) then the files that you want to edit.<br /><br /><br />
-<br />
-![Image 3](https://user-images.githubusercontent.com/108436273/177728923-3ff1f9e4-f1fd-43b6-b141-c5f78b71224a.png)<br /><br />
+As stated earlier having prior knowledge of the game, it's characters and locations will be extremely useful in finding which **Forge** or **Data** file you wish to edit.<br />
+Inside the **"Forge"** files are **"Data"** files which contains the files you want to edit.<br />
+Keep in mind that you will usually find texts files inside **DataPC.forge**.<br /><br />
 
-(**91_-__Ezio_Florentin.data**) that is the file we want, it contains (Ezio's young head).<br />
-When you Open it you see so much files, I know, just search for (Head).<br />
-You need (Texturemap) files.<br />
-Now let us explain what are (Texturemap) files.<br />
-Look, if you read the file well you will find that there is a (Diffuse) file and a (Normal) file.<br />
-(Diffuse) used to Define the colors of the texture.<br />
-(Normal) is for details.<br />
-There is another file but you will not face it too much, it's (Mask).<br />
-(Mask) is for merging 2 textures.<br />
-Focus, most important file you need is (Diffuse) you need it in order to do anything, also (Normal) file but if you wish to make a successful mod, you need the (Diffuse) file.<br />
-I picked up the file, here.<br />
-Search for the word (Head).<br /><br />
-![Image 4](https://user-images.githubusercontent.com/108436273/177729622-b8b39be7-fdf1-4e93-844e-2d031c1b99a0.png)<br /><br />
+## Editing Any Text In The Game
+**Assassin's Creed: Brotherhood, will be used for this lesson.**<br />
+Ok, we are going to edit the highlighted text and change it to "Giovanni's Robes".<br />
 
+![Image 3](https://user-images.githubusercontent.com/108436273/177189756-7bb5e24a-8e91-4d72-bd2d-ae3dc4e086c7.png)<br />
 
-**213-cr_u_ezio_head_FlorentineNoScars_DiffuseMap**<br />
-**214-cr_u_ezio_head_FlorentineNoScars_NormalMap**<br /><br />
-Save them as a (DDS) file.<br />
-Now we have (Ezio's young face), let's go to the old one.<br />
-You know what to do now, so here is a test for you, I give you the name and you go there.<br />
-(**86_-__Ezio_Rome.data**) there is nothing different, do the same thing.<br />
-after you find (Ezio's old face).<br />
-Here is the name...<br /><br />
-**445-CR_U_ezio_Head_Old_DiffuseMap**<br />
-**446-CR_U_ezio_Head_Old_NormalMap**<br /><br />
-Replace them, just click on that replace icon and replace them.<br />
-Now let us repack, after you end the work, get back to the previous page, get back again, you see (**86_-__Ezio_Rome.data**)?<br />
-Repack it.<br /><br />
-![Image 5](https://user-images.githubusercontent.com/108436273/177732102-fc662768-7d64-4d93-92ce-156e49572fd5.png)<br /><br />
+To find the relevant text files you will need to unpack **DataPC.forge**.<br />
+My game's language for example is set to German, so I would open **50_-_LocalizationPackage_German.data**.<br />
+If your primary language is English, open **41_-_LocalizationPackage_English.data**.<br /><br />
+![Image 4](https://user-images.githubusercontent.com/108436273/177303010-f276b2ef-d571-492a-a259-852082155d38.png)<br />
 
-Get back twice and repack (**DataPC.forge**).<br /><br />
-![Image 6](https://user-images.githubusercontent.com/108436273/177732413-8e937502-a82c-44c6-bfa1-c6a3c5d60177.png)<br /><br />
+Now export it into a .xml file. Search for the corresponding outfit's name in the xml via Notepad++<br />
+(**ideally use Notepad++'s search feature to find the name**)<br />
+After finding the name and editing it **"Giovanni's Robes"** I will now import my modified xml file in place of where the original localization Package was<br /><br />
+![Image 5](https://user-images.githubusercontent.com/108436273/177303454-4ab54541-b7b8-4d2b-ba39-6228bd05fd75.png)<br /><br />
 
-Here is your mod. <br /><br />
-![Image 7](https://user-images.githubusercontent.com/108436273/176695796-c3732e47-e5f4-4d20-87b8-e7a7927f6c14.png)<br /><br />
-Now what about editing the texture?<br />
-Watch, we will edit (**Drachen Armor**).<br />
-Open (**DataPC.forge**) and then open (**103_-__Ezio_Ultimate_2_HelmschmiedDrachenArmor_EXCpreorder.data**).<br />
-We will edit the cape, search for the word (Cape).<br /><br />
+## Modifying The Game UI
+Now here's an example for editing images inside the game, by swapping the original Florentine Ezio image into a custom one.<br /><br />
+![Image 6](https://user-images.githubusercontent.com/108436273/177193690-491bd04c-2eb5-47b3-af55-96beea176c09.png)
+![Image 7](https://user-images.githubusercontent.com/108436273/177194884-3509b96a-a37b-4961-917a-73e4557ec3ac.png)<br />
 
-(**35_-_CR_U_Ezio_Ultimate2_Cape_NormalMap.TextureMap**)<br />
-(**34_-_CR_U_Ezio_Ultimate2_Cape_DiffuseMap.TextureMap**)<br /><br />
-![Image 8](https://user-images.githubusercontent.com/108436273/177755926-e13f3e4b-5afb-4097-ae8c-382192aec3eb.png)<br /><br />
+**Reminder:** you will find most of the UI related files inside **DataPC_extra.forge**.<br />
+Open it and search for **1888_-_ACB_Inventory_Outfits_YoungFlorentinEzio_MapDesc.data**.<br />
+for this example I will be using this [Image 7.zip](https://github.com/Kamzik123/AnvilToolkit-Resources/files/9041188/Image.7.zip)<br />
+Do your editing then repack everything.<br /><br />
+Voila! There's your custom UI mod.<br /><br />
+![Image 8](https://user-images.githubusercontent.com/108436273/177197923-4262034f-3151-44c6-a06f-0f19a7e64df3.png)<br /><br />
 
-Extract them.<br />
-Open them in (**Adobe Photoshop**).<br />
-I am going to change the color of the cape.<br />
-Click on that icon in the picture.<br /><br />
-![Image 9](https://user-images.githubusercontent.com/108436273/177759595-915fc480-657f-4fb9-b5ba-beb63202d8b1.png)<br /><br />
-Select (**Hue/Saturation**).<br /><br />
-![Image 10](https://user-images.githubusercontent.com/108436273/177759801-cc2cce18-a520-45b3-911d-a8f14d6d35e5.png)<br /><br />
-Click on that (Hand Icon) and click on the (Red Cape).<br /><br />
-![Image 11](https://user-images.githubusercontent.com/108436273/177760308-ac7a59d8-d7fa-4384-88fa-793b87cfc4ae.png)<br /><br />
-Use this to change the color.<br /><br />
-![Image 12](https://user-images.githubusercontent.com/108436273/177760560-44647f90-3096-4006-8ac3-a7883ecd5f5e.png)<br /><br />
-After that, save all your work.<br />
-Don't forget to repack.<br />
-Here is your mod.<br /><br />
-![Image 13](https://user-images.githubusercontent.com/108436273/179299655-f9513f94-86c0-4e9e-9d73-665610052bd6.png)<br /><br />
+![Image 9](https://user-images.githubusercontent.com/108436273/177197936-5cdb7ef1-c0f7-4842-a7a9-a734dadefca1.png)<br />
+**2nd example in Assassin's Creed: Revelations** <br />
 
+I'll count on you to do better pictures.<br /><br />
 
 Best Wishes<br />
 Aetiüs
