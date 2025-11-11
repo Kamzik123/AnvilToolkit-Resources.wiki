@@ -2,7 +2,7 @@
 
 ### [Editors and Tools](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/AnvilToolkit-Editors)
 ### [Lesson 0 - Basics](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-0)
-### [Lesson 1 - Introduction and Texture editing](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-1)
+### [Lesson 1 - Basics + Text & UI Editing](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-1)
 ### [Lesson 2 - Character swap, localization and UI editing](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-2)
 ### [Lesson 3 - Font Editing, Editing Video Files and Modifying The Game UI](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-3)
 ### [Lesson 4 Part 1 - Swapping Animations and Meshes](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-4--Part-1)
