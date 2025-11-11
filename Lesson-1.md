@@ -10,10 +10,11 @@ These games have been using different versions of Ubisoft's in-house game engine
 
 **The various types of files and how to modify them using Anviltoolkit will be covered over 4 lessons**<br /><br />
 **Each lesson will go cover the following subjects:**<br />
-- Editing text, font and UI<br />
-- Texture and material editing<br />
-- Model swapping and editing<br />
-- Modifying/swapping character animations<br /><br />
+- Text and UI modification<br />
+- Texture, material and model modification<br />
+- Character animation swapping and modifying<br />
+- Fonts and video file modification<br />
+- Unique IDs (can be retroactively used for almost all the previous subjects stated here)
 
 Note: **The Ezio Trilogy will be used as the main example for modding as it's easier to use for beginners compared to later entries**<br /><br />
 
