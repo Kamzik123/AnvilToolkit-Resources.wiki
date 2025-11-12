@@ -1,5 +1,4 @@
-![179650361-a577e0fb-a8b6-4bff-b14d-d339ff0c9a29](https://user-images.githubusercontent.com/108436273/182040023-554c8198-e900-4220-b712-895f85eed823.png)
-### Author: Aetiüs<br />
+### Author: Pharaoh<br />
 ### Lesson 4 Part 1 - Swapping Animations and Meshes<br /><br /><br />
 
 In this lesson we will discuss 2 Things.
@@ -134,4 +133,4 @@ And game reads from ID, not names so what you need is the ID.<br /><br />
 Here is your mod.<br /><br />
 ![Image 16](https://user-images.githubusercontent.com/108436273/182083600-c2dcebf5-8b09-4d39-885c-623aa7ddf931.png)<br /><br />
 Best Wishes<br />
-Aetiüs
+Pharaoh
