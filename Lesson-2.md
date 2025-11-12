@@ -1,7 +1,8 @@
 ![ImageStart](https://user-images.githubusercontent.com/108436273/179650361-a577e0fb-a8b6-4bff-b14d-d339ff0c9a29.png)
 ### Author: Aetiüs<br />
 ### Revised by: BELIAR<br /><br />
-### Lesson 2 - Font, Video & In-depth UI Editing<br /><br />
+
+## Lesson 2 - Font, Video & In-depth UI Editing<br /><br />
 
 This lesson will over the following topics.
 
@@ -39,7 +40,7 @@ If you wish to view it like I did:<br />
 - Open the main directory then go to the "Videos" folder. From there you can make your modifications.<br />
 Note: in some cases, to view video, you will need an appropriate tool e.g. **Rad Game Tools**.<br /><br />
 
-## Further modifications for UI
+## In-depth UI modifications
 Ok, so I can't teach you everything regarding the UI, as there are too many variables and such.<br />
 But I can give you the rundown which will hopefully help you to get a better grasp on what to do in general.<br />
 Let's start by adjusting the prices of goods in the any of the games.<br />
