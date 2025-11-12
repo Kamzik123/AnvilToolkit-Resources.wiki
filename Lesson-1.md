@@ -1,5 +1,4 @@
-![ImageStart](https://user-images.githubusercontent.com/108436273/179650361-a577e0fb-a8b6-4bff-b14d-d339ff0c9a29.png)
-### Author: Aetiüs<br />
+### Author: Pharaoh<br />
 ### Revised by: BELIAR<br /><br />
 ### Lesson 1 - Introduction + Text & UI Editing<br /><br />
 
@@ -101,4 +100,4 @@ Make your edits, then repack all the relevant files and voila! There's your cust
 I'll count on you to use/make better pictures.<br /><br />
 
 Welcome aboard.<br />
-Aetiüs
+Pharaoh
