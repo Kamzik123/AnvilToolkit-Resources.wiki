@@ -8,6 +8,6 @@
 ### [Lesson 4 Part 1 - Model & Animation Swapping WIP](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-4--Part-1)
 ### [Lesson 4 Part 2 - Buildtables, Materials & Unique IDs WIP](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-4-Part-2)
 ### [Merging Data Files](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Merging-Data-Files)
-### [Fixing Assassin's Creed 3 Remastered Normal Maps](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Fixing-Assassin's-Creed-3-Remastered-Normal-Maps)
-### [Fixing Ezio Collection Normal Maps](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Fixing-Ezio-Collection-Normal-Maps)
+### [[DEPRECATED] Fixing Assassin's Creed 3 Remastered Normal Maps](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Fixing-Assassin's-Creed-3-Remastered-Normal-Maps)
+### [[DEPRECATED] Fixing Ezio Collection Normal Maps](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Fixing-Ezio-Collection-Normal-Maps)
 ### [Translated Tutorials](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Translated-Tutorials)
