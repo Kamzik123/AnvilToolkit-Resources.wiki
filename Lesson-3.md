@@ -1,5 +1,4 @@
-![ImageStart](https://user-images.githubusercontent.com/108436273/179650361-a577e0fb-a8b6-4bff-b14d-d339ff0c9a29.png)
-### Author: Aetiüs<br />
+### Author: Pharaoh<br />
 ### Revised by: BELIAR<br /><br />
 
 ## Lesson 3 - Texture Editing<br /><br />
@@ -74,4 +73,4 @@ Here is your mod.<br /><br />
 ![Image 13](https://user-images.githubusercontent.com/108436273/179299655-f9513f94-86c0-4e9e-9d73-665610052bd6.png)<br /><br />
 
 Best of luck.<br />
-Aetiüs
+Pharaoh
