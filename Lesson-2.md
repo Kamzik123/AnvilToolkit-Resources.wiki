@@ -1,5 +1,4 @@
-![ImageStart](https://user-images.githubusercontent.com/108436273/179650361-a577e0fb-a8b6-4bff-b14d-d339ff0c9a29.png)
-### Author: Aetiüs<br />
+### Author: Pharaoh<br />
 ### Revised by: BELIAR<br /><br />
 
 ## Lesson 2 - Font, Video & In-depth UI Editing<br /><br />
@@ -85,4 +84,4 @@ Of course not all games or UI files are exactly the same, however the fundamenta
 Adapt and learn as you go!<br /><br />
 
 Best Wishes<br />
-Aetiüs
+Pharaoh
