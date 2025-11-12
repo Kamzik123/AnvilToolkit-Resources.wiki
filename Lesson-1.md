@@ -22,7 +22,6 @@ These games have been using different versions of Ubisoft's in-house game engine
 - **Notepad++**<br />
 - **Image editing apps** (e.g. Adobe Photoshop & Paint.NET)<br />
 - **Blender** (ideally version 4.0 - 4.1)<br />
-- **Hex editing program** (e.g. HxD)<br />
 
 # Lesson 1 - Text & UI Editing
 **This lesson will over 3 topics**<br />
@@ -75,6 +74,8 @@ I will need to edit both the **text** and the **image** in the **outfits menu**'
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_1/ACR_Outfit_Menu_example_1.png?raw=true" width="650" height="450"><br />
 
 ### UI Image File Editing
+To understand the fundamentals of editing textures using the AnvilToolKit, please refer the [Texture Viewer](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Viewer) tutorial.<br /><br />
+
 To find the relevant **image files** I will need to unpack **DataPC_extra.forge** and look for the correct "**MapDesc**" data file.<br />
 In this instance I will be looking for one with the name "**Brutus**" attached.<br />
 **Note:** some files will have typos in their names and will be trickier to find than usual.
