@@ -27,7 +27,7 @@ Note: **The Ezio Trilogy will be used as the main example for modding as it's ea
 - **Rad Game Tools**<br /><br />
 
 # Lesson 1 - Text & UI Editing
-**This lesson will over 3 Topics**<br />
+**This lesson will over 3 topics**<br />
 Note: you can skip the parts you already know<br />
 - **AnvilToolkit basics**  
 - **Game files**
