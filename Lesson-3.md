@@ -20,6 +20,7 @@ First we will need to extract **DataPC.forge**, as mentioned in lesson 1, it con
 **91_-__Ezio_Florentin.data** is the file we want, as it contains Ezio's young face texture.<br />
 When you Open it and look for the Texturemap files for Ezio's head/face.<br /><br />
 
+## Texturemap file types
 Allow me to give you the basics on what Texturemap files are and how they work.<br />
 There are usually 3 (or more in later entries) types of Texturemap file types the main ones to note are **"Diffuse", "Normal", "Specular,** and **"Mask"**.<br />
 - **Diffuse**: The "main" texture and contains the colors and general appearance of a model.<br />
