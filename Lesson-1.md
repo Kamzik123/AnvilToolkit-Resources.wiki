@@ -1,4 +1,4 @@
-<img width="400" height="200" alt="Unt214itled" src="https://github.com/user-attachments/assets/dbd5743f-19aa-4e1e-a812-47568623232b" /><br />
+<img width="300" height="150" alt="Unt214itled" src="https://github.com/user-attachments/assets/dbd5743f-19aa-4e1e-a812-47568623232b" /><br />
 ### Author: Pharaoh<br />
 ### Revised by: BELIAR<br /><br />
 ### Lesson 1 - Introduction + Text & UI Editing<br /><br />
@@ -13,7 +13,7 @@ These games have been using different versions of Ubisoft's in-house game engine
 - UI, Text & Fonts<br />
 - Textures<br />
 - Meshes<br />
-- Materials & Buildtables<br />
+- Buildtables & Materials<br />
 - Animations<br />
 
 ### Things You Will Need:
@@ -26,7 +26,7 @@ These games have been using different versions of Ubisoft's in-house game engine
 
 # Lesson 1 - Text & UI Editing
 **This lesson will over 3 topics**<br />
-Note: you can skip the parts you already know<br />
+(skip the parts you already know)<br />
 - **AnvilToolkit basics**  
 - **Game files**
 - **Editing UI, Text & Fonts**<br /><br />
@@ -45,9 +45,9 @@ Once done correctly you will see the game's files and with that done, we can now
 
 ## Game Files
 We will be using **Assassin's Creed 2**'s files for this lesson's example and will explain the most important files.<br />
-note: **The file names tend to resemble things in the game you pick such as locations and characters**, so prior experience does help<br /><br />
+**Note:** File names tend to resemble things in the games such as **locations** and **characters**, so prior experience does help.<br /><br />
 
-![Image 2](https://user-images.githubusercontent.com/108436273/177626316-2ec81407-648c-4c06-a585-d1388dcf937f.png)<br /><br />
+<img src="https://user-images.githubusercontent.com/108436273/177626316-2ec81407-648c-4c06-a585-d1388dcf937f.png" width="1000" height="500"><br /><br />
 
 ## **Basic explanation for the files and what they contain:**<br />
 ### DataPC.forge 
@@ -70,32 +70,70 @@ Keep in mind that you will usually find texts files inside **DataPC.forge**.<br 
 ## Modifying The Game UI
 **Assassin's Creed: Revelations**, will be used for this lesson.<br />
 Ok, so let's say I want to turn ACR's "**Armor of Brutus**" outfit into a custom one i.e. the "Auditore's Robes" from AC2.<br />
-I will need to edit both the **text** and the **image** in the **outfits menu**'s UI to make it look legit, right? Let's roll.<br />
+I will need to edit both the **text** and the **image** in the **outfits menu**'s UI to make it look legit, right? Let's go.<br />
 
-![Image 3](https://user-images.githubusercontent.com/108436273/177189756-7bb5e24a-8e91-4d72-bd2d-ae3dc4e086c7.png)<br />
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_1/ACR_Outfit_Menu_example_1.png?raw=true" width="650" height="450"><br />
 
 ### UI Image File Editing
 To find the relevant **image files** I will need to unpack **DataPC_extra.forge** and look for the correct "**MapDesc**" data file.<br />
-In this instance I will be looking for one with the name "**Brutus**" attached.<br /><br />
+In this instance I will be looking for one with the name "**Brutus**" attached.<br />
+**Note:** some files will have typos in their names and will be trickier to find than usual.
 
-![Image 4](LINK HERE)<br />
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_1/ACR_Outfit_Menu_Image_Location.png?raw=true" width="1000" height="150"><br />
+
+Now open file up and export it's **TextureMap** to a DDS and use an image editing software e.g. Photoshop or Paint.net.<br />
+Make your edits or replacement from scratch, then replace the texture in the **MapDesc** file.<br />
+Repack all the edited files as usual and there you go.<br /><br />
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_1/ACR_Outfit_Menu_Image.png?raw=true" width="250" height="450"><br />
 
 ### UI Text File Editing
 To find the relevant **text files** I will need to unpack **DataPC.forge** and look for the correct "**LocalizationPackage**" data file.<br />
 For example; if your primary language is English, you should open **xx_-_LocalizationPackage_English.data**.<br />
 (**Edit the one which contains the language you primarily use**.)<br /><br />
 
-![Image 5](https://user-images.githubusercontent.com/108436273/177303010-f276b2ef-d571-492a-a259-852082155d38.png)<br />
-
-Now export it into a .xml file. Search for the corresponding outfit's name in the xml via Notepad++<br />
-(**ideally use Notepad++'s search feature to find the name**)<br />
-After finding the name and editing it **"Giovanni's Robes"** I will now import my modified xml file in place of where the original localization Package was<br /><br />
-![Image 6](https://user-images.githubusercontent.com/108436273/177303454-4ab54541-b7b8-4d2b-ba39-6228bd05fd75.png)<br /><br />
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_1/Language_Local_Example_1.png?raw=true" width="700" height="200"><br />
 
 
-FONT STUFF HERE!!!!!!!!
+Now I will export it into an xml file. Search for the corresponding outfit's name in the xml via Notepad++<br />
+(**ideally use Notepad++'s search feature to find the name**)<br /><br />
 
-END.<br /><br />
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_1/Notepad_Example.png?raw=true" width="900" height="300"><br />
+After finding the name and changing it to **"Auditore's Robes"**, I will now import my modified xml file in place of where the original localization Package was.<br /><br />
+![Image 6](https://user-images.githubusercontent.com/108436273/177303454-4ab54541-b7b8-4d2b-ba39-6228bd05fd75.png)<br />
+
+As you can see the name is now "**Auditore's Robes**".
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_1/ACR_Outfit_Menu_Text.png?raw=true" width="500" height="200"><br />
+
+Here is the end result of changing both aspects of the UI
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_1/ACR_Outfit_Menu_example_2.png?raw=true" width="650" height="450"><br /><br /><br />
+
+## Font Editing<br />
+**Assassin's Creed 2, will be used for this demonstration.**<br /><br />
+
+**DataPC_extra.forge** should contain the fonts for Anvil Engine games.<br />
+Open up the forge file and you will see a group of files like in the picture below.<br />
+You will see fonts for various languages **e.g. Russian or Asian font etc.**<br />
+For my demonstration, I will use the Latin font.<br /><br />
+
+<img src="https://user-images.githubusercontent.com/108436273/179254516-bce6eae1-680f-4556-a500-4066061ae2bd.png" width="1000" height="500"><br />
+
+The following files are for the Latin font:<br />
+**6_-_AC2Aaux_ProBold_Latin_1_MapDesc.data**<br />
+**8_-_AC2Aaux_ProMedium_Latin_1_MapDesc.data**<br />
+**14_-_AC2Aaux_ProLight_Latin_1_MapDesc.data**<br /><br />
+
+Once you open them, you will see this.<br />
+
+![Image 4](https://user-images.githubusercontent.com/108436273/179257527-491a0fe7-de19-461d-9c96-8292805174a3.png)<br />
+
+The game font is saved as an image.<br /><br />
+
+Here is a rough example of what it can do.<br />
+
+<img src="https://user-images.githubusercontent.com/108436273/179263016-51bfb44c-7c44-49aa-befd-3d7c69bab9e8.png" width="700" height="450"><br /><br /><br />
 
 Welcome aboard.<br />
 Pharaoh
