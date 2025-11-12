@@ -2,7 +2,7 @@
 ### Author: Pharaoh<br />
 ### Revised by: BELIAR<br /><br />
 
-## Lesson 2 - Font, Video & In-depth UI Editing<br /><br />
+## Lesson 2 - Font & In-depth UI Editing<br /><br />
 
 This lesson will over the following topics.
 
@@ -33,12 +33,6 @@ The game font is saved as an image.<br />
 Make your edits, using what you have learned in lesson 1.<br />
 Here is a rough example of what it can do.<br /><br />
 ![Image 5](https://user-images.githubusercontent.com/108436273/179263016-51bfb44c-7c44-49aa-befd-3d7c69bab9e8.png)<br /><br /><br />
-
-## Editing video files
-Remember Assassin's Creed 2's intro? [Video.zip](https://github.com/Kamzik123/AnvilToolkit-Resources/files/9122660/Video.zip)<br /><br />
-If you wish to view it like I did:<br />
-- Open the main directory then go to the "Videos" folder. From there you can make your modifications.<br />
-Note: in some cases, to view video, you will need an appropriate tool e.g. **Rad Game Tools**.<br /><br />
 
 ## In-depth UI modifications
 Ok, so I can't teach you everything regarding the UI, as there are too many variables and such.<br />
