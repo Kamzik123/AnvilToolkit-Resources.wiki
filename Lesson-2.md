@@ -1,3 +1,4 @@
+<img width="665" height="349" alt="Unt214itled" src="https://github.com/user-attachments/assets/8b97b625-9540-4a9c-9957-bf66779c3531" /><br />
 ### Author: Pharaoh<br />
 ### Revised by: BELIAR<br /><br />
 
