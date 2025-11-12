@@ -1,3 +1,4 @@
+<img width="665" height="349" alt="Unt214itled" src="https://github.com/user-attachments/assets/dbd5743f-19aa-4e1e-a812-47568623232b" /><br />
 ### Author: Pharaoh<br />
 ### Revised by: BELIAR<br /><br />
 ### Lesson 1 - Introduction + Text & UI Editing<br /><br />
