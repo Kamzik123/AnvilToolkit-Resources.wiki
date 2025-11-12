@@ -15,7 +15,7 @@ These games have been using different versions of Ubisoft's in-house game engine
 - Texture & material editing<br />
 - Model & animation Editing<br />
 
-Note: **The Ezio Trilogy will be used as the main example for modding as it's easier to use for beginners compared to later entries**<br /><br />
+Note: **The Ezio Trilogy will be used as the main example for this lesson**<br /><br />
 
 ### Things You Will Need:
 - **A personal computer (PC)**<br />
