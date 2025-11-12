@@ -8,8 +8,7 @@ The Assassin's Creed series is one of Ubisoft's most prominent IPs.<br />
 Over the years there has been numerous entries with different characters, in different settings, during different time periods.<br />
 These games have been using different versions of Ubisoft's in-house game engine known as the "Anvil Engine"<br /><br />
 
-**The various types of files and how to modify them using Anviltoolkit will be covered over 4 lessons**<br /><br />
-
+**The various types of files and how to modify them using Anviltoolkit will be covered over 4 lessons**<br />
 **Each lesson will go cover the following subjects:**<br />
 - Text & UI editing<br />
 - Fonts & video editing<br />
