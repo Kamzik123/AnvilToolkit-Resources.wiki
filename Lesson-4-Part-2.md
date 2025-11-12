@@ -1,5 +1,4 @@
-![179650361-a577e0fb-a8b6-4bff-b14d-d339ff0c9a29](https://user-images.githubusercontent.com/108436273/182040023-554c8198-e900-4220-b712-895f85eed823.png)
-### Author: Aetiüs<br />
+### Author: Pharaoh<br />
 ### Lesson 4 Part 2 - Adding Meshes to BuildTables<br /><br /><br />
 
 ## NOTE<br />
@@ -88,6 +87,6 @@ Make sure that you put the all the (LODSelector Mesh Material Textureset Texture
 Here is your mod.<br /><br />
 ![image](https://user-images.githubusercontent.com/108436273/214858977-cf8fd857-55f8-4649-a2da-4cee425da6a0.png)<br /><br />
 Best Wishes<br />
-Aetiüs
+Pharaoh
 
  
