@@ -61,14 +61,14 @@ We will now edit the cape, therefore search for the word "cape" in the files.<br
 
 Extract them.<br />
 Open them in an image editing software/app **e.g. Adobe Photoshop or Paint.net**.<br />
-I am going to change the color of the cape.<br /><br />
+I am going to change the color of the cape, using the process shown below.<br /><br />
 
 ![Image 9](https://user-images.githubusercontent.com/108436273/177759595-915fc480-657f-4fb9-b5ba-beb63202d8b1.png)<br /><br />
 ![Image 10](https://user-images.githubusercontent.com/108436273/177759801-cc2cce18-a520-45b3-911d-a8f14d6d35e5.png)<br /><br />
 ![Image 11](https://user-images.githubusercontent.com/108436273/177760308-ac7a59d8-d7fa-4384-88fa-793b87cfc4ae.png)<br /><br />
 ![Image 12](https://user-images.githubusercontent.com/108436273/177760560-44647f90-3096-4006-8ac3-a7883ecd5f5e.png)<br /><br />
 After that, save all your work.<br />
-Don't forget to repack.<br />
+**Don't forget to repack.**<br />
 Here is your mod.<br /><br />
 ![Image 13](https://user-images.githubusercontent.com/108436273/179299655-f9513f94-86c0-4e9e-9d73-665610052bd6.png)<br /><br />
 
