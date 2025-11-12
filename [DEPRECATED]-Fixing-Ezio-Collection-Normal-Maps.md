@@ -1,3 +1,7 @@
+# DEPRECATED
+AnvilToolkit now does all of this for you as explained in the [Texture Viewer tutorial](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Viewer).
+<br/><br/><br/>
+
 ## Ezio Collection Normal Map
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Ezio_Collection_Normal_Maps/Ezio_Collection_NormalMap.png?raw=true" width="512" height="512">
 
