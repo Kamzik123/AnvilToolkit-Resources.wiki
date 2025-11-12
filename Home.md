@@ -3,7 +3,7 @@
 ### [Editors and Tools](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/AnvilToolkit-Editors)
 ### [Lesson 0 - Basics](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-0)
 ### [Lesson 1 - Introduction + Text & UI Editing](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-1)
-### [Lesson 2 - Font & Video Editing](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-2)
+### [Lesson 2 - Font & Video File Editing](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-2)
 ### [Lesson 3 - Texture & Material Editing](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-3)
 ### [Lesson 4 Part 1 - Model & Animation Editing](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-4--Part-1)
 ### [Lesson 4 Part 2 - File IDs and Unique IDs](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-4-Part-2)
