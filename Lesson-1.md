@@ -1,4 +1,4 @@
-<img width="665" height="349" alt="Unt214itled" src="https://github.com/user-attachments/assets/dbd5743f-19aa-4e1e-a812-47568623232b" /><br />
+<img width="400" height="200" alt="Unt214itled" src="https://github.com/user-attachments/assets/dbd5743f-19aa-4e1e-a812-47568623232b" /><br />
 ### Author: Pharaoh<br />
 ### Revised by: BELIAR<br /><br />
 ### Lesson 1 - Introduction + Text & UI Editing<br /><br />
@@ -10,12 +10,11 @@ These games have been using different versions of Ubisoft's in-house game engine
 
 **The various types of files and how to modify them using Anviltoolkit will be covered over 4 lessons**<br />
 **Each lesson will go cover the following subjects:**<br />
-- Text & UI editing<br />
-- Fonts & video editing<br />
-- Texture & material editing<br />
-- Model & animation Editing<br />
-
-Note: **The Ezio Trilogy will be used as the main example for this lesson**<br /><br />
+- UI, Text & Fonts<br />
+- Textures<br />
+- Meshes<br />
+- Materials & Buildtables<br />
+- Animations<br />
 
 ### Things You Will Need:
 - **A personal computer (PC)**<br />
@@ -24,14 +23,13 @@ Note: **The Ezio Trilogy will be used as the main example for this lesson**<br /
 - **Image editing apps** (e.g. Adobe Photoshop & Paint.NET)<br />
 - **Blender** (ideally version 4.0 - 4.1)<br />
 - **Hex editing program** (e.g. HxD)<br />
-- **Rad Game Tools**<br /><br />
 
 # Lesson 1 - Text & UI Editing
 **This lesson will over 3 topics**<br />
 Note: you can skip the parts you already know<br />
 - **AnvilToolkit basics**  
 - **Game files**
-- **Editing text, font and UI**<br /><br />
+- **Editing UI, Text & Fonts**<br /><br />
 
 ## AnvilToolkit
 The main tool required to edit the files within the supported "Anvil Engine" games.<br />
@@ -41,7 +39,7 @@ Click or add the icon for the game you want to edit and you will see this messag
 
 
 Click Yes and then proceed to add the coresponding game's executable (**.exe**) path.<br />
-Example: **D:\Games\Assassin's Creed II\steamapps\common\Assassin's Creed 2\AssassinCreedIIGame.exe**
+Example: **D:\Games\Assassin's Creed II\steamapps\common\Assassin's Creed 2**
 
 Once done correctly you will see the game's files and with that done, we can now begin.<br /><br />
 
@@ -69,36 +67,35 @@ As stated earlier having prior knowledge of the game, it's characters and locati
 Inside the **"Forge"** files are **"Data"** files which contains the files you want to edit.<br />
 Keep in mind that you will usually find texts files inside **DataPC.forge**.<br /><br />
 
-## Editing Any Text In The Game
-**Assassin's Creed: Brotherhood, will be used for this lesson.**<br />
-Ok, we are going to edit the highlighted text and change it to "Giovanni's Robes".<br />
+## Modifying The Game UI
+**Assassin's Creed: Revelations**, will be used for this lesson.<br />
+Ok, so let's say I want to turn ACR's "**Armor of Brutus**" outfit into a custom one i.e. the "Auditore's Robes" from AC2.<br />
+I will need to edit both the **text** and the **image** in the **outfits menu**'s UI to make it look legit, right? Let's roll.<br />
 
 ![Image 3](https://user-images.githubusercontent.com/108436273/177189756-7bb5e24a-8e91-4d72-bd2d-ae3dc4e086c7.png)<br />
 
-To find the relevant text files you will need to unpack **DataPC.forge**.<br />
-My game's language for example is set to German, so I would open **50_-_LocalizationPackage_German.data**.<br />
-If your primary language is English, open **41_-_LocalizationPackage_English.data**.<br /><br />
-![Image 4](https://user-images.githubusercontent.com/108436273/177303010-f276b2ef-d571-492a-a259-852082155d38.png)<br />
+### UI Image File Editing
+To find the relevant **image files** I will need to unpack **DataPC_extra.forge** and look for the correct "**MapDesc**" data file.<br />
+In this instance I will be looking for one with the name "**Brutus**" attached.<br /><br />
+
+![Image 4](LINK HERE)<br />
+
+### UI Text File Editing
+To find the relevant **text files** I will need to unpack **DataPC.forge** and look for the correct "**LocalizationPackage**" data file.<br />
+For example; if your primary language is English, you should open **xx_-_LocalizationPackage_English.data**.<br />
+(**Edit the one which contains the language you primarily use**.)<br /><br />
+
+![Image 5](https://user-images.githubusercontent.com/108436273/177303010-f276b2ef-d571-492a-a259-852082155d38.png)<br />
 
 Now export it into a .xml file. Search for the corresponding outfit's name in the xml via Notepad++<br />
 (**ideally use Notepad++'s search feature to find the name**)<br />
 After finding the name and editing it **"Giovanni's Robes"** I will now import my modified xml file in place of where the original localization Package was<br /><br />
-![Image 5](https://user-images.githubusercontent.com/108436273/177303454-4ab54541-b7b8-4d2b-ba39-6228bd05fd75.png)<br /><br />
+![Image 6](https://user-images.githubusercontent.com/108436273/177303454-4ab54541-b7b8-4d2b-ba39-6228bd05fd75.png)<br /><br />
 
-## Modifying The Game UI
-Now here's an example for editing images inside the game, by swapping the original Florentine Ezio image into a custom one [Image 7.zip](https://github.com/Kamzik123/AnvilToolkit-Resources/files/9041188/Image.7.zip)<br /><br />
-![Image 6](https://user-images.githubusercontent.com/108436273/177193690-491bd04c-2eb5-47b3-af55-96beea176c09.png)
-![Image 7](https://user-images.githubusercontent.com/108436273/177194884-3509b96a-a37b-4961-917a-73e4557ec3ac.png)<br />
 
-**Remember**, you will find most of the UI related files inside **DataPC_extra.forge**.<br />
-Open it and search for **1888_-_ACB_Inventory_Outfits_YoungFlorentinEzio_MapDesc.data**.<br />
-Make your edits, then repack all the relevant files and voila! There's your custom UI mod.<br /><br />
-![Image 8](https://user-images.githubusercontent.com/108436273/177197923-4262034f-3151-44c6-a06f-0f19a7e64df3.png)<br /><br />
+FONT STUFF HERE!!!!!!!!
 
-![Image 9](https://user-images.githubusercontent.com/108436273/177197936-5cdb7ef1-c0f7-4842-a7a9-a734dadefca1.png)<br />
-**2nd example in Assassin's Creed: Revelations** <br />
-
-I'll count on you to use/make better pictures.<br /><br />
+END.<br /><br />
 
 Welcome aboard.<br />
 Pharaoh
