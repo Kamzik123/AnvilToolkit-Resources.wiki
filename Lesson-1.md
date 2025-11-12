@@ -22,7 +22,7 @@ Note: **The Ezio Trilogy will be used as the main example for modding as it's ea
 - **AnvilToolkit**<br />
 - **Notepad++**<br />
 - **Image editing apps** (e.g. Adobe Photoshop & Paint.NET)<br />
-- **Blender** (Ideally version 4.0 - 4.1)<br />
+- **Blender** (ideally version 4.0 - 4.1)<br />
 - **Hex editing program** (e.g. HxD)<br />
 - **Rad Game Tools**<br /><br />
 
