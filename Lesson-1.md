@@ -74,7 +74,7 @@ I will need to edit both the **text** and the **image** in the **outfits menu**'
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_1/ACR_Outfit_Menu_example_1.png?raw=true" width="650" height="450"><br />
 
 ### UI Image File Editing
-To understand the fundamentals of editing textures using the AnvilToolKit, please refer the [Texture Viewer](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Viewer) tutorial.<br /><br />
+To understand the fundamentals of editing textures using the AnvilToolKit, consult the [Texture Viewer](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Viewer) tutorial.<br /><br />
 
 To find the relevant **image files** I will need to unpack **DataPC_extra.forge** and look for the correct "**MapDesc**" data file.<br />
 In this instance I will be looking for one with the name "**Brutus**" attached.<br />
