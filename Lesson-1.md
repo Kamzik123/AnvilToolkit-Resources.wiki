@@ -26,10 +26,10 @@ Note: **The Ezio Trilogy will be used as the main example for modding as it's ea
 - **Hex editing program** (e.g. HxD)<br />
 - **Rad Game Tools**<br /><br />
 
-# Lesson 1 - Basics + Text & UI Editing
+# Lesson 1 - Text & UI Editing
 **This lesson will over 3 Topics**<br />
 Note: you can skip the parts you already know<br />
-- **AnvilToolkit fundamentals**  
+- **AnvilToolkit basics**  
 - **Game files**
 - **Editing text, font and UI**<br /><br />
 
