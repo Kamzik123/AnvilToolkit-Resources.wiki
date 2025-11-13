@@ -21,7 +21,7 @@ There are usually 3 (or more in later entries) types of Texturemap file types th
 - **Specular**: Controls how a model reflects the game's lights etc.<br />
 - **Mask**: For merging 2 textures and isn't as common as the others stated above.<br /><br />
 
-With that explained let's get started. For this lesson we are going to make Ezio look like his younger self in **Assassin's Creed: Brotherhood**.<br />
+For this lesson we are going to make Ezio look like his younger self in **Assassin's Creed: Brotherhood**.<br />
 First we will need to extract **DataPC.forge**, as mentioned in lesson 1, it contains the main playable character files.<br />
 **Remember** it will be in the following order of unpacking Forge files > Data files > the files that you want to edit.<br /><br />
 
