@@ -2,7 +2,7 @@
 ### Author: Pharaoh<br />
 ### Revised by: BELIAR<br /><br />
 
-## Lesson 3 - Texture Editing<br /><br />
+## Lesson 3 - WIP (NEEDS REFRESH)<br /><br />
 
 This lesson will over the following topic.
 
