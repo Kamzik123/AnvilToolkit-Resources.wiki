@@ -1,82 +1,78 @@
-<img width="665" height="349" alt="Unt214itled" src="https://github.com/user-attachments/assets/8b97b625-9540-4a9c-9957-bf66779c3531" /><br />
+<img width="300" height="150" alt="Duo_Github_pfp" src="https://github.com/user-attachments/assets/2284fb88-7575-42c4-9b0a-e6a7185c54e2" /><br />
+
 ### Author: Pharaoh<br />
 ### Revised by: BELIAR<br /><br />
 
-## Lesson 2 - Font & In-depth UI Editing<br /><br />
+## Lesson 2 - Textures<br /><br />
 
-This lesson will over the following topics.
+This lesson will over the following topic.
 
-- **Font editing**<br />
-- **Editing video files**<br />
-- **UI editing (in-depth)**<br /><br />
-Note: If you're reading this and you wish to translate the game, check **Lesson 1** to learn how to modify text files<br /><br />
+- **Texture Editing**<br />
 
-## Font Editing<br />
-**Assassin's Creed 2, will be used for this demonstration.**<br /><br />
+## Texturemap Files
+**We are now going knee-deep into modding!**<br /><br />
 
-**DataPC_extra.forge** usually contains the fonts for Anvil Engine games.<br /><br />
-![Image](https://user-images.githubusercontent.com/108436273/179250741-13ad41b3-7f6f-4309-a3b4-901af9ffe15b.png)<br /><br />
-Open up the forge file and you will see a group of files inside, the files in the picture below for example are the font files.<br />
-You will see fonts for various languages **e.g. Russian or Asian font etc.**<br />
-For my demonstration, I will use the Latin font.<br /><br />
+For this lesson, we are going to make Ezio look like his younger self in **Assassin's Creed: Brotherhood**.<br />
+First we will need to extract **DataPC.forge**, as mentioned in lesson 1, it contains the main playable character files.<br />
+**Remember** it will be in the following order of unpacking Forge files > Data files > the files that you want to edit.<br /><br />
 
-![Image 2](https://user-images.githubusercontent.com/108436273/179254516-bce6eae1-680f-4556-a500-4066061ae2bd.png)<br />
+![Image 3](https://user-images.githubusercontent.com/108436273/177728923-3ff1f9e4-f1fd-43b6-b141-c5f78b71224a.png)<br /><br />
 
-The following files are for the Latin font:<br />
-**6_-_AC2Aaux_ProBold_Latin_1_MapDesc.data**<br />
-**8_-_AC2Aaux_ProMedium_Latin_1_MapDesc.data**<br />
-**14_-_AC2Aaux_ProLight_Latin_1_MapDesc.data**<br /><br />
+**91_-__Ezio_Florentin.data** is the file we want, as it contains Ezio's young face texture.<br />
+When you Open it and look for the Texturemap files for Ezio's head/face.<br /><br />
 
-Once you open them, you will see this.<br /><br />
-![Image 4](https://user-images.githubusercontent.com/108436273/179257527-491a0fe7-de19-461d-9c96-8292805174a3.png)<br /><br />
-The game font is saved as an image.<br />
-Make your edits, using what you have learned in lesson 1.<br />
-Here is a rough example of what it can do.<br /><br />
-![Image 5](https://user-images.githubusercontent.com/108436273/179263016-51bfb44c-7c44-49aa-befd-3d7c69bab9e8.png)<br /><br /><br />
+## Texturemap file types
+Allow me to give you the basics on what Texturemap files are and how they work.<br />
+There are usually 3 (or more in later entries) types of Texturemap file types the main ones to note are **"Diffuse", "Normal", "Specular,** and **"Mask"**.<br />
+- **Diffuse**: The "main" texture and contains the colors and general appearance of a model.<br />
+- **Normal**: For details that would help give a visible texure to a model **e.g. wrinkles, scratches and dents**.<br />
+- **Specular**: Controls how a model reflects the game's lights etc.<br />
+- **Mask**: For merging 2 textures and isn't as common as the others stated above.<br /><br />
 
-## In-depth UI modifications
-Ok, so I can't teach you everything regarding the UI, as there are too many variables and such.<br />
-But I can give you the rundown which will hopefully help you to get a better grasp on what to do in general.<br />
-Let's start by adjusting the prices of goods in the any of the games.<br />
-**We will be using Assassin's Creed IV: Black Flag for this demonstration**<br />
+The most important file you need in this instance is the "Diffuse" Texturemap. "Normal" is nearly just as important, so grab that one as well<br />
+Search for the word "Head".<br /><br />
+![Image 4](https://user-images.githubusercontent.com/108436273/177729622-b8b39be7-fdf1-4e93-844e-2d031c1b99a0.png)<br /><br />
 
-### Price Adjustment
-You should find most of the relevant files within **51_-_Game Bootstrap Settings.data** inside the **DataPC.forge**.<br />
-Now in this instance we will adjust the price of the mortar ammo as a test.<br />
-Search for the word "**Mortar**".<br />
-Do you see this file? (shown in the image below)<br /><br />
+**213-cr_u_ezio_head_FlorentineNoScars_DiffuseMap**<br />
+**214-cr_u_ezio_head_FlorentineNoScars_NormalMap**<br /><br />
 
-**2261_-_ACGA_Ammo_Mortar.InventoryItemSettings**<br /><br />
+Save them as a .DDS file.<br />
+Now that we have Ezio's young face texture, let's go to the old one.<br />
+You know what to do now, so open up the **86_-__Ezio_Rome.data** file and do the same thing.<br />
 
-![Image 6](https://user-images.githubusercontent.com/108436273/179278985-21e6066d-f884-432e-95c8-b69b437cc255.png)<br /><br />
-Export it into an xml and edit the price via Notepad++.<br />
-The price is currently 50, but I am going to make it 1000.<br />
-After making your edit, import the xml as usual. (**Don't forget to repack**)<br />
-Now you'll be paying a whole lot more for those shots. Don't waste then hehe.<br /><br />
+**445-CR_U_ezio_Head_Old_DiffuseMap**<br />
+**446-CR_U_ezio_Head_Old_NormalMap**<br /><br />
+Replace them using the texture viewer. Click on that replace icon on the left and you should be set.<br />
+Once you have done all of that, repack the edited **86_-__Ezio_Rome.data**<br /><br />
 
-Here's the result.<br />
-![Image 7](https://user-images.githubusercontent.com/108436273/179281664-6c5ab89d-3823-434c-843f-fb9b46156206.png)<br /><br />
-Other items and such won't be too different from this example I gave you.<br />
+![Image 5](https://user-images.githubusercontent.com/108436273/177732102-fc662768-7d64-4d93-92ce-156e49572fd5.png)<br />
 
-### Edit Game Images/Logos
-Another test to make sure you've gotten the hang of this, let's change the game's logo.<br />
-I will use **Assassin's Creed: Brotherhood** for this example.<br />
-I am going to change the logo shown in the image.<br /><br />
-![Image 8](https://user-images.githubusercontent.com/108436273/179286436-2d3e3f8e-d6e4-4a0c-a358-a9896eddeb0a.png)<br /><br />
-To do so I will need to open **DataPC_extra.forge** and search for the word **Logo**.<br />
-See the file called **2635_-_Logo_Assassins.data**? That file is what I will need to edit.<br /><br />
+![Image 6](https://user-images.githubusercontent.com/108436273/177732413-8e937502-a82c-44c6-bfa1-c6a3c5d60177.png)<br /><br />
 
-![Image 9](https://user-images.githubusercontent.com/108436273/179287199-4a5982d9-2fcd-4210-9a71-0b7625e42347.png)<br /><br />
+Here is the end result. <br /><br />
+![Image 7](https://user-images.githubusercontent.com/108436273/176695796-c3732e47-e5f4-4d20-87b8-e7a7927f6c14.png)<br /><br />
 
-![Image 10](https://user-images.githubusercontent.com/108436273/179288025-ab57da81-3b36-4412-83f3-aebbdde767ec.png)<br />
+Now what about editing a texture file?<br />
+Lets use the **Drachen Armor** for this test.<br />
+Open **DataPC.forge** then **103_-__Ezio_Ultimate_2_HelmschmiedDrachenArmor_EXCpreorder.data**.<br />
+We will now edit the cape, therefore search for the word "cape" in the files.<br /><br />
 
-I will now make it blue, using an image editing tool like Photoshop or Paint.net<br /><br />
-Here is the result.<br />
-![Image 11](https://user-images.githubusercontent.com/108436273/179289179-34f2a98d-289d-4470-b5f1-7835a7324249.png)<br /><br />
+**35_-_CR_U_Ezio_Ultimate2_Cape_NormalMap.TextureMap**<br />
+**34_-_CR_U_Ezio_Ultimate2_Cape_DiffuseMap.TextureMap**<br /><br />
+![Image 8](https://user-images.githubusercontent.com/108436273/177755926-e13f3e4b-5afb-4097-ae8c-382192aec3eb.png)<br /><br />
 
-Hopefully by now you will have no problem editing the UI.<br />
-Of course not all games or UI files are exactly the same, however the fundamentals should still apply.<br />
-Adapt and learn as you go!<br /><br />
+Extract them.<br />
+Open them in an image editing software/app **e.g. Adobe Photoshop or Paint.net**.<br />
+I am going to change the color of the cape, using the process shown below.<br /><br />
 
-Best Wishes<br />
+![Image 9](https://user-images.githubusercontent.com/108436273/177759595-915fc480-657f-4fb9-b5ba-beb63202d8b1.png)<br /><br />
+![Image 10](https://user-images.githubusercontent.com/108436273/177759801-cc2cce18-a520-45b3-911d-a8f14d6d35e5.png)<br /><br />
+![Image 11](https://user-images.githubusercontent.com/108436273/177760308-ac7a59d8-d7fa-4384-88fa-793b87cfc4ae.png)<br /><br />
+![Image 12](https://user-images.githubusercontent.com/108436273/177760560-44647f90-3096-4006-8ac3-a7883ecd5f5e.png)<br /><br />
+After that, save all your work.<br />
+**Don't forget to repack.**<br />
+Here is your mod.<br /><br />
+![Image 13](https://user-images.githubusercontent.com/108436273/179299655-f9513f94-86c0-4e9e-9d73-665610052bd6.png)<br /><br />
+
+Best of luck.<br />
 Pharaoh
