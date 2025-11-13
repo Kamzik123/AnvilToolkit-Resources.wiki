@@ -7,7 +7,7 @@
 
 This lesson will over the following topic.
 
-- **Texture Editing**<br />
+- **TextureMaps for models etc**<br />
 
 ## Texturemap Files
 **We are now going knee-deep into modding!**<br /><br />
