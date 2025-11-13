@@ -1,6 +1,6 @@
 <img width="200" height="200" alt="Rayne_Github_pfp" src="https://github.com/user-attachments/assets/8ec0372f-0a59-46c4-a85a-5a5bde65ddac" /><br />
 ### Author: BELIAR<br /><br />
-### Lesson 1 - Introduction + Text & UI Editing<br /><br />
+### Lesson 1 - Introduction + UI, Text & Fonts<br /><br />
 
 # Introduction
 The Assassin's Creed series is one of Ubisoft's most prominent IPs.<br />
@@ -22,12 +22,12 @@ These games have been using different versions of Ubisoft's in-house game engine
 - **Image editing apps** (e.g. Adobe Photoshop & Paint.NET)<br />
 - **Blender** (ideally version 4.0 - 4.1)<br />
 
-# Lesson 1 - Text & UI Editing
+# Lesson 1 - UI, Text & Fonts
 **This lesson will over 3 topics**<br />
 (skip the parts you already know)<br />
 - **AnvilToolkit basics**  
 - **Game files**
-- **Editing UI, Text & Fonts**<br /><br />
+- **Editing UI, text & font files**<br /><br />
 
 ## AnvilToolkit
 The main tool required to edit the files within the supported "Anvil Engine" games.<br />
