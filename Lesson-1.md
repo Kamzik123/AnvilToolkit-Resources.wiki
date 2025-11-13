@@ -1,6 +1,5 @@
-<img width="300" height="150" alt="Unt214itled" src="https://github.com/user-attachments/assets/dbd5743f-19aa-4e1e-a812-47568623232b" /><br />
-### Author: Pharaoh<br />
-### Revised by: BELIAR<br /><br />
+<img width="200" height="200" alt="Rayne_Github_pfp" src="https://github.com/user-attachments/assets/8ec0372f-0a59-46c4-a85a-5a5bde65ddac" /><br />
+### Author: BELIAR<br /><br />
 ### Lesson 1 - Introduction + Text & UI Editing<br /><br />
 
 # Introduction
@@ -126,15 +125,14 @@ The following files are for the Latin font:<br />
 **8_-_AC2Aaux_ProMedium_Latin_1_MapDesc.data**<br />
 **14_-_AC2Aaux_ProLight_Latin_1_MapDesc.data**<br /><br />
 
-Once you open them, you will see this.<br />
+Once you open them, you will see images like the ones shown below.<br />
 
-![Image 4](https://user-images.githubusercontent.com/108436273/179257527-491a0fe7-de19-461d-9c96-8292805174a3.png)<br />
+![Image 4](https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_1/AC_fonts_example.png?raw=true)<br />
 
-The game font is saved as an image.<br /><br />
+You can edit them akin to any other texture.
 
-Here is a rough example of what it can do.<br />
+Here is a collage of examples after changing most of the font into the beloved "Comic Sans" style in Assassin's Creed 2.<br />
 
-<img src="https://user-images.githubusercontent.com/108436273/179263016-51bfb44c-7c44-49aa-befd-3d7c69bab9e8.png" width="700" height="450"><br /><br /><br />
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_1/Cumsans.PNG?raw=true" width="700" height="300"><br /><br /><br />
 
-Welcome aboard.<br />
-Pharaoh
+End of Lesson 1
