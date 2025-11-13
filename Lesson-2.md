@@ -10,7 +10,8 @@ This lesson will over the following topics.
 - **TextureMaps types for models**<br />
 - **The basic logic behind the TextureMaps**<br /><br />
 
-**Note:** For this you will need to know the fundamentals of editing textures using the AnvilToolKit. Check the [Texture Viewer](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Viewer) tutorial (unless you already KWTD ofc).<br /><br />
+**Note:** For this you will need to know the fundamentals of editing textures using the AnvilToolKit.<br />
+Check the [Texture Viewer](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Viewer) tutorial, unless you already know what to do.<br /><br />
 
 ## Texturemap File types
 Allow me to give you the basics on what Texturemap files for models, and how they work.<br />
