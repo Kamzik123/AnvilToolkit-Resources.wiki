@@ -3,7 +3,7 @@
 ### Author: Pharaoh & BELIAR<br />
 ### Revised by: BELIAR<br /><br />
 
-## Lesson 2 - Textures<br />
+## Lesson 2 - Textures & Materials<br />
 
 This lesson will over the following topics.
 
