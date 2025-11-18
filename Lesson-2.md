@@ -13,13 +13,13 @@ This lesson will over the following topics.
 **Note:** For this you will need to know the fundamentals of editing textures using the AnvilToolKit.<br />
 Check the [Texture Viewer](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Viewer) tutorial, unless you already know what to do.<br /><br />
 
-## Texturemap File types
-Allow me to give you the basics on what Texturemap files for models, and how they work.<br />
+## Texturemap Files
+Allow me to give you the basics on Texturemap files for models, and how they work.<br />
 There are usually 3 (or more in later entries) types of Texturemap file types the main ones to note are **"Diffuse", "Normal", "Specular,** and **"Mask"**.<br />
 - **Diffuse**: The "main" texture and contains the colors and general appearance of a model.<br />
 - **Normal**: For details that would help give a visible texure to a model **e.g. wrinkles, scratches and dents**.<br />
 - **Specular**: Controls how a model reflects the game's lights etc.<br />
-- **Mask**: For merging 2 textures and isn't as common as the others stated above.<br /><br />
+- **Mask**: Stores multiple texture properties within a single texture file. (not as common as the others stated above)<br /><br />
 
 For this lesson we are going to make Ezio look like his younger self in **Assassin's Creed: Brotherhood**.<br />
 First we will need to extract **DataPC.forge**, as mentioned in lesson 1, it contains the main playable character files.<br />
@@ -115,7 +115,7 @@ Here is a comparison of when a transparent texture is not working, next to when 
 
 ### Double/Two Sided Materials
 
-Now this is relatively self explanatory by it's name. Basically this feature in a material allows you to make a texture double/two sided.<br />
-This in turn has a texture appear on both sides of the mesh it is applied to which is handy especially on meshes for clothing etc.
+This is relatively self explanatory by it's name. Basically this feature in a material makes a **material** double/two sided.<br />
+This in turn has a **texture** appear on both sides of the mesh it is applied to. (Especially handy on meshes for clothing etc.)<br />
 
 - (THIS PART NEEDS AN UPDATE!!!!!)
