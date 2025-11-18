@@ -111,7 +111,7 @@ Here is a comparison of when a transparent texture is not working, next to when 
 
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_2/Material_trans_example_1.png?raw=true" width="700" height="400"><br />
 
-(**Psst! It's the belt buckles around Ezio's spine!**)
+(**Psst! It's the belt buckles around Ezio's spine!**)<br /><br />
 
 ### Double/Two Sided Materials
 
