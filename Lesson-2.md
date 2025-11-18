@@ -8,7 +8,8 @@
 This lesson will over the following topics.
 
 - **TextureMaps types for models**<br />
-- **The basic logic behind the TextureMaps**<br /><br />
+- **The basic logic behind the TextureMaps**<br />
+- **Materials**<br /><br />
 
 **Note:** For this you will need to know the fundamentals of editing textures using the AnvilToolKit.<br />
 Check the [Texture Viewer](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Viewer) tutorial, unless you already know what to do.<br /><br />
@@ -60,3 +61,61 @@ Once you have done all of that, repack the edited **xx_-_Ezio_Rome.data**<br /><
 
 Best of luck.<br />
 Pharaoh
+
+## Materials
+Materials are crucial to models in Anvil Engine games, they are one of the main pillars that control a model's texture.<br />
+There can be multiple **material** files for one character and this can be due to different parts needing a different look.<br />
+A good example of multiple material uses, can be seen in the image below.<br /><br />
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_2/Custom_material_example_1-2.png?raw=true" width="500" height="300"><br /><br />
+
+As you can see, each part of this sword model has different materials used, the amount could be 1 or even 4+ all together.<br />
+In the image you see there are 4 materials with the most notable one being the blue highlighted grip.<br />
+- The sword's blade highlighted in grey, would be using a metal material template. 
+- The sword's grip highlighted in blue would use a leather material template.<br /><br />
+
+### Custom Materials
+
+You can make your own materials for custom models you swap, add or make for the games.<br />
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_2/Material_custom_xml_example_1.png?raw=true" width="500" height="150"><br />
+
+This would require giving the **file ID** highlighted in **red** a unique number that is **NOT** used by any other material in the game.<br />
+**Note:** It is also ideal in most cases to remove a "**TextureSet**", from a material you are modifying and make it call for an **override** texture instead.<br />
+This makes it easier to add/change textures you use for a model, as you won't need to constantly edit a TextureSet file with new texture file IDs.<br />
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_2/Material_custom_xml_example_2.png?raw=true" width="500" height="25"><br />
+
+**As seen in the image above, removing the reference number is enough to remove the TextureSet from a material**.<br />
+- You are free to also delete the "**TextureSet**" files once you've done that.<br /><br />
+
+**Here is a quick rundown of converting texture set calls into "**overrides**"**.<br />
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_2/Material_xml_override_texture_example_1.png?raw=true" width="750" height="200"><br />
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_2/Material_xml_override_texture_example_2.png?raw=true" width="750" height="200"><br />
+
+Basically change the line:<br />
+" **Value Name="SpecificationMethod" Type="Enum" EnumName="TextureSpecificationMethod" ValueName="MaterialTextureSet">0</Value** "<br />
+into: " **Value Name="SpecificationMethod" Type="Enum" EnumName="TextureSpecificationMethod" ValueName="OverridenTextureMap">2</Value** "<br /><br />
+
+## Extra Material Stuff
+
+### Transparency in Materials
+
+If you wish to make a material transparent, you must have a texture with the proper transparency<br />
+then you will need to make sure the material that texture is linked to, has the AlphaTestEnabled setting set to "True"<br />
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_2/Material_xml_trans_example_1.png?raw=true" width="700" height="80"><br />
+
+Here is a comparison of when a transparent texture is not working, next to when it is done correctly:
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_2/Material_trans_example_1.png?raw=true" width="700" height="400"><br />
+
+(**Psst! It's the belt buckles around Ezio's spine!**)
+
+### Double/Two Sided Materials
+
+Now this is relatively self explanatory by it's name. Basically this feature in a material allows you to make a texture double/two sided.<br />
+This in turn has a texture appear on both sides of the mesh it is applied to which is handy especially on meshes for clothing etc.
+
