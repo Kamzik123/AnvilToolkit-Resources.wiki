@@ -1,14 +1,13 @@
 <img width="300" height="150" alt="Duo_Github_pfp" src="https://github.com/user-attachments/assets/2284fb88-7575-42c4-9b0a-e6a7185c54e2" /><br />
 
-### Author: Pharaoh<br />
+### Author: Pharaoh & BELIAR<br />
 ### Revised by: BELIAR<br /><br />
 
 ## Lesson 2 - Textures<br />
 
 This lesson will over the following topics.
 
-- **TextureMaps types for models**<br />
-- **The basic logic behind the TextureMaps**<br />
+- **TextureMaps for models**<br />
 - **Materials**<br /><br />
 
 **Note:** For this you will need to know the fundamentals of editing textures using the AnvilToolKit.<br />
@@ -119,3 +118,4 @@ Here is a comparison of when a transparent texture is not working, next to when 
 Now this is relatively self explanatory by it's name. Basically this feature in a material allows you to make a texture double/two sided.<br />
 This in turn has a texture appear on both sides of the mesh it is applied to which is handy especially on meshes for clothing etc.
 
+- (THIS PART NEEDS AN UPDATE!!!!!)
