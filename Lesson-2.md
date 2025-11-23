@@ -113,9 +113,20 @@ Here is a comparison of when a transparent texture is not working, next to when 
 
 (**Psst! It's the belt buckles around Ezio's spine!**)<br /><br />
 
-### Double/Two Sided Materials
+### Two Sided Materials
 
-This is relatively self explanatory by it's name. Basically this feature in a material makes a **material** double/two sided.<br />
-This in turn has a **texture** appear on both sides of the mesh it is applied to. (Especially handy on meshes for clothing etc.)<br />
+This is relatively self explanatory by it's name.<br />
+It will have a **texture** appear on both sides of the mesh it is applied to.<br />
+To make a material "**two sided**" you will need to change the value named "**TwoSided**" in the material xml from False to "**True**".<br />
 
-- (THIS PART NEEDS AN UPDATE!!!!!)
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_2/AC_TwoSided_xml_example_1.png?raw=true" width="500" height="25"><br />
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_2/AC_TwoSided_xml_example_2.png?raw=true" width="500" height="25"><br /><br />
+
+Here's a comparison of having a material's "**TwoSided**" value changed from "**False**" to "**True**" in **Assassin's Creed Mirage**:<br />
+
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_2/AC_TwoSided_example_1.png?raw=true" width="700" height="400"><br />
+
+(the character's red sash is what has been altered for the **two sided** example)
+
+END OF LESSON 2
