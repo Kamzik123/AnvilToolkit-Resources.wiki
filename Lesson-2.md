@@ -18,7 +18,7 @@ Allow me to give you the basics on Texturemap files for models, and how they wor
 There are usually 3 (or more in later entries) types of Texturemap file types the main ones to note are **"Diffuse", "Normal", "Specular,** and **"Mask"**.<br />
 - **Diffuse**: The "main" texture and contains the colors and general appearance of a model.<br />
 - **Normal**: For details that would help give a visible texure to a model **e.g. wrinkles, scratches and dents**.<br />
-- **Specular**: Controls how a model reflects the game's lights etc.<br />
+- **Specular**: Controls how a model reflects the game's lights. In later entries it can contain masks in some of its channels.<br />
 - **Mask**: Stores multiple texture properties within a single texture file. (not as common as the others stated above)<br /><br />
 
 For this lesson we are going to make Ezio look like his younger self in **Assassin's Creed: Brotherhood**.<br />
@@ -73,6 +73,8 @@ In the image you see there are 4 materials with the most notable one being the b
 - The sword's blade highlighted in grey, would be using a metal material template. 
 - The sword's grip highlighted in blue would use a leather material template.<br /><br />
 
+**Note: The colors in the mesh viewer can be random depending on the model, so it won't always be the same as the example shown**.<br /><br />
+
 ### Custom Materials
 
 You can make your own materials for custom models you swap, add or make for the games.<br />
@@ -103,7 +105,9 @@ into: " **Value Name="SpecificationMethod" Type="Enum" EnumName="TextureSpecific
 ### Transparency in Materials
 
 If you wish to make a material transparent, you must have a texture with the proper transparency<br />
-then you will need to make sure the material that texture is linked to, has the AlphaTestEnabled setting set to "True"<br />
+then you will need to make sure the material that texture is linked to, has the AlphaTestEnabled setting set to "True"<br /><br />
+
+**Note:** Some **material templates** cannot use transparency. A prime example being the **material templates** used for a model's "skin".<br />
 
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_2/Material_xml_trans_example_1.png?raw=true" width="700" height="80"><br />
 
