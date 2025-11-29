@@ -73,7 +73,7 @@ In the image you see there are 4 materials with the most notable one being the b
 - The sword's blade highlighted in grey, would be using a metal material template. 
 - The sword's grip highlighted in blue would use a leather material template.<br /><br />
 
-**Note: The colors in the mesh viewer can be random depending on the model, so it won't always be the same as the example shown**.<br /><br />
+**Note: The highlight colors in the mesh viewer can be random, depending on the model**.<br /><br />
 
 ### Custom Materials
 
@@ -103,13 +103,16 @@ into: " **Value Name="SpecificationMethod" Type="Enum" EnumName="TextureSpecific
 ## Extra Material Stuff
 
 ### Transparency in Materials
+**Note:** Some **material templates** cannot use transparency. A prime example being the **templates** used for a model's "skin".<br />
 
 If you wish to make a material transparent, you must have a texture with the proper transparency<br />
-then you will need to make sure the material that texture is linked to, has the AlphaTestEnabled setting set to "True"<br /><br />
+then you will need to make sure the material that texture is linked to, has the **AlphaTestValue** set to **128**<br />
+Then look for the **AlphaTestEnabled** setting and set to "**True**"<br /><br />
 
-**Note:** Some **material templates** cannot use transparency. A prime example being the **material templates** used for a model's "skin".<br />
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_2/Material_AlphaTestValue_Example_1.png?raw=true" width="700" height="40"><br />
 
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_2/Material_xml_trans_example_1.png?raw=true" width="700" height="80"><br />
+
 
 Here is a comparison of when a transparent texture is not working, next to when it is done correctly:
 
