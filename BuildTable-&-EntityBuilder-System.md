@@ -1,5 +1,3 @@
-# BuildTable & EntityBuilder System: A Comprehensive Guide
-
 This tutorial explains how the **BuildTable** and **EntityBuilder** systems work under the hood in Assassin's Creed games — how they assemble game entities from modular, swappable parts using a table-driven architecture.
 
 The BuildTable system is part of the **AnvilNext engine** and is largely consistent across titles (AC3, AC4, Rogue, Unity, Syndicate, Origins, Odyssey, Valhalla, Mirage, etc.). While specific field names or features may vary slightly between engine revisions, the core concepts — columns, rows, references, handles, tags, and row selection — remain the same.
