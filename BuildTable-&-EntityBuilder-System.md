@@ -1,8 +1,10 @@
+# BuildTable & EntityBuilder System: A Comprehensive Guide
+
 This tutorial explains how the **BuildTable** and **EntityBuilder** systems work under the hood in Assassin's Creed games — how they assemble game entities from modular, swappable parts using a table-driven architecture.
 
 The BuildTable system is part of the **AnvilNext engine** and is largely consistent across titles (AC3, AC4, Rogue, Unity, Syndicate, Origins, Odyssey, Valhalla, Mirage, etc.). While specific field names or features may vary slightly between engine revisions, the core concepts — columns, rows, references, handles, tags, and row selection — remain the same.
 
-All examples in this tutorial are taken from real exported AC4: Black Flag game files using AnvilToolkit, but the patterns apply to any Assassin's Creed title using the AnvilNext engine.
+All examples in this tutorial are taken from real exported AC4: Black Flag game files using AnvilToolkit, but the patterns apply to any Assassin's Creed title using the AnvilNext engine. Most examples use the **Schema-Based Exporter** format; a [dedicated section](#standard-exporter-vs-schema-based-exporter) covers the differences with the **Standard Exporter** used for pre-Origins games.
 
 > **A note on `Path` vs ID:** Throughout the XML examples you'll see `Path` attributes on References, Handles, and ObjectPtrs. These paths are **not used by the game engine** — the engine locates and loads all files exclusively by their numeric **ID**. The `Path` values are filled in by AnvilToolkit as a human-readable convenience so you can tell which file is being referenced. When modding, the ID is what matters.
 
@@ -21,6 +23,7 @@ All examples in this tutorial are taken from real exported AC4: Black Flag game 
 - [PropertyPath — Targeting Deep Properties](#propertypath--targeting-deep-properties)
 - [ApplyPass — When Modifications Happen](#applypass--when-modifications-happen)
 - [Tags and Weights — Conditional Row Selection](#tags-and-weights--conditional-row-selection)
+- [Standard Exporter vs Schema-Based Exporter](#standard-exporter-vs-schema-based-exporter)
 - [Practical: How to Add a New File Reference](#practical-how-to-add-a-new-file-reference)
 - [Practical: How to Add a New Swappable Row](#practical-how-to-add-a-new-swappable-row)
 - [Putting It All Together — A Character Build Chain (AC4 Example)](#putting-it-all-together--a-character-build-chain-ac4-example)
@@ -597,6 +600,158 @@ Row 3 (Weight=0): PossibleTags = [tag for "Royal Fortune"] → specific ship Bui
 ```
 
 The default row (Weight=1) handles generic ships. When the engine needs a specific named ship, it activates the corresponding tag, which matches a row's PossibleTags, overriding the default.
+
+---
+
+## Standard Exporter vs Schema-Based Exporter
+
+AnvilToolkit provides two ways to export BuildTable and EntityBuilder files into XML. The underlying data is identical — only the XML representation differs. Knowing which format you're looking at is important because field names and element structures change between them.
+
+- **Standard Exporter** — The default for all pre-Origins games (AC3, AC4, Rogue, Unity, Syndicate). Uses human-friendly element names (e.g., `<BuildTable>`, `<BuildColumn>`, `<BuildRow>`, `<FileReference>`). Exported as UTF-16 with `type="0"` in the XML header.
+- **Schema-Based Exporter** — The only option for Origins and later games. Also available for pre-Origins games as an alternative. Uses a direct reflection of the engine's internal schema (e.g., `<Object Type="BuildTable">`, `<BaseObject Type="BuildColumn">`, `<Reference>`). Exported as UTF-8 with `type="1"` in the XML header.
+
+All examples earlier in this tutorial use the Schema-Based format. Here's how the same data looks in each format:
+
+### Side-by-Side: A BuildColumn
+
+**Schema-Based Exporter:**
+```xml
+<BaseObject ID="41675803806" Type="BuildColumn">
+    <Enum Name="Pass" Type="ApplyPass" Value="AP_AllPasses">6</Enum>
+    <Unsigned32 Name="ColumnID">1</Unsigned32>
+    <Unsigned32 Name="ColumnMask">0</Unsigned32>
+    <Unsigned32 Name="ColumnMaskToReject">0</Unsigned32>
+    <DynamicProperties>
+        <DynamicProperty Name="Type" BaseType="Reference" ObjectType="Skeleton">
+            <Reference Type="Skeleton" PointerType="Null" />
+        </DynamicProperty>
+    </DynamicProperties>
+</BaseObject>
+```
+
+**Standard Exporter:**
+```xml
+<BuildColumn ID="41675803806" Index="1">
+    <Value Name="Pass" Type="Enum" EnumName="BuildColumnPass" ValueName="AllPasses">6</Value>
+    <Value Name="MaskToApplyColumn" Type="Int32">0</Value>
+    <Value Name="MaskToIgnoreColumn" Type="Int32">0</Value>
+    <List Name="Components" Type="DynamicProperty">
+        <DynamicProperty>
+            <Value Name="DataType" Type="UInt32" HashName="Skeleton">615435132</Value>
+            <Value Name="Type" Type="UInt32">1835008</Value>
+            <Reference>
+                <FileReference Name="Value" IsGlobal="0" Path="0">0</FileReference>
+            </Reference>
+        </DynamicProperty>
+    </List>
+</BuildColumn>
+```
+
+### Side-by-Side: A BuildRow with Data
+
+**Schema-Based Exporter:**
+```xml
+<BaseObject Type="BuildRow">
+    <Float Name="Weight">1</Float>
+    <BaseObject Name="Tag" Type="BuildTag">
+        <Unsigned32 Name="EngineTagSave">3221187564</Unsigned32>
+    </BaseObject>
+    <DynamicProperties>
+        <DynamicProperty Name="1" BaseType="Reference" ObjectType="Skeleton">
+            <Reference Type="Skeleton" PointerType="External" ReferenceType="0"
+                Path="DataPC\...\Addon_Human_Weapon_HiddenBlade.Skeleton">5910554062</Reference>
+        </DynamicProperty>
+    </DynamicProperties>
+</BaseObject>
+```
+
+**Standard Exporter:**
+```xml
+<BuildRow ID="41675803808">
+    <Value Name="Weight" Type="Single">1</Value>
+    <BuildTag Name="Tag" ID="0" Tag="3221187564" TagName="xBFFF6BEC" />
+    <List Name="Components" Type="DynamicProperty">
+        <DynamicProperty Index="1">
+            <Value Name="DataType" Type="UInt32" HashName="Skeleton">615435132</Value>
+            <Value Name="Type" Type="UInt32">1835008</Value>
+            <Reference>
+                <FileReference Name="Value" IsGlobal="0"
+                    Path="DataPC\...\Addon_Human_Weapon_HiddenBlade.Skeleton">5910554062</FileReference>
+            </Reference>
+        </DynamicProperty>
+    </List>
+</BuildRow>
+```
+
+### Side-by-Side: A Handle
+
+**Schema-Based Exporter:**
+```xml
+<Handle Name="AssociatedEntityBuilder" Type="EntityBuilder" PointerType="Inlined"
+    Path="DataPC_extra_chr\...\CHR_P_EdwardKenway_Foreigner.EntityBuilder">32235282346</Handle>
+```
+
+**Standard Exporter:**
+```xml
+<Handle Name="AssociatedEntityBuilder">
+    <Value Name="Value" Type="UInt64"
+        Path="DataPC_extra_chr\...\CHR_P_EdwardKenway_Foreigner.EntityBuilder">32235282346</Value>
+</Handle>
+```
+
+### Side-by-Side: A RowSelection
+
+**Schema-Based Exporter:**
+```xml
+<ObjectPtr Type="RowSelection" PointerType="Inlined">
+    <Handle Name="Table" Type="BuildTable" PointerType="Inlined"
+        Path="DataPC\...\CHR_Weapon_AddOn.BuildTable">451808641</Handle>
+    <Unsigned32 Name="SelectedRow">9</Unsigned32>
+</ObjectPtr>
+```
+
+**Standard Exporter:**
+```xml
+<ObjectPtr>
+    <RowSelection ID="0">
+        <Value Name="BuildTableRef" Type="UInt64"
+            Path="DataPC\...\CHR_Weapon_AddOn.BuildTable">451808641</Value>
+        <Value Name="SelectedRow" Type="UInt32">9</Value>
+    </RowSelection>
+</ObjectPtr>
+```
+
+### Complete Field Name Mapping
+
+| Concept | Schema-Based Exporter | Standard Exporter |
+|---------|----------------------|-------------------|
+| **Root element** | `<Object Type="BuildTable">` | `<BuildTable>` |
+| **Root element (EB)** | `<Object Type="EntityBuilder">` | `<EntityBuilder>` |
+| **Column element** | `<BaseObject Type="BuildColumn">` | `<BuildColumn>` |
+| **Column ID** | `<Unsigned32 Name="ColumnID">` | `Index` attribute on `<BuildColumn>` |
+| **Column mask** | `<Unsigned32 Name="ColumnMask">` | `<Value Name="MaskToApplyColumn">` |
+| **Column mask reject** | `<Unsigned32 Name="ColumnMaskToReject">` | `<Value Name="MaskToIgnoreColumn">` |
+| **Columns array** | `<DynamicSmallArray Name="Columns">` | `<List Name="BuildColumns">` |
+| **Row element** | `<BaseObject Type="BuildRow">` | `<BuildRow>` |
+| **Rows array** | `<DynamicSmallArray Name="Rows">` | `<List Name="BuildRows">` |
+| **Row/Column data** | `<DynamicProperties>` | `<List Name="Components" Type="DynamicProperty">` |
+| **Row data column link** | `<DynamicProperty Name="1">` (Name = ColumnID) | `<DynamicProperty Index="1">` (Index = ColumnID) |
+| **Data type in DynProp** | `ObjectType="Skeleton"` attribute | `<Value Name="DataType" HashName="Skeleton">` |
+| **File reference** | `<Reference Type="..." PointerType="External">` | `<FileReference Name="Value" IsGlobal="0">` |
+| **Handle** | `<Handle Name="..." Type="..." PointerType="Inlined">ID</Handle>` | `<Handle Name="..."><Value Name="Value" Type="UInt64">ID</Value></Handle>` |
+| **Tag** | `<Unsigned32 Name="EngineTagSave">` | `Tag` attribute on `<BuildTag>` element |
+| **Tag (with name)** | *(no tag name shown)* | `TagName="xBFFF6BEC"` attribute |
+| **Pass enum** | `Value="AP_AllPasses"` | `ValueName="AllPasses"` |
+| **Pass enum (mods)** | `Value="AP_PropertyModifications"` | `ValueName="PropertyModifications1"` |
+| **PropertyPath** | `<BaseObject Type="PropertyPath">` | `<PropertyPath>` |
+| **PropertyPathNode** | `<BaseObject Type="PropertyPathNode">` | `<PropertyPathNode>` |
+| **NodeSolver** | `<ObjectPtr Name="NodeSolver" Type="MaterialPropertyPathNodeSolver">` | `<MaterialPropertyPathNodeSolver>` |
+| **RowSelection table ref** | `<Handle Name="Table">` | `<Value Name="BuildTableRef">` |
+| **Positions array** | `<DynamicSmallArray Name="Positions">` | `<List Name="EntityPositionSelections">` |
+| **WholeArray** | `<Bool Name="WholeArray">` | `<Value Name="SetWholeArray" Type="Bool">` |
+| **Encoding** | UTF-8, `type="1"` | UTF-16, `type="0"` |
+
+> **Which should I use?** For pre-Origins games, either format works — AnvilToolkit can import both. The Standard Exporter is more readable at a glance (dedicated element names like `<BuildColumn>` and `<FileReference>`), while the Schema-Based Exporter maps directly to the engine's internal class structure. For Origins and later, only the Schema-Based format is available. The concepts, IDs, and data are identical regardless of format.
 
 ---
 
