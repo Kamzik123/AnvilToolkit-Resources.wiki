@@ -2,7 +2,7 @@ This tutorial explains how **Skeleton** files work in Assassin's Creed games —
 
 The Skeleton system is part of the **AnvilNext engine** and the core bone structure is consistent across all AC titles. BoneModifiers have evolved over the series — see [BoneModifier History Across Games](#bonemodifier-history-across-games) for details on which modifiers are available in each title.
 
-All examples are taken from real exported AC4: Black Flag game files using AnvilToolkit. Examples use the **Standard Exporter** format throughout, as it is available for Skeletons in all games and is easier to edit (the toolkit automatically recomputes bone indices and child counts on import). A [comparison section](#standard-exporter-vs-schema-based-exporter) covers the Schema-Based format differences.
+All examples are taken from real exported AC4: Black Flag game files using AnvilToolkit (with the Rogue schema used for the complete modifier reference, as AC4 has some modifiers removed). Examples use the **Standard Exporter** format throughout, as it is available for Skeletons in all games and is easier to edit (the toolkit automatically recomputes bone indices and child counts on import). A [comparison section](#standard-exporter-vs-schema-based-exporter) covers the Schema-Based format differences.
 
 > **A note on `Path` vs ID:** As with all Anvil files, `Path` attributes are filled in by AnvilToolkit for human readability only. The engine locates everything by numeric **ID**.
 
@@ -763,19 +763,17 @@ Unity introduced the early stages of **Reflex** — a new physics/simulation sys
 
 ### AC Origins
 
-Origins is the **transitional game**. It is the first title that stopped actively using BoneModifiers in new content, preferring Reflex3 instead. However, BoneModifiers are still **supported** by the engine — existing modifier data still works.
+Origins is the **transitional game**. It is the first title that stopped actively using BoneModifiers in new content, preferring [Reflex3](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Skeleton-Files-%E2%80%90-Reflex3-Constraints) instead. However, BoneModifiers are still **supported** by the engine — existing modifier data still works.
 
-Origins also added **Reflex3Constraints** — a new array at the end of the skeleton file that defines Reflex3 physics constraints. This is separate from and replaces the per-bone BoneModifier system for physics simulation.
+Origins also added **[Reflex3Constraints](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Skeleton-Files-%E2%80%90-Reflex3-Constraints)** — a new array at the end of the skeleton file that defines [Reflex3](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Skeleton-Files-%E2%80%90-Reflex3-Constraints) physics constraints. This is separate from and replaces the per-bone BoneModifier system for physics simulation.
 
 ### AC Odyssey and AC Valhalla
 
-Reflex3 is the primary system. BoneModifiers exist in the schema but are increasingly vestigial. Odyssey also added **face builder** related data to skeleton files.
+[Reflex3](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Skeleton-Files-%E2%80%90-Reflex3-Constraints) is the primary system. BoneModifiers exist in the schema but are increasingly vestigial. Odyssey also added **face builder** related data to skeleton files.
 
 ### AC Mirage
 
-Mirage still has BoneModifier definitions in its files, but they **no longer function** — the engine has fully transitioned to **Reflex3**. BoneModifier data may be present in skeleton files but has no runtime effect.
-
-> **Note:** Reflex3 constraints cannot currently be edited with AnvilToolkit.
+Mirage still has BoneModifier definitions in its files, but they **no longer function** — the engine has fully transitioned to **[Reflex3](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Skeleton-Files-%E2%80%90-Reflex3-Constraints)**. BoneModifier data may be present in skeleton files but has no runtime effect.
 
 ### Summary Table
 
@@ -787,11 +785,11 @@ Mirage still has BoneModifier definitions in its files, but they **no longer fun
 | AC Rogue | -- | Yes | Yes | Yes | Yes | **Full** | -- |
 | AC Unity | -- | Yes | Yes | Yes | Yes | **Full** | Early Reflex |
 | AC Syndicate | -- | Yes | Yes | Yes | Yes | **Full** | Early Reflex |
-| AC Origins | -- | Yes | Yes | Yes | Yes | Supported | **Reflex3** |
-| AC Odyssey / Valhalla | -- | Yes | Yes | Yes | Yes | Supported | **Reflex3** |
-| AC Mirage | -- | Present | Present | Present | Present | Non-functional | **Reflex3** |
+| AC Origins | -- | Yes | Yes | Yes | Yes | Supported | **[Reflex3](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Skeleton-Files-%E2%80%90-Reflex3-Constraints)** |
+| AC Odyssey / Valhalla | -- | Yes | Yes | Yes | Yes | Supported | **[Reflex3](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Skeleton-Files-%E2%80%90-Reflex3-Constraints)** |
+| AC Mirage | -- | Present | Present | Present | Present | Non-functional | **[Reflex3](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Skeleton-Files-%E2%80%90-Reflex3-Constraints)** |
 
-> **For modders:** If you're working on AC3 through Syndicate, BoneModifiers are the way to add procedural physics and constraints. For Origins and later, BoneModifiers still technically work but new content should use Reflex3 — however, Reflex3 constraints cannot currently be edited with AnvilToolkit. For Mirage, BoneModifiers have no effect.
+> **For modders:** If you're working on AC3 through Syndicate, BoneModifiers are the way to add procedural physics and constraints. For Origins and later, BoneModifiers still technically work but new content should use [Reflex3](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Skeleton-Files-%E2%80%90-Reflex3-Constraints). For Mirage, BoneModifiers have no effect.
 
 ---
 
