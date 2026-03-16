@@ -1,3 +1,5 @@
+## Reflex3 Constraints will be editable for Mirage in AnvilToolkit v1.3.5
+
 This page documents the **Reflex3** constraint system used in newer Assassin's Creed titles (Origins, Odyssey, Valhalla, Mirage). Reflex3 constraints are a separate system from the older BoneModifier constraints — they live in dedicated **Reflex3SkeletonConstraints** data attached to [skeleton files](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Skeleton-Files).
 
 Reflex3 provides a richer constraint evaluation pipeline with support for constraint lists, expression-based position/rotation drivers, cloth simulation, measurement constraints, and more.
