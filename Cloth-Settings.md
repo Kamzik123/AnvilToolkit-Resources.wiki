@@ -485,7 +485,7 @@ Controls how the game resolves collisions between the cloth and character body c
 |-------|------|-------------|
 | 0 | CLOTH_COLLISIONMODE_NONE | No cloth-specific collision resolution. Only basic soft-body collision applies. |
 | 1 | CLOTH_COLLISIONMODE_MOVEBACK | **Fast mode.** When a cloth vertex penetrates a body capsule, it is pushed back out along the shortest path. Collision is handled as a separate step after constraint solving. |
-| 2 | CLOTH_COLLISIONMODE_CONSTRAINTS | **Accurate mode.** Collision is resolved inside the constraint solver loop, so collisions and constraints work together instead of fighting each other. More expensive but produces more stable results for cloth that wraps tightly around the body. |
+| 2 | CLOTH_COLLISIONMODE_CONSTRAINTS | **Accurate mode.** AC3+ only. Collision is resolved inside the constraint solver loop, so collisions and constraints work together instead of fighting each other. More expensive but produces more stable results for cloth that wraps tightly around the body. |
 
 **When to use which:**
 - **MOVEBACK (1)** is the default and works well for most cloth. It's fast and handles simple cases like scarves, ribbons, and loose hanging fabric.
