@@ -21,7 +21,7 @@ This tutorial walks you through adding a new craftable player outfit to AC4: Bla
 - [Step 3: Create the Outfit UIInventoryItem](#step-3-create-the-outfit-uiinventoryitem)
 - [Step 4: Create the Crafting UIInventoryItem](#step-4-create-the-crafting-uiinventoryitem)
 - [Step 5: Create the UICraftingRecipe](#step-5-create-the-uicraftingrecipe)
-- [Step 6: Register in CraftingContext](#step-6-register-in-craftingcontext)
+- [Step 6: Register in CraftingContext and UIInventoryContext](#step-6-register-in-craftingcontext-and-uiinventorycontext)
 - [Step 7: Register in the Outfit Page](#step-7-register-in-the-outfit-page)
 - [Step 8: Register in EconomicSystemSettings](#step-8-register-in-economicsystemsettings)
 - [Step 9: Add OutfitItemDataMapping in PlayerProgressionManager](#step-9-add-outfititemdatamapping-in-playerprogressionmanager)
@@ -207,9 +207,9 @@ The `CraftedItem` must point to the **Crafting** InventoryItemSettings (Category
 
 ---
 
-## Step 6: Register in CraftingContext
+## Step 6: Register in CraftingContext and UIInventoryContext
 
-**File: CraftingContext.xml (file 2112)**
+**File: CraftingContext**
 
 Add your recipe reference to the `UICraftingRecipe` array:
 
@@ -217,11 +217,19 @@ Add your recipe reference to the `UICraftingRecipe` array:
 <Reference Type="UICraftingRecipe" PointerType="External" ReferenceType="0" Path="[RECIPE_ID]">[RECIPE_ID]</Reference>
 ```
 
+**File: UIInventoryContext**
+
+Add your crafting UIInventoryItem reference to the `InventoryItems` array in the `CraftingMenuStruture` object:
+
+```xml
+<Reference Type="UIInventoryInfo" PointerType="External" ReferenceType="0" Path="[CRAFTING_ITEM_ID]">[CRAFTING_ITEM_ID]</Reference>
+```
+
 ---
 
 ## Step 7: Register in the Outfit Page
 
-**File: ACGA_UI_Page_Shop_Outfits.xml (file 6147)**
+**File: ACGA_UI_Page_Shop_Outfits**
 
 Add your outfit UIInventoryItem reference to the `InventoryItems` array:
 
@@ -235,7 +243,7 @@ Add your outfit UIInventoryItem reference to the `InventoryItems` array:
 
 ## Step 8: Register in EconomicSystemSettings
 
-**File: EconomicSystemSettings (file 111)**
+**File: EconomicSystemSettings**
 
 **Recommended to use Schema-Based exporter (Shift+Right Click the file and export Schema-Based)**
 
@@ -250,7 +258,7 @@ Add **both** InventoryItemSettings to the item reference list — the outfit (Ca
 
 ## Step 9: Add OutfitItemDataMapping in PlayerProgressionManager
 
-**File: PlayerProgressionManager_ACGA.xml (file 107)**
+**File: PlayerProgressionManager_ACGA**
 
 Find the `OutfitItemEntityBuilderMapping` array and add your mapping entry. This tells the game which [EntityBuilder](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/BuildTable-&-EntityBuilder-System) to use for your outfit.
 
@@ -265,7 +273,7 @@ Find the `OutfitItemEntityBuilderMapping` array and add your mapping entry. This
 
 ## Step 10: Add PlayerAttributesBuilder in PlayerProgressionManager
 
-**File: PlayerProgressionManager_ACGA.xml (file 107)**
+**File: PlayerProgressionManager_ACGA**
 
 Find the `PlayerAttributesBuilder` array (the list of `PlayerAttributesBuilder` ObjectPtrs, not to be confused with `CharacterAttributesBuilderData`). Add a new entry for your outfit's [EntityBuilder](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/BuildTable-&-EntityBuilder-System). **Without this, the game will fall back to the default outfit model even though the OutfitItemDataMapping exists.**
 
@@ -302,7 +310,7 @@ Find the `PlayerAttributesBuilder` array (the list of `PlayerAttributesBuilder` 
 
 ## Step 11: Add WorldUpgradeInventorySettings in PlayerProgressionManager
 
-**File: PlayerProgressionManager_ACGA.xml (file 107)**
+**File: PlayerProgressionManager_ACGA**
 
 Find the `WorldUpgradeInventorySettingsList` array inside the `InventoryUpgradeRuleSettingsRepository` and add a new entry. This is the mechanism that automatically unlocks the outfit when the crafting item enters the player's inventory.
 
