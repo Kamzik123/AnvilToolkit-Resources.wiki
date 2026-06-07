@@ -282,7 +282,6 @@ A **Handle** assumes the file is **already loaded** (or will be loaded by someth
 ```
 
 **Key characteristics:**
-- `PointerType="Inlined"` — the engine expects this object to already be in memory
 - No `ReferenceType` attribute — it's not triggering a load
 - Used when something else (a Reference elsewhere, or the game's boot process) has already loaded the target file
 - **If the target isn't loaded, the game will crash.** Handles do not gracefully fail — the engine assumes the asset is already in memory and will hard-crash if it isn't.
