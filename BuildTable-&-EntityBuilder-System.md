@@ -530,7 +530,7 @@ From `Player_Faction.BuildTable`:
         <BaseObject Type="PropertyPathNode">
             <Unsigned16 Name="Index">0</Unsigned16>
             <Enum Name="Condition" Value="NC_NOCONDITION">0</Enum>
-            <Hash32 Name="TargetPropertyID" HashValue="Faction" />
+            <Hash32 Name="TargetPropertyID" HashValue="EntityAI" />
         </BaseObject>
 
         <!-- Step 3: Target the "Faction" property -->
