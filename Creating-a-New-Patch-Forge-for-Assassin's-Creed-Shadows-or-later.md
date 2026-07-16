@@ -126,18 +126,12 @@ Export the `DeletedFilesManifest` to XML by double clicking on it in the toolkit
     <List Name="Sets">
         <DeletedFilesManifestSet>
             <Value Name="ParentForgeName" Type="String">DataPC_boot_patch_02.forge</Value>
-            <Value Name="Unk00" Type="UInt64">0</Value>
-            <Value Name="Unk01" Type="UInt64">0</Value>
-            <Value Name="Unk02" Type="UInt64">0</Value>
-            <Value Name="Unk03" Type="UInt64">0</Value>
             <List Name="DeletedFiles" />
         </DeletedFilesManifestSet>
         <!-- the existing patch_01 and boot sets stay below, unchanged -->
 ```
 
 Compile the XML, your new patch's `DeletedFilesManifest` now has **three** sets — the new empty `patch_02` set you added, plus the inherited `patch_01` and `boot` sets.
-
-> **The `UnkNN` fields are runtime-populated bookkeeping** (they show up as large pointer-like numbers when extracted from a live-built forge). For a brand-new empty set they can be zero or copied from a sibling set's header; they do not need to be "correct" values. What matters is the **field count matches the format the game expects** — so copy an existing set as your template and just change the `ParentForgeName` and empty the list.
 ---
 
 ## Step 3: Edit the PrefetchInfoOverrides
@@ -164,8 +158,6 @@ Then, export and open the `PrefetchingFileInfos` file in another window. It look
     <List Name="OverrideSets">
         <PrefetchInfoOverrideSet>
             <Value Name="ParentForgeName" Type="String">DataPC_boot_patch_02.forge</Value>
-            <Value Name="UnkID01" Type="UInt64">0</Value>
-            <Value Name="UnkID02" Type="UInt64">0</Value>
             <List Name="Objects">
                 <!-- PASTE the full contents of PrefetchingFileInfos > List Name="Objects" here -->
                 <PrefetchFileInfoObject ID="..." Path="...">
