@@ -42,7 +42,7 @@ There are **two meshes** involved, and understanding this is the single most imp
 **Why two meshes?** Physics is expensive. Simulating 5,000 detailed triangles would wreck performance. So the game simulates maybe 80–150 simple points, and the beautiful high-detail cloth just rides along on top. This is exactly how the real games do it.
 
 <div align="center">
-<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-01.png" height="512">
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-01.png">
 </div>
 
 **Your job in this tutorial** is to:
@@ -72,7 +72,7 @@ Gather these first. Don't skip any, missing pieces cause 90% of beginner problem
 > **Beginner tip:** For your very first attempt, **reuse an existing ClothSettings file** from a similar in-game cloth (a scarf ClothSettings for a scarf, a cape ClothSettings for a cape). Get the pipeline working end-to-end first, then tune the feel later.
 
 <div align="center">
-<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-02.png" height="512">
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-02.png">
 </div>
 
 ---
@@ -108,11 +108,11 @@ This is the simple "net" the physics runs on. Make it a **separate, low-poly mes
 5. **MotionCloth games only - the mesh must be "manifold."** For Unity / Syndicate / Origins or later, every edge of the simulation mesh may be shared by **at most two triangles**. In plain terms: no weird junctions where three or more faces meet along one edge, and no duplicated/overlapping faces. In Blender you can check this with **Select → All by Trait → Non-Manifold**. If nothing gets selected, you're good. (Classic-cloth games are more forgiving here, but a clean manifold mesh is still best.)
 
 <div align="center">
-<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-03.png" height="512">
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-03.png">
 </div>
 <br>
 <div align="center">
-<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-04.png" height="512">
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-04.png">
 </div>
 
 Don't export anything yet, first you need to paint the sim mesh's behaviour, which is Part 4.
@@ -138,7 +138,7 @@ Any vertex you **don't** paint is treated as **white = pinned**. So if you forge
 Think of it as a **gradient from the top of a curtain to the bottom**, white at the rod where it's fixed, fading to black at the hem where it swings.
 
 <div align="center">
-<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-05.png" height="512">
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-05.png">
 </div>
 
 ### 4.2 The full color map
@@ -171,7 +171,7 @@ Once painted:
 > **Note:** The **visual mesh** does *not* have to be a GLB you import here, in the next part it comes from the mesh already loaded in AnvilToolkit. Only the **simulation mesh** is imported as a GLB. (If you're also adding the visual mesh into the game, that's a separate model-import step outside this cloth guide.)
 
 <div align="center">
-<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-06.png" height="512">
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-06.png">
 </div>
 
 ---
@@ -190,7 +190,7 @@ Now you bring it all together inside AnvilToolkit's **Mesh Viewer**.
 2. Choose **"Convert to Cloth"** from the menu.
 
 <div align="center">
-<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-07.png" height="512">
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-07.png">
 </div>
 
 ### 5.3 The Cloth Generation Settings window
@@ -209,7 +209,7 @@ A small window titled **"Cloth Generation Settings"** appears. Here's every fiel
 If your game is **Unity / Syndicate / Origins or later**, this window will be **taller** and show an extra panel of MotionCloth options, those are explained in [Part 7](#part-7-special-section-for-motioncloth-games-unity--syndicate--origins). For classic-cloth games that panel is hidden and you can ignore it.
 
 <div align="center">
-<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-08.png" height="200">
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-08.png">
 </div>
 
 ### 5.4 Confirm and pick the simulation mesh
@@ -226,11 +226,11 @@ AnvilToolkit now does the heavy lifting, it takes your visual mesh + your painte
 > - If one is skinned and the other isn't, you'll get the error **"Cannot use one skinned mesh and one static mesh."** Fix the mismatch in Blender and re-export.
 
 <div align="center">
-<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-09.png" height="512">
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-09.png">
 </div>
 <br>
 <div align="center">
-<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-10.png" height="512">
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-10.png">
 </div>
 
 ---
@@ -248,7 +248,7 @@ AnvilToolkit now does the heavy lifting, it takes your visual mesh + your painte
 - Does it **explode / fly around wildly**? (See [Troubleshooting](#part-8-troubleshooting-common-problems).)
 
 <div align="center">
-<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-11.png" height="512">
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-11.png">
 </div>
 
 <p align="center">
@@ -289,7 +289,7 @@ When you open **Convert to Cloth** on a Unity/Syndicate/Origins or later mesh, t
 > **Beginner advice:** Don't touch this panel at first. Fill in your ClothSettings file, leave the Motion options at their defaults, and click OK. Only start tweaking these once your cloth is working and you want to change how it feels.
 
 <div align="center">
-<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-12.png" height="420">
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-12.png">
 </div>
 
 ### 7.3 The extra paint layers (Color 1–4)
