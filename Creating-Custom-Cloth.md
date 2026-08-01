@@ -63,7 +63,7 @@ Gather these first. Don't skip any, missing pieces cause 90% of beginner problem
 | **A 3D program** | **Blender** is free and recommended. Anything that can export **GLB** (glTF 2.0) files works. |
 | **A visual cloth mesh** | The detailed cloth model you want to add (a cape, coat, skirt, etc.), correctly **rigged to the character's skeleton** (weighted to bones). For character clothing this is essential. |
 | **A simulation mesh** | A simplified low-poly version of that cloth (you'll make this in Part 3), also rigged to the same skeleton. |
-| **A ClothSettings file** | A small settings file that controls the *feel* of the cloth (how heavy, how much wind, etc.). You can reuse an existing one from the game, e.g. Edward's scarf ClothSettings in AC4. See the separate **[Cloth Settings Tutorial](ClothSettings_Tutorial.md)** for what every value means. |
+| **A ClothSettings file** | A small settings file that controls the *feel* of the cloth (how heavy, how much wind, etc.). You can reuse an existing one from the game, e.g. Edward's scarf ClothSettings in AC4. See the separate **[Cloth Settings Tutorial](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Cloth-Settings)** for what every value means. |
 
 **Optional extras** (you can skip these at first):
 - **ActionSettings** file - special one-off cloth behaviours tied to animations. Leave blank unless you know you need it.
