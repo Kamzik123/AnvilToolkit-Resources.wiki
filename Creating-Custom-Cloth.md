@@ -244,7 +244,7 @@ AnvilToolkit now does the heavy lifting, it takes your visual mesh + your painte
 
 **What to look for:**
 - Does the cloth **swing** where it should and **stay put** where it attaches? (If it's totally stiff, revisit your Color 0 painting, you probably left it too white.)
-- Does it **clip through** the body? (Adjust Sphere Radius / collision settings, see the [Cloth Settings Tutorial](ClothSettings_Tutorial.md).)
+- Does it **clip through** the body? (Adjust Sphere Radius / collision settings, see the [Cloth Settings Tutorial](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Cloth-Settings).)
 - Does it **explode / fly around wildly**? (See [Troubleshooting](#part-8-troubleshooting-common-problems).)
 
 <div align="center">
