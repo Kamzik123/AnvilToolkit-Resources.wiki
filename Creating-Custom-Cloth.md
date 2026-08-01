@@ -42,7 +42,7 @@ There are **two meshes** involved, and understanding this is the single most imp
 **Why two meshes?** Physics is expensive. Simulating 5,000 detailed triangles would wreck performance. So the game simulates maybe 80–150 simple points, and the beautiful high-detail cloth just rides along on top. This is exactly how the real games do it.
 
 <div align="center">
-<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-01.png">
+<img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/5de052ba1755eed42cf1a2f59d95a36cd1cbeba4/Wiki/Images/Creating_Custom_Cloth/screenshot-01.png" height="512">
 </div>
 
 **Your job in this tutorial** is to:
