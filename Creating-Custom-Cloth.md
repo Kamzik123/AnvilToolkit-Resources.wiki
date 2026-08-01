@@ -296,7 +296,7 @@ When you open **Convert to Cloth** on a Unity/Syndicate/Origins or later mesh, t
 
 As shown in the [color map in Part 4](#42-the-full-color-map), MotionCloth reads all five vertex-color layers:
 
-- **Color 0** - rigidity (white = pinned, black = free). *The important one.*
+- **Color 0** - Rigidity (white = pinned, black = free). *The important one.*
 - **Color 1** - BackStop distance (how far a point can drift behind its rest position).
 - **Color 2** - Damping (white = settles faster, less jiggle).
 - **Color 3** - Skin Width Scale (per-point collision padding).
