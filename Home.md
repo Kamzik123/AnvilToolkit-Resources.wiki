@@ -7,7 +7,7 @@
 ### [Lesson 2 - Texture & Material Editing](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-2)
 ### [Lesson 3 - Model & Animation Swapping (WIP)](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-3)
 ### [Lesson 4 - Buildtables (WIP)](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-4)
-### [Lesson 5 - Unique IDs (WIP)](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-4-Part-2)
+### [Lesson 5 - Unique IDs (WIP)](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Lesson-5)
 ### [Merging Data Files](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Merging-Data-Files)
 ### [Adding Custom Player Outfits](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Adding-Custom-Player-Outfits)
 ### [Creating a New Patch Forge for Assassin's Creed Shadows or later](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Creating-a-New-Patch-Forge-for-Assassin's-Creed-Shadows-or-later)
