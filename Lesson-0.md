@@ -1,5 +1,5 @@
-# Introduction
-This lesson will teach you the basics of the AnvilToolkit program, so that you can start creating or installing mods as soon as possible.
+# The AnvilToolkit Interface
+This lesson is a **tour of the program's interface** so you can start creating or installing mods as soon as possible. Think of it as a reference, you don't need to memorise it, just come back whenever a later lesson mentions a button or window you're unsure about.
 
 ## Console
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_0/Lesson_0_Console.png?raw=true" max-height="512">
@@ -92,4 +92,15 @@ Contains file specific actions and some basic file manipulation actions.
 Contains all information about the currently selected file or folder.
 
 ### 12. Action Buttons
-Displays a set of buttons, each corresponding to an action which can be executed on the selected file or folder.
+Displays a set of buttons, each corresponding to an action which can be executed on the selected file or folder.<br />
+The exact buttons change depending on what you have selected:
+- **Forge / Data files** show **Unpack** and **Repack**.
+- **Most game files** (BuildTables, EntityBuilders, AnimSets, materials, tables, and many more) show **Export** and **Import**, this converts the file to an editable **XML** and back again. This is the workflow used all through Lessons 3-5.
+- **Texture files** open the **Texture Viewer**; **Mesh files** open the **Mesh Viewer**.
+
+## Standard vs Schema-Based XML Export
+When you export a file to XML, AnvilToolkit can write it in one of two formats:
+- **Standard** - friendly, human-readable tag names. The default for older games (AC2 through Syndicate) and for a limited set of file types only.
+- **Schema-Based** - mirrors the engine's internal structure. The only option for Origins and newer, and also available for older games for other file types.
+
+To reveal the alternate format, **hold Shift while right-clicking** a file, an extra "**Schema based export**" (or "**Standard XML export**") entry appears in the context menu. Both contain the same data, they just look different. You'll see this distinction referenced in the later lessons and in the [BuildTable deep-dive](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/BuildTable-&-EntityBuilder-System).
