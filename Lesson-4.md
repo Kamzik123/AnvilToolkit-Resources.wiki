@@ -1,6 +1,6 @@
 <img width="665" height="349" alt="Unt214itled" src="https://github.com/user-attachments/assets/abd0588a-f521-4347-bf75-2f03c2700c83" /><br />
 ### Author: Pharaoh<br />
-### Lesson 4 Part 1 - Swapping Animations and Meshes<br /><br /><br />
+### Lesson 4 - Swapping Animations and Meshes<br /><br /><br />
 
 In this lesson we will discuss 2 Things.
 
