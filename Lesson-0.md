@@ -1,9 +1,6 @@
 # Introduction
 This lesson will teach you the basics of the AnvilToolkit program, so that you can start creating or installing mods as soon as possible.
 
-## .NET Requirement pop-up
-If you get a pop-up saying you need to install .NET in order to start the program, you must download and install the Microsoft .NET5 Desktop runtime, which can be found [here](https://download.visualstudio.microsoft.com/download/pr/3aa4e942-42cd-4bf5-afe7-fc23bd9c69c5/64da54c8864e473c19a7d3de15790418/windowsdesktop-runtime-5.0.17-win-x64.exe).
-
 ## Console
 <img src="https://github.com/Kamzik123/AnvilToolkit-Resources/blob/main/Wiki/Images/Lesson_0/Lesson_0_Console.png?raw=true" max-height="512">
 
