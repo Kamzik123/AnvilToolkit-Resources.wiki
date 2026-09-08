@@ -214,8 +214,7 @@ Once you have an empty shell that boots cleanly — whether created by the [auto
 
 1. **Add your `.data` resource(s)** to the forge (your new/modified objects).
 2. **Add each new object's prefetch entry to `PrefetchingFileInfos`** (its `PrefetchFileInfoObject` with the dependency list), the same way any object declares its prefetch dependencies.
-3. **Mirror those same new entries into the `patch_02` `PrefetchInfoOverrides` set** you created in Step 3 — i.e. keep the rule that the head set's `Objects` equals the `PrefetchingFileInfos` `Objects`. Since you just add your entries to *both* lists, they stay in sync.
-4. If your patch **removes** a file that exists lower in the chain, list it in the `patch_02` `DeletedFilesManifest` set (the one you left empty in Step 2). If you delete nothing, leave it empty.
+3. If your patch **removes** a file that exists lower in the chain, list it in the `patch_02` `DeletedFilesManifest` set (the one you left empty in Step 2). If you delete nothing, leave it empty.
 
 The golden rule stays the same: **whatever is in `PrefetchingFileInfos` must also be in the head (`patch_02`) `PrefetchInfoOverrides` set.**
 
