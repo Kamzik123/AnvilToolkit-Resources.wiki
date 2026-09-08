@@ -1,26 +1,43 @@
-This tutorial shows you how to create a **brand-new patch forge** (e.g. `DataPC_boot_patch_03.forge`) for Assassin's Creed Shadows or any Anvil game released after Shadows that the game will load and boot **without crashing**. A new patch forge lets you mod boot data by *adding* a thin forge on top of the chain instead of repacking the existing multi-gigabyte patch forges.
+This tutorial shows you how to create a **brand-new patch forge** (e.g. `DataPC_boot_patch_03.forge`) for Assassin's Creed Shadows or Black Flag Resynced (BFR) that the game will load and boot **without crashing**. A new patch forge lets you mod boot data by *adding* a thin forge on top of the chain instead of repacking the existing multi-gigabyte patch forges.
 
-The whole process is **two file edits**. The rest of the meta files are copied from the current top patch and left untouched.
+**The easy way (AnvilToolkit 1.3.7+):** You no longer have to do any of this by hand. AnvilToolkit 1.3.7 adds a **Game Explorer → right-click → New → Patch Forge** command for Shadows and BFR that builds a correct, boot-safe patch forge for you in one step. See **[The automatic way (recommended)](#the-automatic-way-recommended)** below. The manual steps further down are kept for reference and for anyone on an older toolkit version.
 
-> **Game compatibility:** Written for and tested on **Assassin's Creed Shadows** after the Ubisoft update that expanded the `PrefetchInfoOverrides` and `DeletedFilesManifest` formats. Toolkit used: **AnvilToolkit 1.3.6**. Not tested on other Anvil titles.
+> **Game compatibility:** Written for and tested on **Assassin's Creed Shadows** and **Black Flag Resynced (BFR)** after the Ubisoft update that expanded the `PrefetchInfoOverrides` and `DeletedFilesManifest` formats. Automatic creation requires **AnvilToolkit 1.3.7**, the manual process was documented against **1.3.6**. Not tested on other Anvil titles.
 
-> **Why this tutorial exists:** After that update, simply dropping in a new patch forge — even an empty one — crashes the game during boot, *before the main menu*, with no error message. The fix is one specific, non-obvious step (Step 3). Everything else is bookkeeping.
+> **Why the manual process is so involved:** After that update, simply dropping in a new patch forge, even an empty one, crashes the game during boot, *before the main menu*, with no error message. The fix is one specific, non-obvious step (Step 3 of the manual method). The 1.3.7 automatic command performs that step for you.
 
 ---
 
 ## Table of Contents
 
+- [The automatic way (recommended)](#the-automatic-way-recommended)
 - [Background: the boot patch chain](#background-the-boot-patch-chain)
 - [The one rule that matters](#the-one-rule-that-matters)
-- [Overview: what you edit](#overview-what-you-edit)
-- [What you need before starting](#what-you-need-before-starting)
-- [Step 1: Create the new forge and copy the meta files](#step-1-create-the-new-forge-and-copy-the-meta-files)
-- [Step 2: Edit the DeletedFilesManifest](#step-2-edit-the-deletedfilesmanifest)
-- [Step 3: Edit the PrefetchInfoOverrides](#step-3-edit-the-prefetchinfooverrides)
-- [Step 4: Repack and test the empty shell](#step-4-repack-and-test-the-empty-shell)
+- [The manual way (obsolete in 1.3.7+)](#the-manual-way-obsolete-in-137)
+  - [Overview: what you edit](#overview-what-you-edit)
+  - [What you need before starting](#what-you-need-before-starting)
+  - [Step 1: Create the new forge and copy the meta files](#step-1-create-the-new-forge-and-copy-the-meta-files)
+  - [Step 2: Edit the DeletedFilesManifest](#step-2-edit-the-deletedfilesmanifest)
+  - [Step 3: Edit the PrefetchInfoOverrides](#step-3-edit-the-prefetchinfooverrides)
+  - [Step 4: Repack and test the empty shell](#step-4-repack-and-test-the-empty-shell)
 - [Adding your actual mod content on top](#adding-your-actual-mod-content-on-top)
 - [How it works (why Step 3 is required)](#how-it-works-why-step-3-is-required)
 - [Common mistakes and the crashes they cause](#common-mistakes-and-the-crashes-they-cause)
+---
+
+## The automatic way (recommended)
+
+**AnvilToolkit 1.3.7 and newer can create a boot-safe patch forge for you.** This is the recommended method for both Assassin's Creed Shadows and Black Flag Resynced, it performs every edit described in the manual section below (including the critical prefetch carry-forward in Step 3) automatically and correctly.
+
+1. In the **Game Explorer**, right-click to open the context menu.
+2. Open the **New** submenu and choose **Patch Forge**. (This entry only appears for games that support it, currently **Shadows** and **BFR**.)
+3. When prompted, **choose the forge that will be used as the base**, i.e. the current head of the chain you want to patch (for the boot chain, the highest-numbered existing patch, such as `DataPC_boot_patch_02.forge`).
+4. AnvilToolkit creates the new patch forge for you, with the next number in the chain, the copied meta files, and the carried-forward prefetch graph already in place.
+
+The result is the same valid, empty patch forge shell the manual method produces, one that loads cleanly and changes nothing, ready for you to [add your mod content on top](#adding-your-actual-mod-content-on-top). You can skip straight from here to that section.
+
+> **Tip:** If the **Patch Forge** entry is missing from the **New** submenu, confirm you are on AnvilToolkit **1.3.7 or newer** and that the selected game is Shadows or BFR.
+
 ---
 
 ## Background: the boot patch chain
@@ -52,7 +69,11 @@ If you skip this, the boot prefetch graph is starved and the game crashes during
 
 ---
 
-## Overview: what you edit
+## The manual way (obsolete in 1.3.7+)
+
+> **⚠️ This section is obsolete as of AnvilToolkit 1.3.7.** The [automatic command](#the-automatic-way-recommended) does all of this for you. These steps are kept for reference — to understand what the toolkit does under the hood, to troubleshoot, or for anyone working with an older toolkit version. If you are on 1.3.7+, use the automatic method instead.
+
+### Overview: what you edit
 
 Copy **5 meta files** from the current head patch, then edit **only 2** of them.
 
@@ -66,7 +87,7 @@ Copy **5 meta files** from the current head patch, then edit **only 2** of them.
 
 ---
 
-## What you need before starting
+### What you need before starting
 
 - **AnvilToolkit 1.3.6** (or newer) that can unpack/repack AC Shadows `.forge` files and round-trip the meta files to/from XML.
 - The **current head patch forge** unpacked (e.g. `DataPC_boot_patch_02.forge`), so you can copy its meta files.
@@ -84,7 +105,7 @@ GlobalMetaFile.MetaFile
 
 ---
 
-## Step 1: Create the new forge and copy the meta files
+### Step 1: Create the new forge and copy the meta files
 
 1. Create your new forge folder in the extracted folder named for the next number in the chain — e.g. `DataPC_boot_patch_03.forge`.
 2. Copy these five meta files from the **current head** (`DataPC_boot_patch_02`) into your new forge, unchanged:
@@ -98,7 +119,7 @@ At this point your new patch is a byte-for-byte clone of the current head's meta
 
 ---
 
-## Step 2: Edit the DeletedFilesManifest
+### Step 2: Edit the DeletedFilesManifest
 
 Export the `DeletedFilesManifest` to XML by double clicking on it in the toolkit and open it. It contains a `Version` and a list of `Sets`, one per ancestor forge. Copied from `patch_02`, it currently has sets targeting `patch_01` and `boot`:
 
@@ -134,7 +155,7 @@ Export the `DeletedFilesManifest` to XML by double clicking on it in the toolkit
 Compile the XML, your new patch's `DeletedFilesManifest` now has **three** sets — the new empty `patch_02` set you added, plus the inherited `patch_01` and `boot` sets.
 ---
 
-## Step 3: Edit the PrefetchInfoOverrides
+### Step 3: Edit the PrefetchInfoOverrides
 
 **This is the step that makes the game boot.** Export the `PrefetchInfoOverrides` to XML by double clicking on it in the toolkit and open it. Like the deleted-files manifest, it has a `Version` and a list of `OverrideSets` targeting ancestor forges.
 
@@ -176,7 +197,7 @@ Compile the XML, your new `PrefetchInfoOverrides` has **three** sets — the new
 
 ---
 
-## Step 4: Repack and test the empty shell
+### Step 4: Repack and test the empty shell
 
 1. Repack the `DataPC_boot_patch_03.forge` file with AnvilToolkit.
 2. Launch the game.
@@ -189,7 +210,7 @@ If it crashes before the menu, jump to [Common mistakes](#common-mistakes-and-th
 
 ## Adding your actual mod content on top
 
-With the empty shell working, add your real content:
+Once you have an empty shell that boots cleanly — whether created by the [automatic command](#the-automatic-way-recommended) or by hand — add your real content. (The automatic command produces the same head `patch_02` sets the manual Steps 2 and 3 describe below.)
 
 1. **Add your `.data` resource(s)** to the forge (your new/modified objects).
 2. **Add each new object's prefetch entry to `PrefetchingFileInfos`** (its `PrefetchFileInfoObject` with the dependency list), the same way any object declares its prefetch dependencies.
