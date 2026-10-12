@@ -11,6 +11,7 @@
 ### [Merging Data Files](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Merging-Data-Files)
 ### [Adding Custom Player Outfits](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Adding-Custom-Player-Outfits)
 ### [Creating a New Patch Forge for Assassin's Creed Shadows or later](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Creating-a-New-Patch-Forge-for-Assassin's-Creed-Shadows-or-later)
+### [Texture Modding in Custom Forges](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Modding-in-Custom-Forges)
 ### [Creating Custom Cloth](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Creating-Custom-Cloth)
 ### [Creating Custom Animations](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Creating-Custom-Animations)
 ### [[DEPRECATED] Fixing Assassin's Creed 3 Remastered Normal Maps](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/%5BDEPRECATED%5D-Fixing-Assassin's-Creed-3-Remastered-Normal-Maps)
