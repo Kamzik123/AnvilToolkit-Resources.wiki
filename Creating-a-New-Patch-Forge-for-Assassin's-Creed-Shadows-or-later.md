@@ -213,10 +213,10 @@ If it crashes before the menu, jump to [Common mistakes](#common-mistakes-and-th
 Once you have an empty shell that boots cleanly — whether created by the [automatic command](#the-automatic-way-recommended) or by hand — add your real content. (The automatic command produces the same head `patch_02` sets the manual Steps 2 and 3 describe below.)
 
 1. **Add your `.data` resource(s)** to the forge (your new/modified objects).
-2. **Add each new object's prefetch entry to `PrefetchingFileInfos`** (its `PrefetchFileInfoObject` with the dependency list), the same way any object declares its prefetch dependencies.
+2. **Copy each `.data`'s prefetch entry into your forge's `PrefetchingFileInfos`** (its `PrefetchFileInfoObject` from the `PrefetchingFileInfos` of the forge you took the `.data` from). `.data` files that hold only a TextureMap never have an entry. See [Texture Modding in Custom Forges](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Modding-in-Custom-Forges#part-2-copy-the-prefetch-data-into-your-custom-forge) for a step-by-step walkthrough.
 3. If your patch **removes** a file that exists lower in the chain, list it in the `patch_02` `DeletedFilesManifest` set (the one you left empty in Step 2). If you delete nothing, leave it empty.
 
-The golden rule stays the same: **whatever is in `PrefetchingFileInfos` must also be in the head (`patch_02`) `PrefetchInfoOverrides` set.**
+**Don't edit `PrefetchInfoOverrides` when adding content.** It only describes the forges below yours and stays exactly as it was when the shell was created. Your own entries go in `PrefetchingFileInfos` only.
 
 ---
 
