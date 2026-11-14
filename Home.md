@@ -14,6 +14,7 @@
 ### [Texture Modding in Custom Forges](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Texture-Modding-in-Custom-Forges)
 ### [Creating Custom Cloth](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Creating-Custom-Cloth)
 ### [Creating Custom Animations](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Creating-Custom-Animations)
+### [Shaders](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Shaders)
 ### [[DEPRECATED] Fixing Assassin's Creed 3 Remastered Normal Maps](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/%5BDEPRECATED%5D-Fixing-Assassin's-Creed-3-Remastered-Normal-Maps)
 ### [[DEPRECATED] Fixing Ezio Collection Normal Maps](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/%5BDEPRECATED%5D-Fixing-Ezio-Collection-Normal-Maps)
 ### [Translated Tutorials](https://github.com/Kamzik123/AnvilToolkit-Resources/wiki/Translated-Tutorials)
